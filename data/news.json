@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-11-29T08:48:47.154836Z",
+  "updatedAt": "2026-11-29T17:48:20.000657Z",
   "count": 120,
   "articles": [
+    {
+      "id": "a1c62a5b200c5519648f",
+      "title": "Cedar Ridge The Quintessential American Single Malt Whiskey Pete and Sherri Married 1st Anniversary Review",
+      "url": "https://thewhiskeywash.com/whiskey-reviews/review-cedar-ridge-the-quintessential-american-single-malt-whiskey-pete-and-sherri-married-1st-anniversary-review-2026/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-11-29T15:00:40Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/11/cedar-ridge-the-quintessential-american-single-malt-whiskey-pete-and-sherri-married-1st-anniversary-review-500x256.png"
+    },
     {
       "id": "c93433c6fcee6a253cdb",
       "title": "Scottish Whisky Awards 2026: All eyes on Glasgow as Scotland’s best whiskies are revealed - ScottishNews.com",
@@ -36,17 +47,6 @@
       "imageChecked": true
     },
     {
-      "id": "c1c5c8e8ebbb89331bfb",
-      "title": "Glendalough Pot Still Irish Whiskey Review - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYdGJmc2NJR0xGdlRVZ0tTR2FTbDVhb2phdzl5TlhsUm5pckR6WVRSQzlUb1hnZlNEU0V2S2txa0FrTm1rUUdCeE8tazY?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-11-28T17:39:59Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/11/glendalough-pot-still-irish-whiskey-review-500x256.png"
-    },
-    {
       "id": "bbcb76d31609e176b6dc",
       "title": "Best Christmas Whisky Gifts: Best Buy Bottles for Every Taste - The Luxe Review",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZ1NiODVKR21DRDczaVF6aFFqOHR3OURxc3dQTEdDRHd1MGk3UnNvbW80a2x3TWt1RXROakhkcGFzbU5lYkpmd241Sld0UG45Q3FNb1VXTTFBYUljenJZQ0xPUXBtSVFQLVl0QWNZT2xLMlM1MmsxMjYxQnlSUEVhRS0tZExNTEt5SmlpdW43MUpKUHlYNHBsaG5CWGh5NE5zNEFvZU1ydHFjdw?oc=5",
@@ -56,6 +56,17 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
+    },
+    {
+      "id": "c1c5c8e8ebbb89331bfb",
+      "title": "Glendalough Pot Still Irish Whiskey Review",
+      "url": "https://thewhiskeywash.com/whiskey-reviews/review-glendalough-pot-still-irish-whiskey-review-2026/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-11-28T15:00:50Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/11/glendalough-pot-still-irish-whiskey-review-500x256.png"
     },
     {
       "id": "1fae6bee3b05e891014f",
@@ -146,17 +157,6 @@
       "imageChecked": true
     },
     {
-      "id": "79f9b9caf3ee67b799f1",
-      "title": "How The Borders Distillery Is Reviving a Forgotten Approach to Blended Scotch - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakQzRDVmSDk5ZV93aEkyVGdxajlGaG5oR0FXM0xNUldnbmVwLUhQY0t4WUU5SXNvcmRMa0N0WjFsM0NuNjZsaEV0eksxeExXM3Z4dnB0MHRJcnpWZDNHNXQ0MFhtNGdyV2Y2V3VHOTFRZ3loTTNPVk5IR1V4X2JRMU5ta3QyRTlKbVhCM1Iyd2swN01yaDZhbGlRb19qbXJId3o3RkhkNUtNY0VEMUZOWmJ0QXBEbHJNUF9mRU8zOA?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-11-27T16:12:02Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/11/how-the-borders-distillery-is-reviving-a-forgotten-approach-to-blended-scotch-1-500x256.png"
-    },
-    {
       "id": "60d012096d4310e90ed1",
       "title": "Scotch whisky distillery Old Pulteney turns 200 and celebrates with two very special whiskies - Whisky Monkeys",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejZrMmFreDRCMWFOaHlSWFJfSmF1dVdPX1h6OEFoMGpsUmdQYUd1Z1VOV3dTOS1pc3RiV1F2WHItYW9uRUlYRmJqX1Z5MEsyTExRVjl4ZGxxYzBMbnZNMTM2b1lEZXM4Ny1EOGhnZWt1cGtha2ptSTRBYTJiZzBTSXZ4QlhSSlZTS184S1lJQ3p5X3JjSUdXalBBTUJ2aDN1dmVBN1pTbmRuNGVPMXRoQk5VR3BLazRoYmwwbjRCaGc1OW55OElydDV3aw?oc=5",
@@ -166,6 +166,17 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
+    },
+    {
+      "id": "79f9b9caf3ee67b799f1",
+      "title": "How The Borders Distillery Is Reviving a Forgotten Approach to Blended Scotch",
+      "url": "https://thewhiskeywash.com/whiskey-articles/how-the-borders-distillery-is-reviving-a-forgotten-approach-to-blended-scotch/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-11-27T15:55:14Z",
+      "category": "distillery",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/11/how-the-borders-distillery-is-reviving-a-forgotten-approach-to-blended-scotch-1-500x256.png"
     },
     {
       "id": "c401dd1c825ddca9a920",
@@ -191,10 +202,10 @@
     },
     {
       "id": "4228045f6d818011cc3c",
-      "title": "Getting to Know Sailor’s Home, the Irish Whiskey Brand From Limerick - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15NlZJcDRmemtLbzdzS2RQX0I2MHpZR2dlWWwxcml4VU9HcUxVSktXc1llYmdGazBnRV9fb1JNNndoTmh2YnNzV0NpV1I?oc=5",
+      "title": "Getting to Know Sailor’s Home, the Irish Whiskey Brand From Limerick",
+      "url": "https://thewhiskeywash.com/whiskey-articles/getting-to-know-sailors-home-the-irish-whiskey-brand-from-limerick/",
       "source": "The Whiskey Wash",
-      "publishedAt": "2026-11-27T14:44:16Z",
+      "publishedAt": "2026-11-27T14:30:44Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -762,6 +773,17 @@
       "imageChecked": true
     },
     {
+      "id": "d375d9067c8c27ae2158",
+      "title": "フランク ミュラー×イチローズモルト。スペシャルウイスキー第二弾「LONG ISLAND」が登場 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBBZm5BUk9IVTZsRGZzT2VYelZNNERzZGl1MmFURlk3YkJkT0hLY0o2dlJVN2tQdG9tMWd1U1RzdEszZW90Y0VKdXF3eFlrVW85X2pLRzBoM0lSbTA3eUphM2M5VmpoejlW?oc=5",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-11-26T04:15:29Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
       "id": "3485683b4ec4548e8799",
       "title": "中国：青島ビール傘下、海外3社と協業でウイスキー新商品 - 亜州ビジネス中国",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wRHR5RG43RVZvdTNGNUkzdHlEYkxlQmxnU0RyVDFPMnZBd0lBa1R1SEpRYkZOZlVtamZWWVhWanVSanVJOFRwdHkxVGZYV0pONHlRa0xyYkFpTzQ4LWNOMDZmdFpVaExZ?oc=5",
@@ -817,17 +839,6 @@
       "imageChecked": true
     },
     {
-      "id": "d375d9067c8c27ae2158",
-      "title": "フランク ミュラー×イチローズモルト。スペシャルウイスキー第二弾「LONG ISLAND」が登場 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBIRXhyaXB0bXA2ZXY3QTdrMlZFNF9YV01KZU4xN2tLd0wydW11UUxJdUIyN1dvWFQ3aFVrcTV3MUNyOTJOb21aS3JqOFkyeUYxMjZyMWJMMGpZbndUb0x0ZFlNd243NmJrZUE?oc=5",
-      "source": "PR TIMES",
-      "publishedAt": "2026-11-26T01:00:03Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
       "id": "58ae6ece735a2a11044c",
       "title": "新ウイスキー蒸留所が完成 “シングルモルト”を製造 小学校跡地を改装｢当別蒸溜所｣ 北海道当別町 ｜ ニュース - ＳＴＶ札幌テレビ 放送",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd1ZndEQyQ0lwVFRSRFJPSTB0M3RNdDlwOFM3MXZSY2xSVGRpMFlFWGZDeV9sdGdjZ25LR1k4amMwUGdwUEFyYUplbUdHU05KRktTekV0aEx3SjRFR1g5S1RKcktHd21YRDFXeWNfRlB5bENfdkd4dUJrR0F3OVdJZW9B?oc=5",
@@ -862,10 +873,10 @@
     },
     {
       "id": "210b1dbc0ad7e982c878",
-      "title": "長野・野沢温泉でウイスキー完成 山々の水使ったシングルモルト - 新潟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LTWtHN0Y0SHY3QTl4aGRTUndYU0NPZHpXdVZQbGpnYWNuMzVkT0U4OURHT3JlZWpBbGhTVnhTekdRVXF3bVl4YXJwOXQ0X213QXhqVlMtMjJuVjNHZFE?oc=5",
-      "source": "新潟日報",
-      "publishedAt": "2026-11-25T20:22:25Z",
+      "title": "長野・野沢温泉でウイスキー完成 山々の水使ったシングルモルト - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BX1dmNnVGOG56a0lhUlpndVJ2UnhHaTJ1MkRGc214WVJmZmJsdmtCUTlNNWFsYlFMLWJrTHp3Y2JvVEhWUDFUTVRKaDV4MUx0SGc?oc=5",
+      "source": "山陽新聞",
+      "publishedAt": "2026-11-25T21:20:00Z",
       "category": "industry",
       "language": "ja",
       "region": "domestic",
@@ -1307,17 +1318,6 @@
       "source": "PR EDGE",
       "publishedAt": "2026-11-25T04:00:04Z",
       "category": "distillery",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "1c273d4f454a9e79410e",
-      "title": "世界149本限定、500万円超。グレンモーレンジィ史上最長、50年熟成ウイスキーの味わいとは - GOETHE[ゲーテ]",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HVE4weHRjREJ6RXYyQ21lN3Q2NnNiYXhkQjdoMzNicG9nNUxXcFU5NFVPS3hhX1FJT2NxTU1VMDVnb01Sd19GX0Fkdk1PZlB5cjA4WUdDTDBXWEF0U1AzRmhkOVFUVzFFRUZ6aQ?oc=5",
-      "source": "GOETHE[ゲーテ]",
-      "publishedAt": "2026-11-25T01:20:00Z",
-      "category": "limited",
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
