@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-11-29T01:14:42.354139Z",
+  "updatedAt": "2026-11-29T08:48:47.154836Z",
   "count": 120,
   "articles": [
+    {
+      "id": "c93433c6fcee6a253cdb",
+      "title": "Scottish Whisky Awards 2026: All eyes on Glasgow as Scotland’s best whiskies are revealed - ScottishNews.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcE5VNGhYRjl3VlZrOWZvOUJFTHlyZk1qSkRFSEsta2VVM215Nk1KLUJ4NGZTbnVyZGRrdTNsbkxJNmJmMDJ6aC1NcDVQVG1WbmprNU56QmZ6dTdXRG04bllhVVNHY2dGbGlWV2R3ZXRXUEoyekRjSVVrcjg0YmE1NjdudXVXdlNKd1pSMGpGb2RrTU9mWGVfQi1WQW5sNHg5M0ROSUg2SlRVQTlpWlNBa1h5VjV3eGpCN0pISExSTXVacmc?oc=5",
+      "source": "ScottishNews.com",
+      "publishedAt": "2026-11-29T08:06:27Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "cc96f780dab907bd5df8",
+      "title": "イオン、ウイスキー「山崎12年」「山崎」「白州」「マッカラン12年」「竹鶴」など抽選販売 - グルメ Watch",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5tY2QzY253RVdSbTllczg1WmVwbEoxekpGbjNOZzhvWnZ3TVNsUW9jMHdYRnRUanlsZkMzY1ZUU2xxX1BOcEtUeDdaT0JrMUVkaDBUZDltVlpzZVg5TVVubnRNcDlPWWtJYVE?oc=5",
+      "source": "グルメ Watch",
+      "publishedAt": "2026-11-29T08:00:00Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "1d001da24d217fe64359",
+      "title": "シングルモルトウイスキー「山崎12年」がAmazonでメーカー希望小売価格の“1万7600円”で抽選販売 - グルメ Watch",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9XWHpSbEtnNkk0dVFCRUVQWVpubEltZWo2eUZyRWI1Nnd6RGFDbkF0b3B3WG9wWm5YOXpIaVd4cGlWVkxraEdyaHEtdzdIWUlUakVMeFVNNUQySjVrOTdwenczVEtIOHlzaEl2YmgzX3hPUE0?oc=5",
+      "source": "グルメ Watch",
+      "publishedAt": "2026-11-29T04:00:00Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "c1c5c8e8ebbb89331bfb",
+      "title": "Glendalough Pot Still Irish Whiskey Review - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYdGJmc2NJR0xGdlRVZ0tTR2FTbDVhb2phdzl5TlhsUm5pckR6WVRSQzlUb1hnZlNEU0V2S2txa0FrTm1rUUdCeE8tazY?oc=5",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-11-28T17:39:59Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/11/glendalough-pot-still-irish-whiskey-review-500x256.png"
+    },
     {
       "id": "bbcb76d31609e176b6dc",
       "title": "Best Christmas Whisky Gifts: Best Buy Bottles for Every Taste - The Luxe Review",
@@ -12,17 +56,6 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
-    },
-    {
-      "id": "c1c5c8e8ebbb89331bfb",
-      "title": "Glendalough Pot Still Irish Whiskey Review",
-      "url": "https://thewhiskeywash.com/whiskey-reviews/review-glendalough-pot-still-irish-whiskey-review-2026/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-11-28T15:00:50Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/11/glendalough-pot-still-irish-whiskey-review-500x256.png"
     },
     {
       "id": "1fae6bee3b05e891014f",
@@ -113,6 +146,17 @@
       "imageChecked": true
     },
     {
+      "id": "79f9b9caf3ee67b799f1",
+      "title": "How The Borders Distillery Is Reviving a Forgotten Approach to Blended Scotch - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQakQzRDVmSDk5ZV93aEkyVGdxajlGaG5oR0FXM0xNUldnbmVwLUhQY0t4WUU5SXNvcmRMa0N0WjFsM0NuNjZsaEV0eksxeExXM3Z4dnB0MHRJcnpWZDNHNXQ0MFhtNGdyV2Y2V3VHOTFRZ3loTTNPVk5IR1V4X2JRMU5ta3QyRTlKbVhCM1Iyd2swN01yaDZhbGlRb19qbXJId3o3RkhkNUtNY0VEMUZOWmJ0QXBEbHJNUF9mRU8zOA?oc=5",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-11-27T16:12:02Z",
+      "category": "distillery",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/11/how-the-borders-distillery-is-reviving-a-forgotten-approach-to-blended-scotch-1-500x256.png"
+    },
+    {
       "id": "60d012096d4310e90ed1",
       "title": "Scotch whisky distillery Old Pulteney turns 200 and celebrates with two very special whiskies - Whisky Monkeys",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPejZrMmFreDRCMWFOaHlSWFJfSmF1dVdPX1h6OEFoMGpsUmdQYUd1Z1VOV3dTOS1pc3RiV1F2WHItYW9uRUlYRmJqX1Z5MEsyTExRVjl4ZGxxYzBMbnZNMTM2b1lEZXM4Ny1EOGhnZWt1cGtha2ptSTRBYTJiZzBTSXZ4QlhSSlZTS184S1lJQ3p5X3JjSUdXalBBTUJ2aDN1dmVBN1pTbmRuNGVPMXRoQk5VR3BLazRoYmwwbjRCaGc1OW55OElydDV3aw?oc=5",
@@ -122,17 +166,6 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
-    },
-    {
-      "id": "79f9b9caf3ee67b799f1",
-      "title": "How The Borders Distillery Is Reviving a Forgotten Approach to Blended Scotch",
-      "url": "https://thewhiskeywash.com/whiskey-articles/how-the-borders-distillery-is-reviving-a-forgotten-approach-to-blended-scotch/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-11-27T15:55:14Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/11/how-the-borders-distillery-is-reviving-a-forgotten-approach-to-blended-scotch-1-500x256.png"
     },
     {
       "id": "c401dd1c825ddca9a920",
@@ -158,10 +191,10 @@
     },
     {
       "id": "4228045f6d818011cc3c",
-      "title": "Getting to Know Sailor’s Home, the Irish Whiskey Brand From Limerick",
-      "url": "https://thewhiskeywash.com/whiskey-articles/getting-to-know-sailors-home-the-irish-whiskey-brand-from-limerick/",
+      "title": "Getting to Know Sailor’s Home, the Irish Whiskey Brand From Limerick - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15NlZJcDRmemtLbzdzS2RQX0I2MHpZR2dlWWwxcml4VU9HcUxVSktXc1llYmdGazBnRV9fb1JNNndoTmh2YnNzV0NpV1I?oc=5",
       "source": "The Whiskey Wash",
-      "publishedAt": "2026-11-27T14:30:44Z",
+      "publishedAt": "2026-11-27T14:44:16Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -223,6 +256,17 @@
       "imageChecked": true
     },
     {
+      "id": "2f3f138e3eb986b04018",
+      "title": "【予約開始】ベンロマックから2027年の干支「丁未（ひのとひつじ）」を祝う限定ウイスキー、23年熟成のシングルモルトが登場 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sbGN2WV9KTGJWNDlRelZIYk9hR1lBY2xVZTZjeHp0YjA3bUdXcmZxS3ZXLWxhWE9ZTVd2azQzNUlRMjRyZnRocjhEYmN2eUhITDZORHlOLTlGRldCM1RCaktxRVpZRGtE?oc=5",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-11-27T12:30:30Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
       "id": "f416d1b539e93385f15e",
       "title": "What Bourbon Labels Actually Tell You (And What They Don’t)",
       "url": "https://thewhiskeywash.com/whiskey-articles/what-bourbon-labels-actually-tell-you-and-what-they-dont/",
@@ -267,6 +311,17 @@
       "imageChecked": true
     },
     {
+      "id": "64f97b12c789157d1e41",
+      "title": "布引温泉小諸、小諸蒸留所限定ウイスキーボトル200ml付き宿泊プランを発売 | 株式会社いこい山荘のプレスリリース - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBna1lvUk53d3IxekNzT3VSMFVLYzEwUUk5WGtTUVBIVHB4N0luLXctTTJ3WklJSmZ5ckY1ZFpJcnJVYkF0LTRNemIyZzVDTGZRNGtIMF9ISmozb1VwQlBvUWRMdEE3WUdNQWc?oc=5",
+      "source": "PR TIMES",
+      "publishedAt": "2026-11-27T11:00:02Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
       "id": "6c90bd008d760d9357af",
       "title": "布引温泉小諸、小諸蒸留所限定ウイスキーボトル200ml付き宿泊プランを発売 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBna1lvUk53d3IxekNzT3VSMFVLYzEwUUk5WGtTUVBIVHB4N0luLXctTTJ3WklJSmZ5ckY1ZFpJcnJVYkF0LTRNemIyZzVDTGZRNGtIMF9ISmozb1VwQlBvUWRMdEE3WUdNQWc?oc=5",
@@ -278,11 +333,11 @@
       "imageChecked": true
     },
     {
-      "id": "64f97b12c789157d1e41",
-      "title": "布引温泉小諸、小諸蒸留所限定ウイスキーボトル200ml付き宿泊プランを発売 | 株式会社いこい山荘のプレスリリース - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBna1lvUk53d3IxekNzT3VSMFVLYzEwUUk5WGtTUVBIVHB4N0luLXctTTJ3WklJSmZ5ckY1ZFpJcnJVYkF0LTRNemIyZzVDTGZRNGtIMF9ISmozb1VwQlBvUWRMdEE3WUdNQWc?oc=5",
-      "source": "PR TIMES",
-      "publishedAt": "2026-11-27T11:00:02Z",
+      "id": "f6ae962f6eb753f08eb3",
+      "title": "布引温泉小諸、小諸蒸留所限定ウイスキーボトル200ml付き宿泊プランを発売 (2026年11月27日掲載) - ライブドアニュース",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yRmRVZHg4RnRnR05xcDZrZU0xQ1p5WGZOOWJDbXlqMkhEZW9vUGRZR1pDVnVVQmtIUmlCa2pzZzVFeExEVlJXTk1tTUE1eUp4YVdjVTRMR1RoOWc0TExBWTh3?oc=5",
+      "source": "ライブドアニュース",
+      "publishedAt": "2026-11-27T11:00:00Z",
       "category": "limited",
       "language": "ja",
       "region": "domestic",
@@ -374,17 +429,6 @@
       "category": "industry",
       "language": "en",
       "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "2f3f138e3eb986b04018",
-      "title": "【予約開始】ベンロマックから2027年の干支「丁未（ひのとひつじ）」を祝う限定ウイスキー、23年熟成のシングルモルトが登場 - Excite エキサイト",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51bm1OdkRkMEFCaTZjTW1oMktCY3BRd0FIU2hOcjJpNHlnRFp4SlFFMmR0QVRuWmVJWnhQTlZUSmVmMVNhNVhpSGJ6YUI4cUptXzNRU05ZdG9jM25MYW9HcXJKcjljUHRidlZaenpvSHVfREZK?oc=5",
-      "source": "Excite エキサイト",
-      "publishedAt": "2026-11-27T05:45:00Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
       "imageChecked": true
     },
     {
@@ -543,10 +587,10 @@
     },
     {
       "id": "5213bc6e0bedf12a7d6c",
-      "title": "The Next Generation of Scotch: Discovering Scotland’s New Distilleries Through Independent Bottlers",
-      "url": "https://thewhiskeywash.com/whiskey-articles/the-next-generation-of-scotch-discovering-scotlands-new-distilleries-through-independent-bottlers/",
+      "title": "The Next Generation of Scotch: Discovering Scotland's New Distilleries Through Independent Bottlers - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcG1qcHNySmQ2TnpjS3JvZnVHdmx3ZEpnUVRpdGVweWYwNC1fLWZJbVRpYlFmZDlRdkxKUTJGczh0U1c5SzRnYXhtZlZYc243ekl0WWZ5MEdJOGV0cml2S2dKSjR1ZWthWllkbEVqMktGTnowMGZiT1RLVDlvMHdFVDZ3aDdlaWNjelhieUV1QXp4YUhkUnpwZGU0ZkJkbFppenY0dDNjdmFjTnRHWUhmMnA3WG5pNU9ueGtXb1VzaGtQODE4NEVwNkQyNHBtM3l1QjdYRXNYQVhVUQ?oc=5",
       "source": "The Whiskey Wash",
-      "publishedAt": "2026-11-26T14:08:12Z",
+      "publishedAt": "2026-11-26T14:13:09Z",
       "category": "distillery",
       "language": "en",
       "region": "international",
@@ -575,6 +619,17 @@
       "imageChecked": true
     },
     {
+      "id": "c9404982e471ff68df9f",
+      "title": "Brora’s £19,500 54-Year-Old Tests a Cooling Rare Whisky Market - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbi1CLXp0VHFCQUxmTFVQQTNUYVJXSXZCcWxLOE9aVk1XX3B1ZF92dE9CLXZwdVV2X0dhaERwUVpDVkFJUlVxUHZOcm1OVy1iY19ZZW5IbFRyTGhDZlRUUjZ1MWRHWVpNS1loZFZ6MUJTQkxxem9ncW1hNGgxZFhnUWp4cS1JM1RpOFNGOUJpZWNCSVZ0RDRQZmp4N2t6MUo2TzFFaXNCTQ?oc=5",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-11-26T12:44:50Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/11/broras-19500-54-year-old-tests-a-cooling-rare-whisky-market-500x256.png"
+    },
+    {
       "id": "764a391e7f0191426833",
       "title": "A Scotch distilled while Nixon was in the White House is finally for sale: Brora's $22,000, 54-year-old single malt is limited to 120 bottles, and five will arrive in hand-painted Goyard trunks - Luxurylaunches",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vbEVyLUU4ZnRJQ19uZ3pEaFJwTTNtVWVuVklURXZnSWFqbmp4cXdwSlcyeko4WFFudTg3b1M3Nk80a29yYnV6a2lFU2NCUy03MXZBTHFXMnNMV1c3aHRna00tZlNlaHotT2pnU1RTRzhMVjA?oc=5",
@@ -584,17 +639,6 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
-    },
-    {
-      "id": "c9404982e471ff68df9f",
-      "title": "Brora’s £19,500 54-Year-Old Tests a Cooling Rare Whisky Market",
-      "url": "https://thewhiskeywash.com/whiskey-articles/broras-19500-54-year-old-tests-a-cooling-rare-whisky-market/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-11-26T11:53:24Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/11/broras-19500-54-year-old-tests-a-cooling-rare-whisky-market-500x256.png"
     },
     {
       "id": "72f5b882d6d7bab292d5",
@@ -663,6 +707,17 @@
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/11/swill-milk-how-whiskey-accidentally-gave-america-the-fda-500x256.webp"
     },
     {
+      "id": "8b495f75fe20c495e1d2",
+      "title": "一日をハイボールとカクテルで甘く仕上げたい「一人酒族」と「ホーム酒族」を狙ったウイスキー製品が発売された。 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02N0dqRWxZRmg4eDJUQ0JnVlFMR1pEOFI0bUxSMEtCM1FXQnpHMEFCS2xpSmk0YlFfNldDQnVibGRUWjFlYnM4ODlkRUlxQ1g5MDVn?oc=5",
+      "source": "매일경제",
+      "publishedAt": "2026-11-26T08:46:14Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
       "id": "1ff7885d2ab61f0025d8",
       "title": "本坊酒造が「MARS THE RYE STYLE」を11月下旬に新発売！米国BBCのライウイスキー主体のブレンデッド、2,640円（税込） - BCN Retail",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wZjVPOFBCdFhoOEdVV2Rwa3JLWDlkMjFNeTE0RHp2am81dFY0dVdIUUFpeHQ3aEFLOFIwQXlFcFY5STNYXzA3MlM4OUtMUmNMNkRhMmZSaFVzODU0TjE0?oc=5",
@@ -697,9 +752,9 @@
     },
     {
       "id": "691710045a3110b03257",
-      "title": "Yorkshire distillery to host exclusive festive virtual whisky tasting - gazetteherald",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMmJqcEtpbWFvN0RqOFFJMy00bnBxUXZ6RnE0QlNKM2QwSW14UUZ6RW5RMjJxU21CQTZNSldTUmRIc3JXY1dGV24yTmNpMkFXVDRDdnJXQXBvRGN4VldBNkozaHZiWW5qWUc0UFVHYWtiNmRiSFI0M3BzRzZxMTFTc2FDZGpvSVF2bUg2Q2phMlVhVGdxT21ycEJfc29sQkE?oc=5",
-      "source": "gazetteherald",
+      "title": "Yorkshire distillery to host exclusive festive virtual whisky tasting - Yahoo News UK",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSDMzRW9WOERnLVdSSUM3MFhITHJSYXY2cTROVVBHNkZoWXFWV2pFYjNIVE1uUkZUdjh2c3ZJdUpndHlJSkdWYzRncWp3MWFlRjRlSnZwT3RWQ1ZHOXF5V2x2MmJ3WWtpdzU2T2JfdnppSXhReWtuOU9CLUVneTVmdUsyUDRWNF84U1ROYw?oc=5",
+      "source": "Yahoo News UK",
       "publishedAt": "2026-11-26T05:00:00Z",
       "category": "limited",
       "language": "en",
@@ -773,11 +828,11 @@
       "imageChecked": true
     },
     {
-      "id": "aaedd68454a9c8cb02c8",
-      "title": "新ウイスキー蒸留所が完成 “シングルモルト”を製造 小学校跡地を改装｢当別蒸溜所｣ 北海道当別町 - TVer",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iS2JfUTVJVDlnMTQ3SVZ4bWZ4TlRlaGZMMk5ycU1NZDlUN3cxU3VCNDVaRWo4SnJFdjJ4MHpLeEZwSjhkclZRX2dLMA?oc=5",
-      "source": "TVer",
-      "publishedAt": "2026-11-25T23:18:45Z",
+      "id": "58ae6ece735a2a11044c",
+      "title": "新ウイスキー蒸留所が完成 “シングルモルト”を製造 小学校跡地を改装｢当別蒸溜所｣ 北海道当別町 ｜ ニュース - ＳＴＶ札幌テレビ 放送",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd1ZndEQyQ0lwVFRSRFJPSTB0M3RNdDlwOFM3MXZSY2xSVGRpMFlFWGZDeV9sdGdjZ25LR1k4amMwUGdwUEFyYUplbUdHU05KRktTekV0aEx3SjRFR1g5S1RKcktHd21YRDFXeWNfRlB5bENfdkd4dUJrR0F3OVdJZW9B?oc=5",
+      "source": "ＳＴＶ札幌テレビ 放送",
+      "publishedAt": "2026-11-25T23:15:00Z",
       "category": "distillery",
       "language": "ja",
       "region": "domestic",
@@ -795,17 +850,6 @@
       "imageChecked": true
     },
     {
-      "id": "c93433c6fcee6a253cdb",
-      "title": "Scottish Whisky Awards 2026: All eyes on Glasgow as Scotland’s best whiskies are revealed - ScottishNews.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcE5VNGhYRjl3VlZrOWZvOUJFTHlyZk1qSkRFSEsta2VVM215Nk1KLUJ4NGZTbnVyZGRrdTNsbkxJNmJmMDJ6aC1NcDVQVG1WbmprNU56QmZ6dTdXRG04bllhVVNHY2dGbGlWV2R3ZXRXUEoyekRjSVVrcjg0YmE1NjdudXVXdlNKd1pSMGpGb2RrTU9mWGVfQi1WQW5sNHg5M0ROSUg2SlRVQTlpWlNBa1h5VjV3eGpCN0pISExSTXVacmc?oc=5",
-      "source": "ScottishNews.com",
-      "publishedAt": "2026-11-25T22:29:24Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
       "id": "c575ff630464f89e1ee1",
       "title": "新作のウイスキー「バレル・ホール・シリーズ」を持つヨネダ・イサムさん＝10月、長野県野沢温泉村 - 長野・野沢温泉でウイスキー完成 山々の水使ったシングルモルト - 写真・画像(1/1) - 西日本新聞me",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBLeld2bW5FdG11RkZ3MFhmUzB4TkZMSmxxWDlmTkVwWUFrdHdUVmZVeG9pb1dDcXpNQjI0MU5mSDBPZVZuR0FmdjN6b1BFbEcteGlBRE5PWQ?oc=5",
@@ -818,10 +862,10 @@
     },
     {
       "id": "210b1dbc0ad7e982c878",
-      "title": "長野・野沢温泉でウイスキー完成 山々の水使ったシングルモルト - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BX1dmNnVGOG56a0lhUlpndVJ2UnhHaTJ1MkRGc214WVJmZmJsdmtCUTlNNWFsYlFMLWJrTHp3Y2JvVEhWUDFUTVRKaDV4MUx0SGc?oc=5",
-      "source": "山陽新聞",
-      "publishedAt": "2026-11-25T21:20:00Z",
+      "title": "長野・野沢温泉でウイスキー完成 山々の水使ったシングルモルト - 新潟日報",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LTWtHN0Y0SHY3QTl4aGRTUndYU0NPZHpXdVZQbGpnYWNuMzVkT0U4OURHT3JlZWpBbGhTVnhTekdRVXF3bVl4YXJwOXQ0X213QXhqVlMtMjJuVjNHZFE?oc=5",
+      "source": "新潟日報",
+      "publishedAt": "2026-11-25T20:22:25Z",
       "category": "industry",
       "language": "ja",
       "region": "domestic",
@@ -832,6 +876,17 @@
       "title": "長野・野沢温泉でウイスキー完成 - 埼玉新聞",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxN1R5Q3dPN1RONlJnTy1oMS1fNVJ6a1Y3ZElKTWhRVmNaWEJEQk8tYU5jd29XcGh6d2dkbUFVb1Q1RXlOUk9fWTdhNXBrRVNrbU9KWWI1bw?oc=5",
       "source": "埼玉新聞",
+      "publishedAt": "2026-11-25T20:22:00Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "9e1168dfdff442d95916",
+      "title": "【写真・画像】長野・野沢温泉でウイスキー完成 山々の水使ったシングルモルト | | 全国のニュース - 佐賀新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hUUNCXzJMUU93bkJBTzA3aUFLbXY0d2dQQkJlTWVQZmFGY0dHNjk2eWpZMXl4V1BZNWJnUTJiWGktb2hWLTR5ZzhpWUdrZ1dTYnJVb1V0NWZmTThKMHFfOVdfYUs?oc=5",
+      "source": "佐賀新聞",
       "publishedAt": "2026-11-25T20:22:00Z",
       "category": "industry",
       "language": "ja",
@@ -962,7 +1017,7 @@
     {
       "id": "0ded986113877ea327d4",
       "title": "GTRI cites customs rules, court rulings to seek CETA tariff concessions for bulk Scotch whisky - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPakpCdXFoeDhYektITlNaX01jTE5wSGRGWEhTQ0xpRkt4NlJhaDJEd1lKNXlaT1ZJNWdHbHpTY09vcXZhYjNUQ09EZGphYTZvaHFKWDhvSlBjSHNsX0J0WXhabEs2RnNIWGI5US1CNXQzNk5RZTVVNVozaVRjS21nX3BaaU1USjU1bUE3cjJobFpraFA5cDlWdmZ4NmtaWVlNVGs0NWExWW96dlBUZFhMbTYtU01pQWN5cDJabUdlZk5iTi1KYjRaTl9lcjJVU0hfUGdlUVdsVmdfWXYyMmhEdEVpTlrSAeoBQVVfeXFMT1Zlb0dqMTlGTDZwYUR3a0p5QUxDZk4xM3FJYnRTWDdhQWxjUTJBRjRoc09mRkptVGQtRlBQUEZQQ1BRejluQmxGTWcxell5SUNwMEh6VlQ3OXZISkV4U21zTU5aZmZUOEpBOHAwVmFFQWtEVzVfZW5zLWFWcDJZekUxODJGQnRTTWdKTVJSTEpOa3dkQkQ2d2JzMVpJMlFhMlFCdVNCYW45Tjk0ZHVuYjg2alYzaWNudlpXWUZFZTc2WEE2X2lKT21xUmZJNDBvMXQwbGZxZ1lmRERZU2lYc2V6ckU5ZkhfamlR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPakpCdXFoeDhYektITlNaX01jTE5wSGRGWEhTQ0xpRkt4NlJhaDJEd1lKNXlaT1ZJNWdHbHpTY09vcXZhYjNUQ09EZGphYTZvaHFKWDhvSlBjSHNsX0J0WXhabEs2RnNIWGI5US1CNXQzNk5RZTVVNVozaVRjS21nX3BaaU1USjU1bUE3cjJobFpraFA5cDlWdmZ4NmtaWVlNVGs0NWExWW96dlBUZFhMbTYtU01pQWN5cDJabUdlZk5iTi1KYjRaTl9lcjJVU0hfUGdlUVdsVmdfWXYyMmhEdEVpTlo?oc=5",
       "source": "Moneycontrol.com",
       "publishedAt": "2026-11-25T14:24:37Z",
       "category": "industry",
@@ -1237,7 +1292,7 @@
     {
       "id": "ee7ce22b638472deb54f",
       "title": "静岡の山奥に世界唯一のウイスキー蒸留所 海外客が殺到する”薪直火”のヒミツ 3年連続「世界最高峰のウイスキー」金賞 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZm5kQ29IODlQVTZoUFhTYWhDNExobURDSElZVVhtdFZlYXc1QzlpRG1FOTFnZ3RwRTJCbkdoZ05lcFRkX0VocWxFaDVPY3U0eXlyWHRKbHJzUXd2Nk5rSkpFYnc5VWNCZVViZzJvazFPWUpkVjE1clVYRmdTSEpHRzhDZkdLMTlO?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XQ1ZjZzZFUFpScVpUMXhvQUU0Q1ZmZ3l5cWxWM3VFWFIxdGtRUm1fUUI1R1F6N2ZfUWJmY2NLa1psZkplQWtCVk1UZlUwWEp6RmZDeVpfa1J5cjFtQjZRaHAzaHh4UUIxdm1LS0xWaE85WWVwV2loUzR5cE9KYlk?oc=5",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-11-25T04:26:10Z",
       "category": "distillery",
@@ -1265,61 +1320,6 @@
       "category": "limited",
       "language": "ja",
       "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "e6354e04fd6d419f20a3",
-      "title": "Ki One Becomes the First Korean Distillery to Win IWSC's Worldwide Whiskey Producer Trophy - Hypebeast",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX21yY3dQYVdjSUN4Rm0zZlI1UGFhS2p6UExDdEtTa3d3OWUwOFhUZUFpMGdrNjFwcDRhNHpuRkEwSm5Gb0JmdE9EdlRPaEZaYndvZjRnTXhMZU5DRVhDRTI0aFIwMGRUUUh3emhXZ2lYVUxlMnJMRnJzbjVibERzbzB2NENPcVVKNzZhWVJzQUxGdm1QN3R4STVn?oc=5",
-      "source": "Hypebeast",
-      "publishedAt": "2026-11-24T23:30:23Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "dcf8991f434f9b3d91e3",
-      "title": "All Content - WCT - A dram come true: Iain celebrates opening of Chinese whisky distillery - West Coast Today",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX3FKN2VBcnBGY01CcmkxUjFGblNSOW1xb1RQOTMyTVg2S3VZUUVTdHV1QlNBWjRXdWx2cEJRTnBwUWRxYWFTOV9zN3VyMlV3OUlWMUh4Y01nb2VDUVdsS1lMYTRxXy1vVGl2a0t1M0FOaXI3NTUzYzB2bU9WcTdkZVg0eEtvQXA0YVl4NTNPcUExUE9LRnFZWnAxbExMZE9kc1JZT0g0dFZpbWllQ0ptbTA0dHlZVkNObUE?oc=5",
-      "source": "West Coast Today",
-      "publishedAt": "2026-11-24T22:47:35Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "440d194a0e9195518afa",
-      "title": "India Releases Scotch Whisky Containers Held at Customs - Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOEpqTzRlMHlKTzRCRUZQY0dITzctM1lES2xFMWVQd2I1YVNySVdvSVpRNDFDTTd1YW9RSHM4V0Y5ajJ4MDFFR3RXZXRMSlZvSGFiQnhHVTFjUzcwaFh6aE5CN0pVSDZLaThZbVJ2WHhRbjczWXh2NmpNVEE4cVFUenVleWxMbnRsWkVRSjZBNDZTLUx3bmhURHVBWHA2cUdXMWhUWdIBqgFBVV95cUxNQjFkWXRQVGExbWl0OTZDZV9NbXpJQWlNRnFFMWlBT0dpVXpNRWh1M19ob3JEbWFZVUVzTEFDa2tHSl9QVUFyQ1gyUWJuRzEwS09RRkltU2d2WnlfZHZ6bDZLVk5qblpiR0J3bDZUTFF3ZE9xVEZ3YUZLaDltZGpnQ3M3V01ROFNYS1FPQTZRZm1sVWtxZjl1ZjJhcDNUd0Mwakw0c0ZZbG5iUQ?oc=5",
-      "source": "Vinetur",
-      "publishedAt": "2026-11-24T21:35:06Z",
-      "category": "new",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "c1038582ce084f01d10b",
-      "title": "The Budget Scotch Whisky That's Still Great For Sipping - Mashed",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3F0LTAyUWF0aEJtelpuLXRRUTR1MVVieElvVmVpRGhYNzlhSVNraFBNNm5fR0x4ZDRsRnJIWmtoVGVZY0lqWEgzbXU1UVBfaktwY3BCODJMeTc2Wnd4UHlCdzJIT1dOUThwUVVSb1RHSGVzRG4zUENNcE5OMkJfT3diNjl6dw?oc=5",
-      "source": "Mashed",
-      "publishedAt": "2026-11-24T21:03:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "8214a5c436142a11510d",
-      "title": "From barrel-aged stout to Scotch: a whisky guide for beer raters - newschoolbeer.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORVRGLUJrcmpVLTJjR293OVgybjQ4b04tOTNKQllYaGY3MUFHZ0NQc2dpOG9weTdIX1RTeVlnRHdFaWdoa3NWU3VMelNKSjBPQmtqX1hjRS1fQlhiMHlHOFQ5Uml4VF9jSE51X2o4aXRjQ28yaV9jOVY4b2hZcTM4Mk41aWFEMkdYM1RFcEpBd2RfU0xMdHBpUEtlbVhwNzJQMWUydQ?oc=5",
-      "source": "newschoolbeer.com",
-      "publishedAt": "2026-11-24T20:53:07Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
       "imageChecked": true
     }
   ]
