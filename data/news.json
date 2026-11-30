@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-11-30T00:11:07.363198Z",
+  "updatedAt": "2026-11-30T08:17:17.358237Z",
   "count": 120,
   "articles": [
+    {
+      "id": "3d2a3743b5e0380b67ab",
+      "title": "Indian Single Malt Whisky Craftsmanship and Innovation Behind Limited-Edition Releases - Aabkari Times",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPejNpUnh3R2NnSEhYVkJnV19mTjhyYXh0Y0RvZDZjNUtDUV9OcGZJaTdzYXplRUFrOGJWazY1TzVid2xDSXhYTnoyRHNLU1ZSbGJFWnZ2RldNLWdPTGpXV3VKX0RWTmhyTWlvUmxKMTVaV1NacWdHSnhhTEFhVmFxcDBJS295MGxvN2lONkVTZGptSC1wUDhtVTF2OWIwTmN0b3UyTXFn?oc=5",
+      "source": "Aabkari Times",
+      "publishedAt": "2026-11-30T05:41:17Z",
+      "category": "limited",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "cb3c883c500e069c9694",
+      "title": "イラストでウイスキーのフレーバーを表現！希少なキャンベルタウン原酒100%の日本限定品「ノーブル・レブル コースタル・クレッシェンド」発売 - オリコンニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02cEZOOHFnbUJGX1FMbG9DbHVnX0g1d3F1ZXFNZFFVZ0E1LXdYTGxabkRqa0JoZlhDdW1WN3AxOC1NN3FiTlpLT0V2cklVMV9CajJhVEd6azdNQQ?oc=5",
+      "source": "オリコンニュース",
+      "publishedAt": "2026-11-30T02:16:00Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "654a42c0c662f8412de8",
+      "title": "ウイスキー「響21年」がAmazonの抽選販売でメーカー希望小売価格の“6万7100円” - グルメ Watch",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKMkoteS1nWGR3YzExT3lhWHZPMXhGTDBBZ091X1hWcjFlbVlRcElMekdnT1cyTm1Bbk9FS1dOaU5YN1I0Z0xNT0owaWRLMWV4cmVMc2FFdlo4TmNmMzFOUDJHMHp1NFpKVXM3MUF1MUNIcTg?oc=5",
+      "source": "グルメ Watch",
+      "publishedAt": "2026-11-30T02:12:18Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "7893b4ddea962a302f79",
+      "title": "山鹿蒸溜所、「ベスト・ジャパニーズ・クラフト・ディスティラリー」受賞 熊本県知事を表敬訪問し受賞報告および令和8年熊本地震への寄付金を贈呈 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TZ3RFcU5JSnJVdzczNWVzdmdkYkZOS1dKQ1o2TVZkMlBDMlh2WnVjd0xZUzRxZUo1Zlhuc1FOVFJWNkNJaEhodWRSMmh3eFE2czlXREVFbWRfNXNHN2I3OW50amV4TVZwOFE?oc=5",
+      "source": "PR TIMES",
+      "publishedAt": "2026-11-30T01:10:34Z",
+      "category": "distillery",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "06b367e719c365951e35",
+      "title": "「野沢温泉蒸留所」初のウイスキー誕生。最初の一本を村の人に届けた理由 - Web LEON",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9KR3dKcUhrMnY0cE9fcVEtdXlfamZCZ1o0WkZKQmdHSklrRzBsVzFNM0NGR0NLMXZfanJQaXh3SlZrRzFuYkRIaWdR?oc=5",
+      "source": "Web LEON",
+      "publishedAt": "2026-11-29T21:21:19Z",
+      "category": "distillery",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
     {
       "id": "882700f02a1e00acf400",
       "title": "Wemyss Malts Blending Experience: blend, bottle and take home your own Scotch at Kingsbarns - https://thedailywhisky.com/",
@@ -121,6 +176,17 @@
       "category": "industry",
       "language": "en",
       "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "6c90bd008d760d9357af",
+      "title": "布引温泉小諸、小諸蒸留所限定ウイスキーボトル200ml付き宿泊プランを発売 - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1jSE1pSWUzUG5mOUhURlIxY0RZamV0QW5WU2lUaU05em56bWVhVDU1WlVCVndpTHcyMldWQ0E4ZndBeTVLV1dNamZBU3J4bzNtMEFjdDhWZWtEVW5Ibnc4OVZ0WDMtM3FjZHZXdWhRM2d5Tzc0cktPYg?oc=5",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-11-28T01:45:15Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
       "imageChecked": true
     },
     {
@@ -300,17 +366,6 @@
       "imageChecked": true
     },
     {
-      "id": "2f3f138e3eb986b04018",
-      "title": "【予約開始】ベンロマックから2027年の干支「丁未（ひのとひつじ）」を祝う限定ウイスキー、23年熟成のシングルモルトが登場 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sbGN2WV9KTGJWNDlRelZIYk9hR1lBY2xVZTZjeHp0YjA3bUdXcmZxS3ZXLWxhWE9ZTVd2azQzNUlRMjRyZnRocjhEYmN2eUhITDZORHlOLTlGRldCM1RCaktxRVpZRGtE?oc=5",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-11-27T12:30:30Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
       "id": "f416d1b539e93385f15e",
       "title": "What Bourbon Labels Actually Tell You (And What They Don’t)",
       "url": "https://thewhiskeywash.com/whiskey-articles/what-bourbon-labels-actually-tell-you-and-what-they-dont/",
@@ -357,17 +412,6 @@
     {
       "id": "64f97b12c789157d1e41",
       "title": "布引温泉小諸、小諸蒸留所限定ウイスキーボトル200ml付き宿泊プランを発売 | 株式会社いこい山荘のプレスリリース - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBna1lvUk53d3IxekNzT3VSMFVLYzEwUUk5WGtTUVBIVHB4N0luLXctTTJ3WklJSmZ5ckY1ZFpJcnJVYkF0LTRNemIyZzVDTGZRNGtIMF9ISmozb1VwQlBvUWRMdEE3WUdNQWc?oc=5",
-      "source": "PR TIMES",
-      "publishedAt": "2026-11-27T11:00:02Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "6c90bd008d760d9357af",
-      "title": "布引温泉小諸、小諸蒸留所限定ウイスキーボトル200ml付き宿泊プランを発売 - PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBna1lvUk53d3IxekNzT3VSMFVLYzEwUUk5WGtTUVBIVHB4N0luLXctTTJ3WklJSmZ5ckY1ZFpJcnJVYkF0LTRNemIyZzVDTGZRNGtIMF9ISmozb1VwQlBvUWRMdEE3WUdNQWc?oc=5",
       "source": "PR TIMES",
       "publishedAt": "2026-11-27T11:00:02Z",
@@ -487,22 +531,22 @@
       "imageChecked": true
     },
     {
-      "id": "c0a8beb899eb67aa41ca",
-      "title": "世界最高峰のジャパニーズウイスキー「山崎」の真髄を銀座で体感。「THE YAMAZAKI EXPERIENCE IN GINZA」が期間限定で開催中 - ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0MXhzNnN5UUpxWkUyc3BfRC1uN3JoZHRHb1I3VkJqVnlaY3BzM3lMRW1FQnVucmZpUzRWTG1OU3AySUZnWUs4X1FNOUtyQnYxSmhvUWlR0gFbQVVfeXFMTl9sclpfVm9ZbE9WZ2phX2ZxZG1iLUs5MU9tVDctTE5Fc2pHV1JGSnl3WG81MURfaFpWSkZLS3V4eGdMb0VPNk12cWxVTUpCY1VfTnp6UGhwQmNqNA?oc=5",
-      "source": "ウォーカープラス",
-      "publishedAt": "2026-11-27T01:58:35Z",
+      "id": "2f3f138e3eb986b04018",
+      "title": "【予約開始】ベンロマックから2027年の干支「丁未（ひのとひつじ）」を祝う限定ウイスキー、23年熟成のシングルモルトが登場 - Excite エキサイト",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51bm1OdkRkMEFCaTZjTW1oMktCY3BRd0FIU2hOcjJpNHlnRFp4SlFFMmR0QVRuWmVJWnhQTlZUSmVmMVNhNVhpSGJ6YUI4cUptXzNRU05ZdG9jM25MYW9HcXJKcjljUHRidlZaenpvSHVfREZK?oc=5",
+      "source": "Excite エキサイト",
+      "publishedAt": "2026-11-27T05:45:00Z",
       "category": "limited",
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
     },
     {
-      "id": "920e191b159a5dcc3612",
-      "title": "【先行解禁】100%東京由来ウイスキー「東京モルト」｜世界に１樽 200本限定 - CAMPFIRE (キャンプファイヤー)",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBBbGsyaTByYlBnME53WHJvZGtjMlh1dzZZWTU3eFY4a1cxejBwTjBhSVhTbHF2QVlLZUFVYzJaNHVmOUZ0SlVnNVZza0JDSHFGaG9V?oc=5",
-      "source": "CAMPFIRE (キャンプファイヤー)",
-      "publishedAt": "2026-11-27T01:00:17Z",
+      "id": "c0a8beb899eb67aa41ca",
+      "title": "世界最高峰のジャパニーズウイスキー「山崎」の真髄を銀座で体感。「THE YAMAZAKI EXPERIENCE IN GINZA」が期間限定で開催中 - ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0MXhzNnN5UUpxWkUyc3BfRC1uN3JoZHRHb1I3VkJqVnlaY3BzM3lMRW1FQnVucmZpUzRWTG1OU3AySUZnWUs4X1FNOUtyQnYxSmhvUWlR0gFbQVVfeXFMTl9sclpfVm9ZbE9WZ2phX2ZxZG1iLUs5MU9tVDctTE5Fc2pHV1JGSnl3WG81MURfaFpWSkZLS3V4eGdMb0VPNk12cWxVTUpCY1VfTnp6UGhwQmNqNA?oc=5",
+      "source": "ウォーカープラス",
+      "publishedAt": "2026-11-27T01:58:35Z",
       "category": "limited",
       "language": "ja",
       "region": "domestic",
@@ -883,11 +927,11 @@
       "imageChecked": true
     },
     {
-      "id": "58ae6ece735a2a11044c",
-      "title": "新ウイスキー蒸留所が完成 “シングルモルト”を製造 小学校跡地を改装｢当別蒸溜所｣ 北海道当別町 ｜ ニュース - ＳＴＶ札幌テレビ 放送",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNd1ZndEQyQ0lwVFRSRFJPSTB0M3RNdDlwOFM3MXZSY2xSVGRpMFlFWGZDeV9sdGdjZ25LR1k4amMwUGdwUEFyYUplbUdHU05KRktTekV0aEx3SjRFR1g5S1RKcktHd21YRDFXeWNfRlB5bENfdkd4dUJrR0F3OVdJZW9B?oc=5",
-      "source": "ＳＴＶ札幌テレビ 放送",
-      "publishedAt": "2026-11-25T23:15:00Z",
+      "id": "aaedd68454a9c8cb02c8",
+      "title": "新ウイスキー蒸留所が完成 “シングルモルト”を製造 小学校跡地を改装｢当別蒸溜所｣ 北海道当別町 - TVer",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iS2JfUTVJVDlnMTQ3SVZ4bWZ4TlRlaGZMMk5ycU1NZDlUN3cxU3VCNDVaRWo4SnJFdjJ4MHpLeEZwSjhkclZRX2dLMA?oc=5",
+      "source": "TVer",
+      "publishedAt": "2026-11-25T23:18:45Z",
       "category": "distillery",
       "language": "ja",
       "region": "domestic",
@@ -917,10 +961,10 @@
     },
     {
       "id": "210b1dbc0ad7e982c878",
-      "title": "長野・野沢温泉でウイスキー完成 山々の水使ったシングルモルト - 新潟日報",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LTWtHN0Y0SHY3QTl4aGRTUndYU0NPZHpXdVZQbGpnYWNuMzVkT0U4OURHT3JlZWpBbGhTVnhTekdRVXF3bVl4YXJwOXQ0X213QXhqVlMtMjJuVjNHZFE?oc=5",
-      "source": "新潟日報",
-      "publishedAt": "2026-11-25T20:22:25Z",
+      "title": "長野・野沢温泉でウイスキー完成 山々の水使ったシングルモルト - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BX1dmNnVGOG56a0lhUlpndVJ2UnhHaTJ1MkRGc214WVJmZmJsdmtCUTlNNWFsYlFMLWJrTHp3Y2JvVEhWUDFUTVRKaDV4MUx0SGc?oc=5",
+      "source": "山陽新聞",
+      "publishedAt": "2026-11-25T21:20:00Z",
       "category": "industry",
       "language": "ja",
       "region": "domestic",
@@ -1274,50 +1318,6 @@
       "source": "Infoseek",
       "publishedAt": "2026-11-25T08:15:00Z",
       "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "7ec2c610e65969052d14",
-      "title": "Justerini & Brooks reopens its St James’s townhouse as Diageo gets a whisky showroom - City AM",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1OX056Qkt3N0cyUFVKUFdZcUdRY0p1ejVBOUVvb0xaaW1VTDdJUnVuUHdXbF85Z2p6SDR6VFVIQjVfMmdMc00tTXkzUmc0Z3FObVozNWtLSHREVEl4MU1XMFNNV1pYd0FDcjZZ?oc=5",
-      "source": "City AM",
-      "publishedAt": "2026-11-25T08:13:38Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "de135246446289783718",
-      "title": "The Whisky Gift Guide 2026: What the whisky drinker in your life actually wants for Christmas - Whisky Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbG1FbVlCdE8xZEg4d1dCWWZBbkgyR0NuYXk4NjVUNWRLd1g0b2pLbERWeWZJbWhjamZ6aTVxXzd1aHJ0ZmxTb0p6Qjl1V0V3alN6U25BdU9ITjBCY1B2eU1mWWVJSWg4anZwbWM4cVFyU1Zyb2thMHJESlN2Z3oxZVgxVGRsSzdQeUhUbjl0akJFNzEybzU1aTRQQnEwMjROdTlsemxEd3BHSmpNZlBRZVVmdlMwZTIzSUV4cE9FUlpYZw?oc=5",
-      "source": "Whisky Magazine",
-      "publishedAt": "2026-11-25T08:00:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "313716da0e69f842b5ff",
-      "title": "Rampur Distillery Combines Whisky-Making Expertise and Innovation in The Kohinoor Reserve Indian Dark Rum - Nosh.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZ01oMndPTkM2RGNjNlBROXZfVG15cUZremFhb0l3LWRxckEwUnowZjkzVGpaMFNqODVPQndpbF9YNDZCemU1LV96MXk4eVhybzd0XzF2MFl5V2RHa0hHXzZJbldXNF9TNmFodzVPSko0WlVKcXJuYWhsMEpIaGdISXFnUTdmTDZVZTF2c0pMVkY1dFg0WFVDd2hpSFllZktCWlVXUGJEeXZ6YW4yX1E2UUk3b0JfZm1KcVBxZXdmM0NEcmRoZDQ4MFRKNGlHWEEzeE1faHNn?oc=5",
-      "source": "Nosh.com",
-      "publishedAt": "2026-11-25T07:49:59Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "9f520de98de8a40d7a89",
-      "title": "「祈願」の名にふさわしいことをした「初めてできた」、「願うことが叶うことを祈る」という意味にふさわしく「K-ウイスキー」の起源が望んだことを成就した。 それもやはり韓国初だ。ギウォンウイスキー蒸留所 - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xWDE2YVI2MVNSQWxrR2haeHFBTUxwQ1JnLTFkLTBtT05fWTNIcFpwYW5KVTF0Z1pNRFpzSzhTeVBOQU1MbmFwc0NrVUFEN2E4ZGRz?oc=5",
-      "source": "매일경제",
-      "publishedAt": "2026-11-25T07:11:40Z",
-      "category": "distillery",
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
