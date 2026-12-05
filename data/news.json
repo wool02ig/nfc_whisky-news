@@ -1,18 +1,7 @@
 {
-  "updatedAt": "2026-12-05T00:56:14.468907Z",
+  "updatedAt": "2026-12-05T09:01:20.709211Z",
   "count": 120,
   "articles": [
-    {
-      "id": "339cb8c9e4c3c0906cc0",
-      "title": "Smithfield brings bacon flavor to bourbon through distillery partnership - The National Provisioner",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVzdjYy1ibTQzSGxQT2RtNFVaMzZRMVhSS3lYbzdkYkZ6V1hNb2Rqcjg3bEhlakFpbmlUNl9Yb0sxU19EdnpkYlJYd0RoTEtHLU93b3pabTJ6bXNRUURrYlMyX0ppLXJTcnRjb2k4Z3R6dXV2enBmUTNKdTZYZFZubDByS3d6dFdXZmR2aDRHeVVlNWNlbUUzQkc1b1ZHQXZFTHRqSGtTSHRaMGY2Uk5uN1JRTGpxV0NfcUROdnZNYw?oc=5",
-      "source": "The National Provisioner",
-      "publishedAt": "2026-12-04T22:15:18Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
     {
       "id": "d7ac9d3c350e5b00cbe7",
       "title": "Bardstown Bourbon Company’s Superb New Whiskey Is a Complex, Oaky Sipper - Robb Report",
@@ -20,6 +9,17 @@
       "source": "Robb Report",
       "publishedAt": "2026-12-04T22:00:00Z",
       "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "339cb8c9e4c3c0906cc0",
+      "title": "Smithfield brings bacon flavor to bourbon through distillery partnership - The National Provisioner",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVzdjYy1ibTQzSGxQT2RtNFVaMzZRMVhSS3lYbzdkYkZ6V1hNb2Rqcjg3bEhlakFpbmlUNl9Yb0sxU19EdnpkYlJYd0RoTEtHLU93b3pabTJ6bXNRUURrYlMyX0ppLXJTcnRjb2k4Z3R6dXV2enBmUTNKdTZYZFZubDByS3d6dFdXZmR2aDRHeVVlNWNlbUUzQkc1b1ZHQXZFTHRqSGtTSHRaMGY2Uk5uN1JRTGpxV0NfcUROdnZNYw?oc=5",
+      "source": "The National Provisioner",
+      "publishedAt": "2026-12-04T21:15:00Z",
+      "category": "distillery",
       "language": "en",
       "region": "international",
       "imageChecked": true
@@ -74,6 +74,17 @@
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hTmFCYXJVMVRYRFVBc09yX2d1WVFfOHRRYjdzYk9SM21fS0h0Zl9ZcmNuRGRFVnN2SUVkZGg2Y3llT3FzSVQ1YXR4N0NqSGVaQkowUEFLdHJXVXowR1JQQ0ZVXzhxTE4xbHVkM29RdVk?oc=5",
       "source": "Whisky Advocate",
       "publishedAt": "2026-12-04T17:39:23Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "0b0becbc003b2aee30dc",
+      "title": "Old Forester Taps Historic Warehouse L for Newest 117 Series Expression - Breaking Bourbon",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQUtJYlpHZWw3TVRpVS1ZSkZHdjV1LUgyTENnMUJVQkJyZ2ZjVG5mUWVrcVFnSWhMVGM4R2hUYm9acFVHOGE2T2s4dnpzdUtGemNCck9TRWFjbWpUcHoxQ3dOY1pyZkNjTjJ4RE54aHczWkMtX3ZnQ0dDZ2FIME9NbnBORUJMUDZ2Znk3bWNXUFNTenhCZnR5UmFwLXdiM0FpVmJ3N1puUXhtUG9OeHJuZ2tBTTRMZlhtWF85S3lzQm44ZFJRblJnUlYxZFBVeGc?oc=5",
+      "source": "Breaking Bourbon",
+      "publishedAt": "2026-12-04T17:39:17Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -279,17 +290,6 @@
       "imageChecked": true
     },
     {
-      "id": "b7b59b4aca8bf577ae28",
-      "title": "PPIH限定販売！“KAVALAN”と共同開発したウイスキーが世界最高賞を受賞「Kavalan Blender's Reserve No.1（カバラン ブレンダーズ リザーブ ナンバーワン）」 - Digital PR Platform",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE14YlNzS0ViLUhNak1vYnJEeF9nOEFrSWxJdmtYU2JYdEV5cV9Ec0Nncm5NM2JhcDVxRmpvMEU2bTlVblk?oc=5",
-      "source": "Digital PR Platform",
-      "publishedAt": "2026-12-04T08:42:07Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
       "id": "8e2ddeb0da668ad6af00",
       "title": "Inside Maison Lineti, one of the world’s most innovative distilleries - Whisky Magazine",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa3ZadVU5QlZPMjNSbjBrWGhvYWVacUozSlNzcFlqWk5CS0pWWDI0M3BZbFZ0My1nRU1xbFJzQVZ3SXZ5czUtV29aMHZYTU1DdnlaOHF2V0VzYWNocUhLQncyeG50LW1Qc2pKWGRfRnhqTkktaEE3RlRRd2Nzb1UxNUZGTnBwUlM1a0Ftd3JwOVpYbWFkZ3RTcUYyRVIzR1QxMUE?oc=5",
@@ -298,6 +298,17 @@
       "category": "distillery",
       "language": "en",
       "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "b7b59b4aca8bf577ae28",
+      "title": "PPIH限定販売！“KAVALAN”と共同開発したウイスキーが世界最高賞を受賞「Kavalan Blender's Reserve No.1（カバラン ブレンダーズ リザーブ ナンバーワン）」 - Digital PR Platform",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE14YlNzS0ViLUhNak1vYnJEeF9nOEFrSWxJdmtYU2JYdEV5cV9Ec0Nncm5NM2JhcDVxRmpvMEU2bTlVblk?oc=5",
+      "source": "Digital PR Platform",
+      "publishedAt": "2026-12-04T08:15:21Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
       "imageChecked": true
     },
     {
@@ -369,7 +380,7 @@
     {
       "id": "c573f6c28044d18bca3d",
       "title": "【名古屋初開催】土屋守が最新のウイスキー事情を至細に語る特別セミナー - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KS18xMDYtWGdXT3NGSlg1cEF3TDV2WUdRNFRXbWw4cXlWX3RLRHR1dU1MV0hWdVJsVTFiVHVSUGdpbHF5R2FZUVRsSHc3YU9YVGc4VmVFWUNnbTJhLUs4UFB2aWVRUHV3MGhUZDAxUUV3b3dhUUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45WWZmMWc2Uk96ZUdXTlF3cmo2TElDU0NUZ3lpTWE0WDV1dm1jZGt1UFpSQllmcVJFODc1SnBQTmROV1BiaGZ4QWU3eDZqV1VWR2MxSTVJUGdVR2xaVUxYT1ZWcXFDSjJTQ0Foem9JRWFiM2JsT1NadnFURQ?oc=5",
       "source": "ニコニコニュース",
       "publishedAt": "2026-12-03T18:48:25Z",
       "category": "industry",
@@ -664,6 +675,17 @@
       "imageChecked": true
     },
     {
+      "id": "52039f29506b9c722176",
+      "title": "【新商品】松井酒造、初の菓子商材/「マツイウイスキーチョコレートセレクション」を新発売！ - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWSjJmYkxlaVg1SEhNbXh1TUJzUkc4VTQ4SUdVUFRpQlhVSzhueG5LWE00Y2p1U0tqMTdoQ0RQX3NjSGxJQ0VlRVlsT3V4dFRycmQwTHpFMXBuVDRVWjhkSW1qR2hZSFB5a2dyMF9IWQ?oc=5",
+      "source": "山陽新聞",
+      "publishedAt": "2026-12-03T01:16:47Z",
+      "category": "new",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
       "id": "ac629ee0135b36cb963a",
       "title": "長野・野沢温泉でウイスキー完成 - 福井新聞社",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MMEttTTZXZ190dlRwaEU4a0NnRHJMRHdLcHRKVFNhd2luZ0IzQ0tOUDhsWkVXLUxFVnI3c2VjOUdBREFLUGdNTHoxa2dfOUg5RmRqakRLQ0diWlhBRHdabWJJWEcyc21kOWhaMA?oc=5",
@@ -730,17 +752,6 @@
       "imageChecked": true
     },
     {
-      "id": "8b944b88fe4855e3b646",
-      "title": "Isle of Harris Teams Up With Dad’s Hat To Create Rye Cask Single Malt Scotch - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnp1MHh1OHJFZWFCbHd1QjZfT2pxMUZVOGVSUThWT0RrWTQ4TUQwVVBGR0xUN2lWVnZtalozd0liOVVJSDJsRnJoR3JiejhEV3JWVFU5cHNoSkdMVUlJNnNHQkhsVTBHNVdUN3puVnZlZkFtLTViQ296a3A5SlFhRkUwRFRMcjcxVnpvcUJkUDBtcGFyZ29zaVphbFJaME96WUxoRTY4bUVTZy1VUXhzOWtUUV9kRW8?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-02T17:04:50Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/isle-of-harris-teams-up-with-dads-hat-to-create-rye-cask-single-malt-scotch-500x256.png"
-    },
-    {
       "id": "4f8b75cd620549933033",
       "title": "Gordon & MacPhail Launches 1967 Strathisla for Year of the Fire Goat - The Whiskey Wash",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWXRtZ1B6V2FJd1NkLVI0a2RVNHVuUkRuUGxzQ09ibVZqNnd1XzV1VmRjSWtzN3M4bFZaQlR4QWp5N3huWTA0ODZHWjFqYTdhM2Z6dXh2RndCNktQNi1WNnhyYlpINjNRVG8zYUYxYk1vaXZETFhhTUxEeXVocEVJaEFtUUtaUmZ2X3dEa19qeV9KMGlMSlFrX3NfRXI2YXYyZWs2OGpKS29mWnM?oc=5",
@@ -750,6 +761,17 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
+    },
+    {
+      "id": "8b944b88fe4855e3b646",
+      "title": "Isle of Harris Teams Up With Dad’s Hat To Create Rye Cask Single Malt Scotch - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnp1MHh1OHJFZWFCbHd1QjZfT2pxMUZVOGVSUThWT0RrWTQ4TUQwVVBGR0xUN2lWVnZtalozd0liOVVJSDJsRnJoR3JiejhEV3JWVFU5cHNoSkdMVUlJNnNHQkhsVTBHNVdUN3puVnZlZkFtLTViQ296a3A5SlFhRkUwRFRMcjcxVnpvcUJkUDBtcGFyZ29zaVphbFJaME96WUxoRTY4bUVTZy1VUXhzOWtUUV9kRW8?oc=5",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-02T17:04:50Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/isle-of-harris-teams-up-with-dads-hat-to-create-rye-cask-single-malt-scotch-500x256.png"
     },
     {
       "id": "9ec9ad04b5584336563f",
@@ -1027,17 +1049,6 @@
       "imageChecked": true
     },
     {
-      "id": "b77234ed96fc662360af",
-      "title": "「小諸から世界へ」軽井沢蒸留酒製造のウイスキー「KOMORO ORIGIN」初出荷 - 日刊スポーツ",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMmZVX2FhdVh3LXF2NC1SSkh5Y0g0eHpJSkJ3SzdlYTIxTlVHOUFWazF1Nm93N1U4V1ZCbmNFZ1k0eUtXY1VWakxnZU5aamJzOFRYazdsd1NSek1GeTFxSUd0eWpsdHJ3XzROTmFBYWYxNzZ6RGdJUE5VM0lrbmFvYVFHVHotQW9wUjJaTUpsQkhrVzR5STZ3?oc=5",
-      "source": "日刊スポーツ",
-      "publishedAt": "2026-12-02T09:48:46Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
       "id": "bb944b80fc2f266d184d",
       "title": "Grasmere Distillery rum to launch at cask strength at Kendal Whisky Festival - FeastMagazine",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMk9aOVg3Xy1VcDRwX3FsUHZ0ekFSemYyX2FTWmZ2SVdwRGhTQWVtblpoWF9xeTUyYUVXUC1FT3NzNXRYbTlIZzdLWVNvN240andmMnZzNUp3SXpuV2ZKRXdobzV3MlVtclZEb2VTa2tvU0ZfdkZZanFPc1YwSTB2eHNJc1NBampiekN3Tm0yRmhzR3lpUlpMLW9oam83bGJ0LTRDRHFuQURnVUlRcHJHTFVxNXRLREUyR2dQenMtRTVYWHRXenJiQw?oc=5",
@@ -1247,6 +1258,17 @@
       "imageChecked": true
     },
     {
+      "id": "16958e48b07e719319dd",
+      "title": "New Riff Unveils Latest Winter Whiskey Iteration for the Holidays - Kentucky Distillers' Association",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWnVaOHJGaE9YNm9GQzF3VC05UGdwNDYyVUU5ZGlMQVBJNGVfVTJvek5ZcTMzbTRaYm1IYlBrREc0bUNsOUZRbGgxWFI0UUhBam0wSWlqWU82UjJwclA1UnpVRGJwV1RtU2ozakQxQ0JFVnBuTjVjSXVFVklvVTZELUJCZ3hyU1FVTWpXN0pkekMyTVFSWEYtWnN5QUdrdlZjRGlmejBnRVR3ZGhKRUMxeER3?oc=5",
+      "source": "Kentucky Distillers' Association",
+      "publishedAt": "2026-12-01T18:59:29Z",
+      "category": "new",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "05fc9231159efb755b5e",
       "title": "E.U. Raises Scotch Whisky Dispute in Trade Talks With India - Vinetur",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdFpwbjVUb001SF94VHNaYUVKYXBWeWViWVJOWnE5bF9pVUdJUlFHdEtaeGs2VjB0TE9udnE2VUhrLXRUVzJ2SHh4LWRENUk2em1nWVRabXVfbmdYOEZZaEl2Qy03ZXNmOTJIMEhKeVYwSFZNcDhkWW1GNU5YTW1RTWRSRnJSd1gtVktSSEl5M3hfMEc3UXlYSGdYUnBDRTZoQVh3SWFic9IBrAFBVV95cUxNcmhYSVdaM2x3d2I4YUlIUUdiWGltTlV6NjF1emhmNHpRVlczOEJzTE0waTBtMlFxOWNTbm1QMDgyVFFwRUFDZjVNMDhzd1RZM0dWRUVURXo4Q1lDVnY5azJGdV95bEcxTmh0UXpSWFNfMDFzRlVjaXNtMmlTUW9CaXc2UDE4T08xeVBPWmpwRjlaVVl0eTRDQm9qSmMyMkowOVY1ZFZGWHZRc0F3?oc=5",
@@ -1299,28 +1321,6 @@
       "category": "industry",
       "language": "en",
       "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "2803a95ac238e7b864c8",
-      "title": "India-UK Scotch tariff row casts shadow over EU trade deal as Brussels seeks customs clarity - Firstpost",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSEk0TnhkRXhzbUtEM2xvdEFoT29IY25BQUJXMlRqVTVfd2djRURfZEswN3VBYXI0a3RCcVBTcm10TGRqOGUyZkREbFh3b096TTlzMDdGYWQ0T3BfcHFveElFOXVqNUJsU0p2NW1CRV80cHBScUlaRTNvNG1fRUg1ekx6bFBMTFpUNUs1N2p4Q0FYUERoV3hKZ3JjN2EtTDlic3JJeDBXcksyU2U4ZW5mRUt4NFUwVUtsVV9EYzRFUVd1V2JnVU54ZUdvckZsWHFZbUIzQWhtX0XSAd4BQVVfeXFMUE1hWVdLcWZCVWc0VXVibW9hOFVqR1VDT2l0NUlaUEtrTXp5N0MzMWhwLURhRkpaem9SdnJ0MkFYWndSclVkNVRWYWJCQTBwSk1naDVnODRrdG9XbmkzbXlUYzdlT3l5MjVPdUJPYl96SnI3QlBIWkJ6VmxFSElFb2lJUVIwV2JnWVFydnhLMFl5TUVlY0M0WEczamQxTm5uNjBmbk5RZGthQllNRkpOY0hYLVo5and6Wnl4Z2RhTFlXTllRSW9ZOEthSW84eHBUcVd4SzBrUmhKb3pPODRR?oc=5",
-      "source": "Firstpost",
-      "publishedAt": "2026-12-01T14:56:42Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "7412dfb9e942c48643f9",
-      "title": "中日・サノー、ウイスキー「山崎」「知多」を持ってニッコリ「新コーチとほぼ同じ読み方だね。新しいことを吸収できるのは、とてもうれしいこと。会えるのが楽しみだ」 - ドラ要素＠のもとけ",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wQVZqOXlPUVNhOVFhM3lyUTlfd0xZY3ZaWEJQcHQ0UkZiV1liaDRkeVJ6aHVSYTlZUHA3b004UWlfUjFKZ0hVU00tTmFRQll4TkxuNUhvSC1GZw?oc=5",
-      "source": "ドラ要素＠のもとけ",
-      "publishedAt": "2026-12-01T14:15:00Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
       "imageChecked": true
     }
   ]
