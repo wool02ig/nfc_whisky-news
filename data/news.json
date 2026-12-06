@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-06T17:05:50.592679Z",
+  "updatedAt": "2026-12-06T23:20:12.149937Z",
   "count": 120,
   "articles": [
+    {
+      "id": "96d878e0cd0ff2430180",
+      "title": "Scotch whisky trade dispute intensifies as UK and India seek breakthrough - ScottishNews.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPblVjbTdWQ3NQaENxQ0FMWUVaYWtRZGpobE5kRVN3eEFRbWhVUndPOUxBX1A2Y01CV1ZHYTNHczJjYl96Y3YxLXktV3dZcFQ5SU1Qaklvb09kRDZmNlpqQlJ5NWRuS2xaTkN2Q0lPMURQRzdyQTZOUmgxODBTZkFzemIyMnFuV2Z1MXpFVEVwc0RNd2lwNTNDS2NXQVlBY0hYN0VWLWNlUWdGZ0hVcG5kNA?oc=5",
+      "source": "ScottishNews.com",
+      "publishedAt": "2026-12-06T21:49:10Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "6a072de7daadc80cadec",
+      "title": "Taste Test: Old Forester’s New Experiment May Just Be Marketing Fluff, but the Bourbon Is Still Solid - Robb Report",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeGd3SzFrYTlkZlQ4TnU2dVV4Ql9uRGZXUmlMLUFVWFdhR1JFelJHbWlPQnlyQ2NoV0stTnhIRjhvMmxzX1daME1GeXhxUXBrdWJ0Ry1CWk9JelF4N3lkM0c4eGppbmN3LUlzdGZnZ3ZIOHFUQWF4SzF3ZnNXQVBmSG5sTzg3ZWgxSGx2Z1VnckRmS0FEeDBFcTNwN0NlUExQeHhMZEtIUQ?oc=5",
+      "source": "Robb Report",
+      "publishedAt": "2026-12-06T18:00:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
     {
       "id": "7e5211a6107aeb547d4b",
       "title": "How To Drink Four Roses Bourbon",
@@ -47,6 +69,17 @@
       "imageChecked": true
     },
     {
+      "id": "ea31782517ac283260b9",
+      "title": "India, UK working to resolve Scotch whisky row: British envoy - Dawn",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE11UzZZNExiYzV1QTI5cElBTGVqQlFHalB5NVpla2RnVXlzVlRPakFfWjQ0X0xoSHF0TUw3ZlE5djFnZ0YzQWRndA?oc=5",
+      "source": "Dawn",
+      "publishedAt": "2026-12-06T07:39:15Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "d0e6562e9b45c53c3022",
       "title": "British envoy says India, UK working to resolve Scotch whisky row - Free Malaysia Today",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQek42TXozNnh2MWtDZG1lc0NTS2F4SGVlbDVOTC0xenNnUmFXVjI3ZEZBT0I2SWU2aDJ4Q1RTUldUR0RXZE9nZjlkcnhsdXZrbllTQklDaGkxQlZUYXpaYTAzdFdLRGFOcGQxY1lvMUFsbzlkME1Yd1Q0UTVMYXM4alJNcXljU0tiUGhCLU11SE5zM0FvczAxUmx5Q3I4MXB0ZXJEV0daWWwxWUg4aFhteThzcVlaSlg0dWU5bVBtUzkxaW1CeGc?oc=5",
@@ -80,6 +113,17 @@
       "imageChecked": true
     },
     {
+      "id": "2b1fcd4055e51b1843ae",
+      "title": "Kamiki Shuzo Distillery - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52QWNudmNSX3JNVE1FZ25kdHpxcFVrVzZiU2RnSzdYRDFUUFpHSW9IcnhOLXRaaFotYmJHaDJhcGlmX0JhQzFsNnlhOXBXUnVsYk1kRk5GSVdrS3JJNVBYbmFodUdralZGQUE?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-06T05:00:57Z",
+      "category": "distillery",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "78b639c79bbb42c9ddbe",
       "title": "Government confident of resolving Scotch whisky import row with UK: FM Nirmala Sitharaman - The New Indian Express",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOd0pVbEZkMFNnWm1keDNOUkp1TkI5MVVvS2Y0LTFvbjFOejNOZlpjb0pUdjRrN1dTSTVacEpaQ1FNb3A2a2p5WF8xUUplcy1hRVJlSVNwUzE2VW9kd1QtcVVWWE5kamZkemc3MzNxSmFGYjEyVmZnek5nZVVwZjhVMkRuQ2hLZGpMQlNCQXp1d2VUalpxMTJtNW1Xc3QwYVVGdy1zNmdtNUlEcjRoVEFqUHpTcG1DQTlMSTlQSVhRWWV1aWNsa3FITDROTGJLNWhDX3YzbFQ4b1VhUdIB5wFBVV95cUxPZGdrWEJqOXZXWDdkTUpNLXg1TldMLVlkTkN5dHRGYlBPNGhnbHNUaWRmMS1kelV3RW80TURyem9UN3RSZmJxQ3JiWFhWdWNvVS1pNjdaTUJjb0wxTFFGQWUwWk5rZDdJM0kyZkZoNWc4RnRwWmNqQ2M3OExEbFpEQUdNNHZpc2J1ZjMwemQ5blNxb2xfUHdFNTFROGc2U2dTaFk4alZLek9EWmE5U0Y3bVppOUgzcjJUY2lQdHg1eDFLQWw0emxzcEdWd2tHYTI4UGNlUzZlamxWbE53YlJZU25OeUgxZ0E?oc=5",
@@ -99,17 +143,6 @@
       "category": "limited",
       "language": "ja",
       "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "2b1fcd4055e51b1843ae",
-      "title": "Kamiki Shuzo Distillery - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5adGRVbnlfM2szWVphM0d6SWNzMHg4ajltNXBfRloyODd3U0phekFkX3AtZUtPVGl2V0ZqNW50VWVzVmlHMFZBWE5xQTBZRjZLZUJsbDVrbVJYcjlFUTRtUVp6SEc2U2dyWlE?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-06T03:00:00Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
       "imageChecked": true
     },
     {
@@ -258,7 +291,7 @@
     {
       "id": "c7a41de17d0c088ddeff",
       "title": "NAGISA WORKS、100本限定のシングルカスクウイスキー「渚 NAGISA」を赤坂の直営2店舗で提供開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXQ0NQTDlDT2E3b29oZVhDM2ZkUU5uYWkxYmpvRWRnNFVmNVF6R2FJVWdFamg5WGtnc1QzaVlzM1lIVnlfbXZmRWJtWDFpblRLV2d1eA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aY1RLVVkzX0Q5eUFoU1FlNFF6WU5XZklJN3Zua05lT0J4MFNPV2ZUQTNrMjF4ZXdDTmkwTEtnNWo4VDRIRnZJNHd2Ni1ZYWZkUW1yd3FmemdXNklxNGxzbTJRMkpkUDVy?oc=5",
       "source": "ニコニコニュース",
       "publishedAt": "2026-12-04T20:45:31Z",
       "category": "limited",
@@ -420,6 +453,17 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/emberstone-irish-whiskey-expands-to-mumbai-and-rajasthan-1-500x256.png"
+    },
+    {
+      "id": "65a569812277ca392111",
+      "title": "Kentucky Distillers Release Holiday Bourbons and Whiskeys - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRkhtSk5kWkt1ekdBUU9BSVFUYTIyUDBTZ1NyYm1xTWhZeGU2SFJha1VocFM2eVJJWXRpNkF4R3UtaHlWT1lMXzlXdWw2UXhJcjVrTXRqdWVXb3FWbU9FdTdaRVRTN1R3NFFjTWtoU0pnT2tEUDBJUEkxNE9KYWJoVlNjOFprZGxIY1VuZ1pOblFQOHlQRzBoRHotb0VHTWM?oc=5",
+      "source": "Wisevoter",
+      "publishedAt": "2026-12-04T14:39:00Z",
+      "category": "new",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
     },
     {
       "id": "f1bc91749b4ed1865d10",
@@ -666,7 +710,7 @@
     {
       "id": "c573f6c28044d18bca3d",
       "title": "【名古屋初開催】土屋守が最新のウイスキー事情を至細に語る特別セミナー - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE45WWZmMWc2Uk96ZUdXTlF3cmo2TElDU0NUZ3lpTWE0WDV1dm1jZGt1UFpSQllmcVJFODc1SnBQTmROV1BiaGZ4QWU3eDZqV1VWR2MxSTVJUGdVR2xaVUxYT1ZWcXFDSjJTQ0Foem9JRWFiM2JsT1NadnFURQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0LW1PWmk1YzJmZ0FRTWFvbi1yTUFWc3FlMmtNbC1tZ1RuT2lfdHNObU9odHdQcE5kdmJKeWQxRy1FYi1jVTFadGF0d0RjX2t3UHBIZw?oc=5",
       "source": "ニコニコニュース",
       "publishedAt": "2026-12-03T18:48:25Z",
       "category": "industry",
@@ -1274,50 +1318,6 @@
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOWGt4Sl9HMFFqU1Y4Yk91RDVsWHhYNFhxYUJOV0ltNlUtd0hRc1BfMzNwdUs2MlJKLWtnblU2TDZ1d016anZLYTZpeFJieEVLZnp1LU1OWElfZU9sNDhzUnhZMjZWLWNSNlBuTElqUGV0ZnFkSmM0dVlJdWFhZThYQkgyd0lraUtYN0ZUV1VLQ01ianN5LTk2NXR4cXd2YVlUT2tiU1l6WnpYdVY1OHl2S0hZcWw0VTRHNDhFZndoTHZmaVNPSzFUajFEdndDMGR0Y3RRWkxfSEQ1eE9SdGNFYkRHMklyaEUwc0xvM3UxVVdMRC1vVDVR0gH8AUFVX3lxTE0tNlNNc2dPZjJMQ290dTRyeDRrNkg2ZDR1SWxrRkJnVXJ6Q1lBNXlVX3gwNm5QUXd3cGc4M25jcGJhdzFPazBWLVFwUTZmZ21WLVQtMHJMdElMWWRPQTJHUkVLLWp3QVhta2wzRlA2Wjh3aHJhRFpzcGdhdFdfVDI5N0tEa21mMkQzY2t5X1NNUDFhYzlZb183U2tDbnpHRkZmRWJXT2hpZjJNR2kxcTJxSm9iLUVlTVVWdVJfWmQ1bjNfczFvdVJSdzZVaGhHd1dWY3NLSnM4aGNVc1o0SzNCRGc5NmVTdEN2LWJ2cDh5aDNyLVNsbnpwcEpTVA?oc=5",
       "source": "Livemint",
       "publishedAt": "2026-12-02T11:08:35Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "7fe45502df6ae46c1619",
-      "title": "The Best Whisky Gifts of 2026: An Award Winner for Every Budget - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFkyWXFsRVVqSUN3WTNHdlZrZ25jZDBzM1dNTkZmZmdGTUZ2MVM5aGQ4TFNoVk9aeGNUclVwRkFuRDNaUko1QkZKTnQ4dVBKNDAtaWF3S0ZINVlZRU9kOTZzRlZEOFpJYTB6MW1fYnBVcTgyWUdGdzFUTDJLY1BxQ3VSYTFpdTB1YWoyZUdVSmZoU3Nzb2JtMmZJN0k1NVA3NWdsNGY5U1lLd3M?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-02T10:57:13Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/the-best-whisky-gifts-of-2026-an-award-winner-for-every-budget-500x256.png"
-    },
-    {
-      "id": "ddb4701389eeaf525ef4",
-      "title": "Pernod Ricard takes legal action over India’s Scotch whisky import duties - Hiru News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUlZ0MkFwTFpJZnVOTkRqQmhBXzhKRDMyMVZFRUMtOV9BUmtoMl9DWFFjSTMwel9WaGFLUTdVNTBqcGNUVWV3QXVQMlZVOTVOS3RjcFZKaElpVWhCcXNuX2xLN0ROLURFUW5ISDEybm1weUgwQ0VQNk15VUZjdkduSk5YVXB1NEE1UV9mUmFfbk1qVm14QXQ5Slp1R0UzdGs1elJZRDZueTI2SERBeWlB?oc=5",
-      "source": "Hiru News",
-      "publishedAt": "2026-12-02T10:47:43Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "52123b6d5b02735e607a",
-      "title": "Pernod Ricard takes customs guarantee battle to Allahabad HC amid India-UK Scotch duty dispute - Storyboard18",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPaC1VcHR2ZnQ5M3hTYllyMzd3NkZVLWVTdGx1c1JUZ2tGb0MwT1ZTaWxOWmljam1OeG9kY3hYdWV4OXJCWGgzTFIzX3VnZzVnOTZ4VEs0clRlZWpQb0pnbjJRRDhfejZWNHhVRHNFVTF2YWJDU2lxX2x3U01qektBS0VLaGpqVlhnbE9BVGtCcHhSZmNhYUVYVl9iWUVHeTl3REp0RGZtbEtHTXcwT3ctSHUtY1QzMHYtUEgtUFNUMGJlTUJHa0ZGNmgwcU7SAdIBQVVfeXFMUHRRTDN6TDdRMWR3MUV0eTRXNDExT3g3a3lzcWQ4SE1KNi1xMFBwUmZDX1lZMGs0QWJBbU95LVpWM0laM0pSRG1LdWpQS2NteW9ZZ1gyTFJ2Yjk2TmVzbjRzczRHSkYyS3luVHhMOG5weVA5WEVyc1ZZQm1VY1A1RGptYkh3WmpZeTFBYzF3WEFDeVBuTVg5cHU2MzhrN3Btc2lVdTRJVTdTOFZwVlJhc2Y1VkpMQUlnYUsxaEs2bVNaSVJWTzdGWVB3RnhXRjlCcGxR?oc=5",
-      "source": "Storyboard18",
-      "publishedAt": "2026-12-02T10:41:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "130955b4751b409e026d",
-      "title": "Pernod Ricard takes India to court over Scotch whisky tariffs - NewsBytes",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2VrYVFjQ1o2VkphUHlWTU44QnZReTA5V0FZNU9EOHJXd2pRRDJiRm9KVUJMWkNWYThCSDA3SFpieWN4VzNrQjBGYXFYXzhQdEcwaE5MTEE4ZDU3c0ozVUNITldhOEdoQm5mUkRnYkhKOFVRQS1oYkxBMktWdHNrXzVmWkdkYlRxQ0lxUEVGOHZGbTgzZVlkMWliaHNoSXRoWGdMUlo3NXJET1dCamQ0?oc=5",
-      "source": "NewsBytes",
-      "publishedAt": "2026-12-02T10:21:43Z",
       "category": "industry",
       "language": "en",
       "region": "international",
