@@ -1,13 +1,46 @@
 {
-  "updatedAt": "2026-12-17T09:45:51.325267Z",
+  "updatedAt": "2026-12-17T16:31:42.743860Z",
   "count": 120,
   "articles": [
+    {
+      "id": "8cde9780e542dbf048a3",
+      "title": "ウイスキー×バニラの香りがたまらない...！ 「ジョー マローン ロンドン」のホリデー限定フレグランスがこの冬のお気に入りに - MEN'S NON-NO WEB",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oUGZQdHNkUWpvRFQ2RWhYejBnc0drVmR2NzN3ZWJjbWI2aGw0WkxyRF9uNW5nNkV3S0xVUGNuM0l0ZzVGUG9nU2hzRnVkSjB1bkF5akh3T2xza2dq?oc=5",
+      "source": "MEN'S NON-NO WEB",
+      "publishedAt": "2026-12-17T13:03:59Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
     {
       "id": "dd93160309c71244e549",
       "title": "In the blending room: Chivas Brothers’ Master Blender on what’s next for Scotch - The Scotsman",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWC0wMnVJRWxYZV94dkx3aTlhWEJxSHhRcWRDY0R4WmFBRDhBVFpHTjc5eW8tMUVUcWZWZm9LYU1EZ3QteXZuNmhESkpnUS1wTVI4eWY1cnh3WXdiN0tOUUtXWTc0dThRTmZKQjR6bXJHX3JhcktnX0tnNm1zYWZzbGxhcmp3c2gzaEgxWmY2UDlYZHFqbjRSODBhbEQtWVoxTVNfOEkyVDQzZ2pQSXU3Yk55aUdNY1E0VTlJ?oc=5",
       "source": "The Scotsman",
       "publishedAt": "2026-12-17T07:43:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "bccbbf4689a73575a9b2",
+      "title": "シリーズ初の6年熟成ウイスキーにオリジナルスキットルとステンレスグラスが付属！ANAがオリジナルジャパニーズウイスキー「蒼翼」第4弾を発売 - @DIME アットダイム",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE43OXFlM2VSN2Znbm9YMm9fX2hyN0dEbTY2aTJMa29kUi1SWFQyQkdsMjlka2lPcm1YbUlYM0dRLW9GTUV5?oc=5",
+      "source": "@DIME アットダイム",
+      "publishedAt": "2026-12-17T07:02:11Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "6b45aa4c07bb0eae8797",
+      "title": "Annandale Man O' Words Double Oaked Bourbon Cask (No. 553), 60.3% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ0JZMG50WTlLNUk4OFVTSW9zRjhuM2FzU1QyTGRNLWNwTWxtU3V1RXRhdnRTcU5TWWFxbmFlUUlpdFBpZnBSWFBQdW5DMDJSMTdFOTItdWc1azRMTVBWNWVpU2V1SWFzUU9zeGFOaklXRjZ2RDAwamlkWFhhVUZoa2NSY25KY0hwZDhyTUVaVQ?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-17T05:21:20Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -96,6 +129,17 @@
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TRkJUQVZGQjBzVXZGZUFLRm9SN3NQQ2NjSUU5V0t6dV9XNjhlaDFUZGU4R1F5YUc2clFnb0lxVHZyZktEdEtVOUo2QVhBMkpadU92dkY5U0NTZkYt?oc=5",
       "source": "Whisky Advocate",
       "publishedAt": "2026-12-16T20:01:03Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "d269938df87ddefe9b75",
+      "title": "The Sassenach X Outlander: The Jamie Fraser Collection, 46% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQzVPTU1rT3M1SDUwQWtxWmtDWGtZWmZHcF92ZS1sVURIYlkzNEVJU1QxUVdzdFhCcHlPcE01MExvQ3c3ZnpZUlVRZlJqeloweDhGc3hRUnI1RzVIOVNtWUF5YksxUXVTN0N4aGN6aVo5SEVmN2ZPSzRVSkRKbllYM05TcXBHNDVrcTFj?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T19:00:27Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -1096,7 +1140,7 @@
       "title": "養父市の蒸留所で3年熟成のシングルモルトウイスキーが完成 - au Webポータル",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XMTJ2aDVObmlsd0pTRkhkd2hwZnhHR2laRjdVUUNJUDA2a0dDOS05RmxDV3FKM2tuX1FhLS1iMTB2dWZlM1c3ZzlFOVBuaVB0TjN3N2VYQi01NVc2STRCRm9hVFhVUzlJNklrRVd3?oc=5",
       "source": "au Webポータル",
-      "publishedAt": "2026-12-15T01:36:00Z",
+      "publishedAt": "2026-12-15T01:36:19Z",
       "category": "distillery",
       "language": "ja",
       "region": "domestic",
@@ -1277,50 +1321,6 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
-    },
-    {
-      "id": "4e0e4c84a4a38339b8e8",
-      "title": "Rémy Martin launches collaborative Lunar New Year limited editions - The Whisky Wire",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0ROdlZrNGkzbWhnR1NpbFhJU0Q5UTljdHE2ZGw2TDRtSHQzWUNYRV9vR1dxUWNoS2tFSGFYamVScl9zM3ZGSEQ2d0lsWTEyb0ZoaEUwbWkzTnNtQ3pRd1I0SmwyMGpUdHQybHR2V1d1MDFHSVl0YWIzeUVvVmRBeFhWMmhUVWFodWdXbm1qUEJ2YkFHSGsxdW1FMXRzdUxyWF9mV19kVQ?oc=5",
-      "source": "The Whisky Wire",
-      "publishedAt": "2026-12-14T15:38:05Z",
-      "category": "limited",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "62c5abae7c6f3755b32e",
-      "title": "Are Heavy Scotch Whisky Bottles Getting Cheaper for Producers? - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vMmhCWHhJZGlBMWs5QW50cUxuTVhLOHhpREdtTVd4TE93VFZjZkR2SEw5cGZldFhHUkFla3dSUWo3Y0NFNVNaVXBMV2w?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-14T15:35:47Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/are-heavy-scotch-whisky-bottles-getting-cheaper-for-producers-500x256.png"
-    },
-    {
-      "id": "6f9cca476a81c151087f",
-      "title": "India Releases About 1 Million Liters of Scotch Whisky Held at Customs - Vinetur",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWJwTkxabmMtU1ZHOVpTeGFjX1JHcUM0bGhBRlRsSlEzWkVQSmxfVUR0LWh1VVNzY3V5emtKN1lCUFVJMURVYkpOOEJKamVOaWJSTTZ6OW5tT3BOdU1vWDNuWDEtWERRU1FYVUxkRmN4UE44LURtTUJnWjViakRSdVpiRmZQRWNncWZwY0EzLUUxc1lzWXlNQmc1Q0JsRU0yMDRRSVFtY0g4Mk5kOFEtTGtrcXJBbUVn0gG-AUFVX3lxTE9RTV9DRnJoRWVDQ2xnYW1DcVNNSG1ZVm9LbEVfcVhaMGptdnU3OHBXV00yVjAwRXZqSS1hcW5LVG95RlJIZE5JY1pYQnRlWDk5T1JNZFppZTZhaWliTmlXUUJXSkttQWMwMDB1YTRHYWc5QWdfQjYwMzVnaTA4ZDdhLTF2ZEVRNmM3NFhDR2lsWWV1TTNHVXh4ZEQ2aHh3LXNYLUFYYTVveGF0RmJSNkVscHVmSkpQVERnU0FtUFE?oc=5",
-      "source": "Vinetur",
-      "publishedAt": "2026-12-14T14:52:54Z",
-      "category": "new",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "c6f9becff4d9e1f8b2f2",
-      "title": "A £40 Core Range Single Malt Is Aqvavitae’s Whisky Of The Year 2026 - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNm9jdmd6b3FKYlpya2tWN1dWUFBuc1N4VjJXenRSaVlZNTdjSHNDVUpETUp5WnhBUmF0clp6WWplOEYwRzF3czNlMmx5cVIwelByRm80U1A1UUZVbkZwSi1yV25KS3FsT3ZwSVVlSWFxU1h1VHdSNlBQYjBGR2ItSlFmdVQ3aldDdW5sYm8yQ2ZuQmpSSGtTTThaWnFSNmxxMDVUNV9mYlR5eUE4QTE4?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-14T13:14:50Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/a-40-core-range-single-malt-is-aqvavitaes-whisky-of-the-year-2026-500x256.png"
     }
   ]
 }
