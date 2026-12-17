@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-17T02:22:49.189867Z",
+  "updatedAt": "2026-12-17T09:45:51.325267Z",
   "count": 120,
   "articles": [
+    {
+      "id": "dd93160309c71244e549",
+      "title": "In the blending room: Chivas Brothers’ Master Blender on what’s next for Scotch - The Scotsman",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWC0wMnVJRWxYZV94dkx3aTlhWEJxSHhRcWRDY0R4WmFBRDhBVFpHTjc5eW8tMUVUcWZWZm9LYU1EZ3QteXZuNmhESkpnUS1wTVI4eWY1cnh3WXdiN0tOUUtXWTc0dThRTmZKQjR6bXJHX3JhcktnX0tnNm1zYWZzbGxhcmp3c2gzaEgxWmY2UDlYZHFqbjRSODBhbEQtWVoxTVNfOEkyVDQzZ2pQSXU3Yk55aUdNY1E0VTlJ?oc=5",
+      "source": "The Scotsman",
+      "publishedAt": "2026-12-17T07:43:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
     {
       "id": "94991bc17cd44dd08a8d",
       "title": "伊勢萬「シングルモルトウイスキー 伊勢 -2026 Edition-」｜バーボン樽で約4年熟成した300本限定の第2弾 - Dtimes",
@@ -30,6 +41,17 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sSUFNRVU0b3ZCcWNKSEVmS1NLLVF6emtGVUdRRHNnMW50MTZxVmNVQkNjT0xXZEw5VWZWWUYyQXFsUGY5djYwTTNvYkJCZnVWMmdLQnFuSVZRalAwOE9JZmUwZnFjU2s?oc=5",
       "source": "Tasting Table",
       "publishedAt": "2026-12-16T22:03:39Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "437e46bade7dab6af7fe",
+      "title": "Bowmore 20 year old Captivo Oak Voyage, 50.8% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9XMy04X1hoVkhCbzFqWWVfOS1QWWxxelpwbzVCZTRuNE9EVkYtY20wRExjdmNCMURpVUl6a3JTQU5kNFZaU09Na3VJd1dPYnFLY3dBMEtHRW1EM0FEeklxbEFmQnZpZnN5akZvVGhjbDB0cmZVekhIMnNn?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T20:31:36Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -66,6 +88,17 @@
       "category": "distillery",
       "language": "ja",
       "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "f2d78515e3042df22d22",
+      "title": "Strathearn (Batch 3), 50% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TRkJUQVZGQjBzVXZGZUFLRm9SN3NQQ2NjSUU5V0t6dV9XNjhlaDFUZGU4R1F5YUc2clFnb0lxVHZyZktEdEtVOUo2QVhBMkpadU92dkY5U0NTZkYt?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T20:01:03Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
       "imageChecked": true
     },
     {
@@ -201,6 +234,28 @@
       "imageChecked": true
     },
     {
+      "id": "ecf2b77f9dbfa946a56d",
+      "title": "Blade and Bow 30 year old, 54.5% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zc0doWmp3LXRWMHRiNzctSHN0TlRwU0hwLXdWQ0VKa09XUWU3QUhCZHJpSC1tVVpnU0V6dXE2QTk4UEVvZnJOQ3hJQ1pTdFNlcTZDMjRkN0xHckFISnJ1bmFVaw?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T12:21:36Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "764c98e2bd7ae752eaf3",
+      "title": "Laphroaig 33 year old Strong Characters Donald Johnston 1810-1847, 43.8% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcDR0SEJhV3pJYmQ4VTNkZlkzX0wzbFZvc2Fib1JUMFZCczR0MU5odk1taUJ1SnBTcUoxT3JfWU9iX1AxWUp4a1VMU2ZidHJHMUczTkZzbEVrZGEwSFNKWWxXdVhNaTVwTXRhaHF4bGFrYlVsVUVFTm1hUHJqd2cyYlJ0MDNMLWlablMySU1LOXN6SGdUOHQ0QkFkaWREUQ?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T12:13:33Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "c81c154228078bdaddb8",
       "title": "Coors Whiskey Co. 8 year old Blended American Malt, 55.25% - Whisky Advocate",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUFBiNGFkbkZzM0dkZnEzbFNVaFJMaGVxZXVXODZWeUNGUEtycldWdmw4OGtkYmJSSjBXSWtoOWxjY1BOUUNoTlNtd0xBakcyMzZoQ3RZVUw4SUlyYml5NkJMcldwV0xPaWczX0hCUjEtemx2UFlRZWRxT0U5ODk3VEk0VEVOYW9rX1E?oc=5",
@@ -228,6 +283,17 @@
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5T1RfWnB2Um1RUndjRFlHYjZfRHAycVRvcmliY1BJbGNQUjZ0cEF3VjFzNjhxelphSkxGTnRKaXRWbXlEb1dfSTBTY0FsMzl5QjBLQm5GZUtqLTkxcTdEQWFwQldrOWZJYW53?oc=5",
       "source": "Whisky Advocate",
       "publishedAt": "2026-12-16T12:01:24Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "133f763f64c7c2063bf9",
+      "title": "GlenAllachie 19 year old Masters of Wood, 50% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIaW9GRzhveHJfZElxdlg0aGpna2hTNVdyTXhnSWQzSDFHX1E3UzcyTFhTcGNGWWExa290MVBSaFhnOGRSZkZWcmJfY2c2emJBRmxST2JjSmFObmswOXcxMUZibHo4VHNDUndtQXBWZ2hUMEpUMTIwNVV3?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T11:21:27Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -267,6 +333,28 @@
       "imageChecked": true
     },
     {
+      "id": "caf39d9f3ad4a7dc7a41",
+      "title": "World Whiskey Society Wyatt Earp 13 year old American Single Malt, 82.3% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHkyZDZTQ2I3V01kbzM0cEhfUmEzbTcyMHBuLUpGMjd1Y2JWOWFZU3hrSGtNR2hObUxtcDJNbVZGYVNXT3VMUDV0ZV9KdGo1V3JmV2RudDBTX2dTS01LcFphNWk5UnFNRmZDLTNCTm9uMWIwaEJvZWFaY3luT0ItQzYyVFpmbmJESmUwWEZLRlJ0UGd2Yk1xRVVXVTZDZw?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T11:00:24Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "14f5e7c04ac04ca135ea",
+      "title": "Middle West Spirits 5 year old Double Cask Collection Vino de Naranja Cask Finished Blended, 56% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcE16UEVvOUk1MFA0eGh0XzN3MGZsN0ZKY2YyZmdzdkwtYkhZXy1ZRUpmYUZjTlNDQmhMdEhkWWhlWExqUG5xQUNZUm9vcktFYmw1REw3YkxRX0pTQ0p2NG5aaDhQek5JTWtWbnBHQXpnbXZibjZ0T3B6N1NiTUdDQk5FdktaOWRQemhDNEkxVFdjLWI0cW5LQVY5aVBkX2w0dG50VDNUZUxqeDZuWE93UkF1a0VUNjNUSHRDNHZB?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T10:59:24Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "e29552098f9c202e12b1",
       "title": "Proof and Wood Tumblin' Dice 11 year old Bottled in Bond, 50% - Whisky Advocate",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOXVxaHdqeWlteVJWWXdoazh3Q0V0RkQwS2JLdGtqaXZva2dydzRtcnExMDZnczlJWE1semhEWkw1OVRnaUlUaHVTVEhpTUg3M0k2U2ZmNE9kRHJnQnBsYy1udGNGOUlJUnpzMldFWTJ6c1Q0bnYtcnduazNwQkNXbVo5NWZJU2dmYTFTVEhocDQ5WHc?oc=5",
@@ -283,6 +371,17 @@
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUlpOa0RwSWUwbHRDQWJRY0J4NVp0SEw4OUtrS05rb043MEFzX2M0TTYwTWRxUGNVQWtybE83b2lOYjRVbkVwaFIxdXpVNGduVkRNNThERXBDN3NJZEFCYV9xdGJ1UUp1UEMyMHZXdmpHcTVodGdQNEh6azVlZjVLa1EwSzZZQlNfM2NMWVlaMlYwQQ?oc=5",
       "source": "Whisky Advocate",
       "publishedAt": "2026-12-16T10:38:30Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "52c1fafa0acc5591fec1",
+      "title": "Benriach 31 year old Shades of Smoke, 48.1% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1aNjJLYkV2UTlGdUQxU3pnRE1zQUIzTlcyc2UwalBXVklUUXBGcG1rSTRpeHBEeHVwdlVMUHJCYzI0Y2Nwbk5ubjZuYjdLSThCMDJYbzJqMkxLcTVOQkgtMDVlOFlMTDVlZF8yUmpjb3BEaDlSQWtZ?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T10:30:44Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -311,6 +410,17 @@
       "imageChecked": true
     },
     {
+      "id": "8df10295e13e9b9ad998",
+      "title": "Compass Box This is a 10 year old Whisky, 50.5% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhMDFJS0Q5VUZXWlVVS2wtSnpuWlk1R3BDUlMxa0ZwdFZxeWlUQjJjMzFudkhYWnI4a2F4NEJKaDRrb3Q3X3daTE1peEY2eXhPb3RNMUtEWHZFN2loTjh4cHAwUENvNkM5ZXpIclVIWTV4c0lrQTdrMmd4Vk0?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T10:11:28Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "9c1a91ef07b5e865433b",
       "title": "Aberfeldy Celebrates Hogmanay With Exclusive 14 Year Old Whisky",
       "url": "https://thewhiskeywash.com/whiskey-news/aberfeldy-celebrates-hogmanay-with-exclusive-14-year-old-whisky/",
@@ -322,11 +432,33 @@
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/aberfeldy-celebrates-hogmanay-with-exclusive-14-year-old-whisky-1-500x256.png"
     },
     {
+      "id": "0fc034dd6913898cfee3",
+      "title": "Independent Spirits 11 year old Craigellachie The Octave Project Rye Octave Cask Finished, 64.7% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORk81a1Y4X0Q3RzBKUmJIN3ZxTDNOZ1dzdlhQTkh1d0NMVWJLTEx0QjlPRkd6eEk1MkcwSF9Zb2E1S1lLQ3hYQkZ0Z0dKeE5OMUIyT1B4OXB2YjNvZ1ZiVUtuVmUyRGs3VUlWZ2xVeU5MNkRmb0ZGNEdIS0dpeDhWWEhTZmZaZk5fSW05akYtcHZLaVlLNXJDS3F0NTNHX0g1OThXMWotQnhwOWh2WlpGX0U3UU5FSmlLM1JXRDZB?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T10:03:21Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "f44560b7e2e2558a83a6",
       "title": "Annandale 10 year old Man O' Swords Single Cask (No. 523). 60.3% - Whisky Advocate",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSU1Hbld4THNIOGxkeUhaOGdtTmdBS1N1QS1pbGNOM0NDUEx2WGxiZHJURzBjNEdMVFNMc0ZtTUVhZTlZZjhXbnVxd2xReThMRFhzVXR0U2dUeU14a3lUZzd0dXhCUXBlcDRzaE1XZ19rTEtEbmxsQmNfZlBFRHlobEt4NXBJcktMZW81SXF3?oc=5",
       "source": "Whisky Advocate",
       "publishedAt": "2026-12-16T10:01:58Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "8b638690fae75fdb43f4",
+      "title": "Hibiki 12 year old, 45%, - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zUW5WekhpbVphSG11d1FJRWUtbFQtWTlTeE5Yak9HUGhPSklkZkhOQTh2T0txVXJIOGJkTEppcTlnbE9vTEVaOTRPUUdZdmZuSGtQSm1NajNNUHVY?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T09:55:09Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -396,6 +528,17 @@
       "category": "limited",
       "language": "ja",
       "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "da3a3101cfc279cd2ff9",
+      "title": "Deanston 17 year old Orange Wine Cask Finished, 53.6% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPek4zNXR2MWtlemRMTVpKMFpacnhQWFlFT1drSGFtb2NFQXZXbDVKQ3VzOEEwZ3g1Vy1RS1JRa1FmbjRUREhjRzlPbHF2U2dCRXNlcGlGRDBNcExrYUlOTkVmTFBSSE1xN0lwT0dLMWJwSEVUM2V2NUI1cGU3WkgtTzZJM2E?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-16T09:03:54Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
       "imageChecked": true
     },
     {
@@ -1178,149 +1321,6 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/a-40-core-range-single-malt-is-aqvavitaes-whisky-of-the-year-2026-500x256.png"
-    },
-    {
-      "id": "fe08446c0337fa375a69",
-      "title": "The Macallan Whiskies Ranked: Is Any Of It Actually Worth The Money? - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE54T2FxMWJHRElFVlJvVndxY0dhaXdMSDBKYnB2QlIycWpIQ19Xa3RURTRqaWtkc0xmc0JIb20xZVdxMFNlZmxkUnpkS2M?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-14T12:44:33Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "d8f3bc71e80031a72cbc",
-      "title": "CaskMatch launches commission-free private marketplace for Scotch whisky cask trade - Larder Magazine",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTmZGRDkxNDJCdmh4TGhPUktWR1g3WFpwZnFJZDFlcjM0cFdxN0s1enB0dWpveXRNc0FTdnpGckpNWGFQNTRFLVFQWGhZRFlZaEdNVTNTdmRYRzRCd1BXdFM2Q05vczBFX0lkdG9YcVk1UVpKV1E4bGhfVHJrYjE2Z2pCRzdKQW43bnRfYkVoYVJPbmhkWllvMm9wYUo0cHNEby03b1dka2hvOWRZ?oc=5",
-      "source": "Larder Magazine",
-      "publishedAt": "2026-12-14T12:32:00Z",
-      "category": "new",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "5f26a508c76cc02ade97",
-      "title": "Scotch’s Biggest Peat Source Is Running Low — Here’s What That Means for Your Next Pour - Food & Wine",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSEhSZkc5d1g1cWtGTzIwdlhncFVPVld0X2FwemdCRnNTVk9zNmRadVFiZHZ2QzlVWTVNaVRPY0k3SEtKRWNJMnN1SlpnSllaZExqLWg0U2xWSkxPZDF6bWpMdjJaYzlZT25IWF9DQ0lVS3p1N1ZWN1h3UHluZW1mU3l3?oc=5",
-      "source": "Food & Wine",
-      "publishedAt": "2026-12-14T12:01:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "09decc47431a3ed18a04",
-      "title": "World Spirits Report 2026: World whisky - The Spirits Business",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMlEwZktpUVVmeGNpWDF2Tm1CUlNwSk14NjBpRnJ0MEJqUFp5Q1BQSGtPQ0FBT2JHMUZWSG9wbFFfZk1JdGFoemx6MXBvNjZLTS1mZzJJVzBjd0tmeEFxU1doYnk1aWs5dWUyelFhT1lTcHFKdnpIQS1BNnNaZ054V1BuMUFDU0c3aUE?oc=5",
-      "source": "The Spirits Business",
-      "publishedAt": "2026-12-14T11:42:13Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "399a74470f7923758155",
-      "title": "Scotch whisky fakes: Africa’s battle with counterfeiters - City AM",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYWFRWbURuZXlSVVZndmY4Q3Z4ck44U2dReHRmcFFNNzdSOXJJNk1rYkhuZ2p0bjc0NG0xamo1ZFF3eE1wNWFJdjJvV3paUjR0M2VvWDlqNUJURVFzaHdwek5fcFFQaG85?oc=5",
-      "source": "City AM",
-      "publishedAt": "2026-12-14T11:33:40Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "8f24b782c8bfeec95243",
-      "title": "India releases one million litres of scotch whisky after Chancellor visit - The Grocer",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNS3JRTjZ3Z2liSHl1bGVST2h4SC1meXpDckk2dUdqSERlNVgxVmxCTG5XTWQzME0xaEFrZVhjelc5cUlRUmU1SFZ6dG5LbDhyR0tVcDdZR0NQX3F0WVpHSmt3MzZxaEFnOUZub0dEdFc0aUhHMzk5QnhYajZaQTJnTHBZRktEbDhZRE83ZGtycWx3MU56Sy1xZE9LZVctbDVkcVg3ekNIeGIwelgwMXJ1UWo0dEpEZ05faFB0bE5n?oc=5",
-      "source": "The Grocer",
-      "publishedAt": "2026-12-14T11:22:42Z",
-      "category": "new",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "ce144a523dc4a443ac3e",
-      "title": "養父市の蒸留所で3年熟成のシングルモルトウイスキーが完成/兵庫県（サンテレビ） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORXFKMXdXSE0zbExoSElqQi10UlllYklLM1RLbnhFazMxZUtrREptQ2s4Ylg5Vllnd3FFWDJQdi1UYjBJMm9XLW9SR3ZHUnZlY3RZS1dZOGhVVThFMUppR1Z0MFNHa2ZheFVrRjR2SU5mZXVDOUowRGFjR0NoampoNjMzUndyRUZTVGdXVGlR?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-14T11:11:04Z",
-      "category": "distillery",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "cc8be6659354378988cb",
-      "title": "【三郎丸蒸留所 x 富山グラウジーズ】オリジナルブレンデッドウイスキー - 若鶴酒造株式会社",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xUE1nTG1GaWR6aVVBOTRmVEM4ZjRzMjZtRV9ELUVDLVY4Z1JJVWJoTDVQYW5rRUx5QzdIUUt3aDZLTVNJdlBmVW9tLW1Wa3lENHVZVkRrVFVDV05ZX2czUXdENnEyU3JCU1h0VU5wT29PajJ1blh0Y1ZPQUpueU0?oc=5",
-      "source": "若鶴酒造株式会社",
-      "publishedAt": "2026-12-14T09:14:35Z",
-      "category": "distillery",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "0fbd4fd3823cdf28e76e",
-      "title": "ウイスキー「山崎18年＋12年」セットが1等の「超高確率みくじ」第8弾発売。「白州18年＋12年」「響17年＋JH」なども - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zRjFsbndMcnBLWW9ZbktsSGl0S2h5N2tOclprQUJlUEhna0ZRSnZPRDNFckp5NEpiM1hjRFFLaGNXdnA2NlZqYjhJTnVfZFpPNml3cTdaZTVEZE92N0F4UUFmaTVFdjN0ZWo3UUdOd1g3dWsxU3FrWXdGa2dWQlk?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-14T09:13:00Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "ea8487ca3493bef63e48",
-      "title": "＜画像4 / 7＞サントリーウイスキー「プレミアム角瓶」が新発売！試飲会で飲んでみた - ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MNnJaVDVNeFhnbHJQZDd4TEZZN0R2MHAxdUlkQlJPN01DUXotaDY2UFZmYk9nSWZkZDZTMmVQQ3AyVk9fZ09hTTdyc0wxeFlPUGU5emx3RTJyOXRma1A5NWQ1LVNPZUJP?oc=5",
-      "source": "ウォーカープラス",
-      "publishedAt": "2026-12-14T08:27:50Z",
-      "category": "new",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "c5a1ee80e015d1ac3ea4",
-      "title": "Scotch Whisky Cocktail Brand Secures Over 100 New Stockists Ahead of Christmas - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQb0dLMDFkTmtyRjY4R2NOSlEwb2lTWTl5YzExaGpmSG9raGFPZF96VURLMld6ajNsNGFpZmw3eFpvZUNJSHZienZYNk5rOFN4aWlTODdnTjBNeDVTbUd6Rk96TW1GeGx6R0Y3dlB6VlNiU0hud1J3TUVxZzRIMFNKWG5GV0FFU2ZxcTc4bHUwRWhQNkRlcDMzVjNKS0thV1d3OUhjSDdvM0VoeTR2M0NlRmVlb2tTdjE2dlUtVFVR?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-14T08:00:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/scotch-whisky-cocktail-brand-secures-over-100-new-stockists-ahead-of-christmas-4-500x256.png"
-    },
-    {
-      "id": "86977cdc2077ef9f7237",
-      "title": "Weekly Recap: India clears Scotch cargo and Royal Stag leads whisky sales - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX1Y4UnhjWXlxNjBLZ3c4LU5pSkZycjRGSlF5cUw5d1daWU1YS3hMWm9aYldHYTc5cGwyWlVHT2wtazlobHltT0pTMi1HXzgxQ1k0UHA2U01tRmhmak43R040U2FSVkROWktpUmlvRHFvX2pwZ2YySDk2UjZYbUVFMkRlbExvTDA3NjlnNEwxSFJaZ2NJOWZXaGtVSE5GMXRoVUgtcXRFRkNzVUdfUXVYSk1MaUdHdHl4b3RKdS0xWmRvaHdCQjhHV2NDYkdOdWs?oc=5",
-      "source": "TradingView",
-      "publishedAt": "2026-12-14T05:00:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "bcd8b33f94fbad5cd1fd",
-      "title": "This is your life in single malts — the bespoke £100,000 whisky tasting - The Times",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOc2ZJd2lyY1p1eEQ0bG9iWjZDaTM1b1o4VFNPWl9fUXhualZKTG9IU2F5cTh6QkhkaHNab0J6OE5OMkFocERZQXVyblY5UzE1S3B5aXlNOUVURTlQbVBNTmctWGYwY09KeHp1VGdFU2h2bU5GZE0zY28tYXZZcGFlSmd5Z1VBSFE5dVhQbGFXSi1jaFRqV241eC03aXR1Ukw3NXI0UXk3ZHNTdXNCclE?oc=5",
-      "source": "The Times",
-      "publishedAt": "2026-12-14T04:10:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
     }
   ]
 }
