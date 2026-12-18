@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-18T00:32:32.257838Z",
+  "updatedAt": "2026-12-18T06:33:10.266277Z",
   "count": 120,
   "articles": [
+    {
+      "id": "6e96bb53acf450c75b72",
+      "title": "豪華講師陣によるテイスティングセミナーを全8講座開催！ウイスキー・ジン・焼酎などの大規模試飲イベント「ウイスキー＆スピ - ニコニコニュース",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DYlVneVlHTkZSUXVvMHNrZTN6MUo0MXlaN2t2RW9xYldGQ20tMFlpcDRIVndmcnFCcmY3SF9jWFllTDctWUhXR204VnRNOE93bDhHMWpIdzFXWHJ0X0VsV3F2aXdoRHV0SGZlN3dtX3E2RndyaVE?oc=5",
+      "source": "ニコニコニュース",
+      "publishedAt": "2026-12-18T02:45:43Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "3552670d51e0ba5a8e09",
+      "title": "【マスター・オブ・ウイスキーが特別監修！5つの樽の個性が織りなす重厚でスモーキーな味わい】「シングルモルト長濱 PIN’s BLEND FIVE CASK RESERVE」数量限定発売 - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pSTF1R1YtbUpmSmQ3SHd0MUgwcDVDekZIWlBRRjZoM21LUTBCbWtNREhxbjRmX1gxaHQw?oc=5",
+      "source": "Howl.Link",
+      "publishedAt": "2026-12-18T02:45:03Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
     {
       "id": "73434170fd3a925620e6",
       "title": "One of Scotland’s Most Underrated Whisky Distilleries Dropped a Superb 32-Year-Old Single Malt - Robb Report",
@@ -9,6 +31,17 @@
       "source": "Robb Report",
       "publishedAt": "2026-12-17T22:00:00Z",
       "category": "distillery",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "fdbee014f3a58771ba08",
+      "title": "Old Forester is set to release its newest bourbon in its small batch 117 series - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQU9mcUN3ZG96VjlEbVR3TjVyY3hGR2oxTFU0RVE2NWJxWFp3ZHpMaEhDc0ZfblRPZHp5Qmt1eVF0TjhVMmxESjB0OUlVOFEwYjBLcUN0MTVRZGN1Zk5rZVRSU19XV1A0SzBESDBUbnczRko1ZWRpTEF3NlppV3pBYTRxTXhEVVd1YUxnUmxwbGlzaXpU?oc=5",
+      "source": "Yahoo",
+      "publishedAt": "2026-12-17T22:00:00Z",
+      "category": "new",
       "language": "en",
       "region": "international",
       "imageChecked": true
@@ -27,12 +60,34 @@
     {
       "id": "443c6bf1668eb1e3f068",
       "title": "10年かけてウイスキーをお届けする新サービス「時をたしなむウイスキ」を販売開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EYXJfUlFiTk1TeHdsZGhlOERfdl9LenlVcGljRXkwYzJGR212Wk5mUlNCUjFhTGFYcUQxWkFOdngwUThKVGhDU28yaldBa0wzdExQNURtYjlUckVuRld6ZHlsR1F5R1RTaFR6QkdjZF84aTZFdjRWTA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oZnprQ2hkVGlfNXdCUTZNTnhhVGppNkxGZVFQRExLY25mQXRiejkyOXZMdU1rSURzQS1WRkpvQi1fV2hkOUo2am9QTmxrbzVwUVlhWg?oc=5",
       "source": "ニコニコニュース",
       "publishedAt": "2026-12-17T20:21:22Z",
       "category": "industry",
       "language": "ja",
       "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "7e4666a9654b3762083f",
+      "title": "Whispering Waters 36 year old Balve'ddich, 51.7% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kSXBnNzJ2a1p4UUFxaWJ4YWQ2eVJpeHZ5eC1FUGM1dE5kemR4QUEzVVg4UnZTUHA1X25BcTNRR1VETkpGRFF2V3U5N3hWeV9jbnl4bmI2RjV5d3JhNmppYW1FV0hsMUFYSW9fU1pobWNISEZiZlNQd1NCcEM5Zw?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-17T19:33:01Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "765d114499267bd9e66d",
+      "title": "Boann Legacy, 40% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JZGRJZ1U5aGJMWHRIaFFtOW5CWU16S3VNS21VTnBiZmtNeTAyY1Etc2NUSU43aklxUVp5aDFKbDZTM09QckZmVGFLNkZNc1p6SFRIYQ?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-17T17:32:59Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
       "imageChecked": true
     },
     {
@@ -58,11 +113,33 @@
       "imageChecked": true
     },
     {
+      "id": "71bcfaa998bc762500d3",
+      "title": "Old Elk 10 year old, 52.5% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aWVBiYmZES0dicXk2QUVqRi1KeWRGbzM0cXEwLUN0RlVwdFJIVGEtbkxnN0o2cjh3NF90aE1RbFlESHJPN0JzbklQclR3SjBPZmFZSDVHTEpsbU91TC1ubw?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-17T17:30:03Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "6ad61103f90b0fc06ef4",
       "title": "Edinburgh Whisky Innovators Reveal Hat-Trick of Experimental Single Malts - Edinburgh News",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcU95N2k5aW9lVUg1SEMzMV9FNUt1MzlxQy11UGowaHd5dzY1MmM2aXFvdF9wYjk3aEF6a0FyTHpFbENCcmo1bjItNVlfSE51d3YxcWRkT3pXUkdocFVBcnBfSjBxTm1OQXBJMll0RkVmclVRdGpBWmFqaUhZX0gwVl9fVGJOOVZkSnNOY29XSXlkZkNOdnZiLW8xQVJfQjdRajBZMmppVXdhbHVNcVJ4VzhYdjdVS3d2dl9MRnFpaW1TaGpGUDVDU1hYUQ?oc=5",
       "source": "Edinburgh News",
       "publishedAt": "2026-12-17T17:09:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "44f625351504c142d02c",
+      "title": "Teeling Small Batch Santa Teresa 1796, 46% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTZlJCZmx5OEdwN2JKSlFJUThTYlNCZ3hfSEVCamg4WWRnN0VFYUJyTnJ3RWNQRWQwc0JGc1BSbUN2WGp1c083M25qaHlLandROUVGUXZpUDVXeU9ZTFFOTmxsbm5SOGpRZ2xOdUQxNXRnY08wV3c?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-17T17:04:08Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -264,6 +341,17 @@
       "category": "industry",
       "language": "ja",
       "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "9b137728b2bb8e57e82f",
+      "title": "GlenAllachie 21 year old Cask Strength (Batch 7), 51.9% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTFR4d0d1NG5EVFk4VXJra3ZqekhyM05CVVg5WGNZbzN1M1JpRU5mNWpkdzNONlIxcTQ0ek44N0F5WGM4RmdTRDZod3hzdW1XenFoOUJtUnVXR1B2aGxod3ZwVUtyS3h6XzlOMVRMY1VrTy1Mckg1bGdXOF84WDBLTzAtUVg?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-17T06:31:43Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
       "imageChecked": true
     },
     {
@@ -1061,7 +1149,7 @@
     {
       "id": "e8eac27d592871972ec8",
       "title": "India Releases Bulk Scotch Whisky Shipments, but Tariff Dispute Continues - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY01EalB2d2hTUzBpMXo2WUJfOFcyWk9RUFhxdzUyMXJBTkVwMHJMZU5IcFRHX2tZSERsY0hKQWdON2pTLUZUTVk5b3ZualptX1FzeXBEVUUxNEViUEoySlJpbi01QUJCdGxxQlB6Uk5GanJqZVc4ZnItWVl3S1Nxc1FWeUo3UmhIZjd3TlhGUjJpUmlmMjBfRmJQTG9qaGlnbXNzdkJPZUFjMkh2cWVrR29XQ3lFcXow?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBabFhlRkMxYmdXbW5TZkhQQjhvdzdTN3ZmZE5yNFdfWFkzdE95dGdaTXY2dnhQMGRNU3k1NV9HamFQMGxnRWxEY2JJdk8?oc=5",
       "source": "The Whiskey Wash",
       "publishedAt": "2026-12-15T16:28:06Z",
       "category": "new",
@@ -1162,7 +1250,7 @@
       "title": "All Whisky Winners From The India International Spirits Competition 2026 (Phase 1) - The Whiskey Wash",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTlN4TmU2SUpBZzlVMUdTUndCS3NRMXF5X256VnYzZVRISlZOUVAxSld4MDJxUC1wOXFqZWhuUmdCR1RYZWc1QzJibkhfeG5MWkJCTnZSandQcU5ScndQV0xyT2R2T2JNZE9IRjN6MG1GS3ZYNWxndFhyUnhiR2x6dG5nenBRaUw3N2h6a2hKYjJZR1cza3d0dWtxUkU4cVJqSTFucmdBb2xCZGxSaXFGYmlUdEhyczR5U0NFUE1XeDE?oc=5",
       "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-15T12:44:55Z",
+      "publishedAt": "2026-12-15T12:44:54Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -1202,6 +1290,17 @@
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/devans-wins-four-cmb-medals-for-gianchand-whisky-and-gin-500x256.png"
     },
     {
+      "id": "407cad985cd7da973b31",
+      "title": "築約90年の木造校舎がウイスキー蒸留所に生まれ変わる 大麦・水・樽材まですべて地元産 北海道当別町 - TBS NEWS DIG",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51QWNsemphQU1kSGdNRE5xZGthN2x2MG10TXM0dFYtODdFUmpUNkRIQ0tuMk1VdlE1UzYwN001UnhBTVNOemZjZ1pxSExoUU1YRmhIQVJ4R2FwZw?oc=5",
+      "source": "TBS NEWS DIG",
+      "publishedAt": "2026-12-15T12:05:00Z",
+      "category": "distillery",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
       "id": "89595cb34e5fdf1af2fe",
       "title": "Whisky distillery crowned best in Scotland at prestigious awards - Helensburgh Advertiser",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdlExeS1EY2s0SlpSNTMwUTVYaERtVHlVZUE0MVVVOW1reWt2X1VaRUpScC1vT2dsSzdvNVNMTFdvS2RQdEU4VXloNEh2cFpEdXl1MWJaNTA5UmVBNDA4dE9VVW5BN2w0SG1HOURDNm0yNmxLQWhCZmVpTEczc0tHODlpS1BDZWd3a3Zac256OGFHQU1paER3QzVjeXYtMWFJb3ExWDY1M2RodFE?oc=5",
@@ -1219,105 +1318,6 @@
       "source": "ScottishNews.com",
       "publishedAt": "2026-12-15T09:52:51Z",
       "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "7e899fb320e7240633b7",
-      "title": "ウイスキーの新たな可能性探る！ 互いの原酒と樽を交換 新商品開発へ 鹿児島（KKB鹿児島放送） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yN3RQNGZjVU1nY0VRSk5nal9KWjMycm9nZ1VxbS1oSHNmS2JvVlVrT3V2MVJaNkRtRWRRWHA0bldtX0NWOXlocUsycnd5NHNOT2dXaGFnQ2ZZS0N2b2NGZURabnpzdnI0al9qN1VySXd0WThVeDlObGZYTkNTZE0?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T09:52:08Z",
-      "category": "new",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "d4423e7a4c8fc52d22ac",
-      "title": "Isle of Skye Cigar Reserve PX Cask Finished, 46% - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44WFM2MWJONTg3Z2FieDlael9xb0QxQUxmdlNUZTR4OUJDN1E1ODR1eE1uSXJvU1ZNQTFLem5sN1lFZkhQUmlFWGExVEl6S29teDZXVVcxSG9WazR3MDA0X3JxM1hLdUktQVFsSmYwT0ZSTDJsMS1UelFnVTQtUQ?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-15T09:33:38Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "407cad985cd7da973b31",
-      "title": "築約90年の木造校舎がウイスキー蒸留所に生まれ変わる 大麦・水・樽材まですべて地元産 北海道当別町 - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZYjFIaEtzN3JsN3NOcEdtQ2V0OEc0akdBMnFjaVdYcms0bml3TUUwMUFlbWN2SkFsRGdtSVhjXzRHNDJ3VkhoTi1XWVFyVWpDZkx2R05jX3RfdTNSUkFFYnhISHRLOGZsZnkyZXYtYXYtV2RqN3lCZ2dNc1ZZelE?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-15T09:08:13Z",
-      "category": "distillery",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "dd594cfcf4547aeac381",
-      "title": "築約90年の木造校舎がウイスキー蒸溜所に生まれ変わる 大麦・水・樽材まですべて地元産 北海道当別町 | 北海道のニュース｜HBC北海道放送 - TBS NEWS DIG",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51QWNsemphQU1kSGdNRE5xZGthN2x2MG10TXM0dFYtODdFUmpUNkRIQ0tuMk1VdlE1UzYwN001UnhBTVNOemZjZ1pxSExoUU1YRmhIQVJ4R2FwZw?oc=5",
-      "source": "TBS NEWS DIG",
-      "publishedAt": "2026-12-15T09:07:00Z",
-      "category": "distillery",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "0e3f61b2d52bf17a8017",
-      "title": "Whiskey Thief Named World’s Leading Distillery Tour 2026",
-      "url": "https://thewhiskeywash.com/whiskey-news/whiskey-thief-named-worlds-leading-distillery-tour-2026/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-15T09:06:42Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/whiskey-thief-named-worlds-leading-distillery-tour-2026-500x256.png"
-    },
-    {
-      "id": "febb16e9d0f38b78a635",
-      "title": "Bunnahabhain 12 year old Cask Strength (2026 Edition), 55.8% - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeElXQTBzMEh0VXVXYjMyMHdibXkxNndobzh4SDVmaEEzR3F3OGREZ244dllEOVBOZkhDVHM1VmkzMzhyUldBRXNueXhZdm1xSWVyVDVEaVJnNlNOTmowSk9vSi1ldVI5QzdGNGhlQ216bU1mWWs5QV9EOFZxLUx5QU4wd0R5TWJiYm1B?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-15T08:55:08Z",
-      "category": "new",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "fa79f66133074844b36a",
-      "title": "Rare Character 7 year old Hurst Knoll, 50.5% - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTU5WdjJOa1VlalRaT0RDd3BYNVU1TW5kS3c3OGxaRmJaNFprTThveWxaZ3FJLVhON2JwNUd6OVYtb1RSLXNMMy1FUXpob2JBcnlmWVd6NzlFWGQzcU5WRUFWUVk2bUxPWWRBamRrcmo3UWRVRmxONQ?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-15T08:55:07Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "44fbb41b627148f1195b",
-      "title": "UK PM Burnham pressed India's Modi for resolution on Scotch whisky - London South East",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNnMtUkprREN3QWpOUzlxcVVzbnhYTXdjVzZ3T1l3S3VkZ1FKRVg1LWV4cklob0NnVElUaHREQzMtNWVTbXV6b2VMODJlZ2h2djlJTXprS3FSRnNxa3BZbXpfWFBoUnIwd0pjaGhBMU1tVTNUVjJVYWlsbHBfMWh5UEh5WXZHWEVQZTVRWDQ1cm1iWW5hTkdzOHVEOU8wT0lmOEZiZEc0NU1HQy12RVpnMWdjdw?oc=5",
-      "source": "London South East",
-      "publishedAt": "2026-12-15T08:54:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "987d95f1c54af1be6616",
-      "title": "Bulk Scotch whisky under India-UK CETA: CBIC directs provisional release of seized consignments without security, pending classification dispute - SCC Online",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTHFUbUhwM09ERjVDdnRkdVZnTFIwWDNrdjNyZWRaTmpXb0VpZU14LXF4dC10aERvV2p5SGNRdU5hallPTGp3LS15SFVFVDlaVUpiNWl1TlRPWnZFUGp4NUszODdha2cxS3g0VV84ZmpNMTBEel9CQldDUHRSQU9vWXZtY3Q5Qk9ZV0xlR0lLSzREVTloY29LMURMbjktV1ZTdExPdlhNTXozaGFuM3daUUJIWkFseHBBU2lDdnlyWDc1NlZzbWRn?oc=5",
-      "source": "SCC Online",
-      "publishedAt": "2026-12-15T08:30:57Z",
-      "category": "new",
       "language": "en",
       "region": "international",
       "imageChecked": true
