@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-18T13:50:22.259676Z",
+  "updatedAt": "2026-12-18T18:52:33.284789Z",
   "count": 120,
   "articles": [
+    {
+      "id": "a42c75d0253598d8c274",
+      "title": "Drinks giants resist Indian demands to reveal Scotch secrets on labels - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcHhGRXE5ZVR6Wm9jSGY0eXNDSlppOUh3bzJyMXNxZTB1OTFMUEhISzhYanNTbW5NbG1QVzFQNS1iOXNrUG9VX0Zqd3hKTlRxTG1adml0SlI4NmI0NVAyTHIzejJUQmVpU0ZHTG5XZktyLXU2U2VqZ2dtUWxMaU5EbDVXTThIUDlhRzFSMXg2ck9MSzhpS2xuUzROS216UnZBMnpwRHRGdlR2SWlocVVXMjdB?oc=5",
+      "source": "Reuters",
+      "publishedAt": "2026-12-18T18:14:56Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "05c6a29f6377d4e53776",
+      "title": "Suntory Has a New Plan To Win Over the Next Generation of Whisky Drinkers",
+      "url": "https://thewhiskeywash.com/whiskey-articles/suntory-has-a-new-plan-to-win-over-the-next-generation-of-whisky-drinkers/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-18T16:00:13Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/suntory-has-a-new-plan-to-win-over-the-next-generation-of-whisky-drinkers-1-500x256.png"
+    },
+    {
+      "id": "df7c7958e19239865331",
+      "title": "Aldi’s Scottish gin and whisky crowned among the world’s best - Retail Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUEJtTUgxYmdaMWdjNnlMWnAzUVhyYWhYWmotWVA3ZlgxY21sOF9xM0dCQnpXdHBvbHBJSXB6WkRvb0pXQnF0Ukx1eHdMX29LNzR6SzdlakFtNDVhZG4yWFNjenhaRXlhUEpSZTVQVTJwcGlsTktGcUxDOVMxcFBTaVg5SFVGZXNkTkUwZnRhVQ?oc=5",
+      "source": "Retail Times",
+      "publishedAt": "2026-12-18T15:22:30Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "793c9b2318956231b9f5",
+      "title": "Octomore 17.1 Ranks No.6 in Whisky Advocate Top 20 of 2026",
+      "url": "https://thewhiskeywash.com/whiskey-news/octomore-17-1-ranks-no-6-in-whisky-advocate-top-20-of-2026/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-18T14:46:06Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/octomore-17-1-ranks-no-6-in-whisky-advocate-top-20-of-2026-500x256.png"
+    },
+    {
+      "id": "c61ab2738d000b3f53c0",
+      "title": "How To Drink The Glenlivet 12 Year Old: Getting The Best Out Of A $40 Scotch",
+      "url": "https://thewhiskeywash.com/whiskey-articles/how-to-drink-the-glenlivet-12-year-old-getting-the-best-out-of-a-40-scotch/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-18T14:30:44Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/how-to-drink-the-glenlivet-12-year-old-getting-the-best-out-of-a-40-scotch-500x256.png"
+    },
+    {
+      "id": "7dbf9c1a7aac631430b6",
+      "title": "Auction Update: Johnnie Walker Makes Auction History, Bowmore Goes Big, and Bruichladdich's Yellow Submarine Makes a Splash - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fdHFFWEhSVi1DbGp1YTRFUmFoOGhtTjhkckRpWjU0WEZKU0NOV0ZDcllidHJXelF6eUhfa0xwdjZCd1VtY2VNZmJ5eS1kVTdpTmZ3eVpPTEZBTjdHbUtLV1Q1SVlXTVlkVF9OeFFOckRmcWdFaWc?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-18T12:55:08Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
     {
       "id": "f50e6024adac3fe46dda",
       "title": "Highland whisky distillery wins world's best tour title for third year running - The Herald",
@@ -23,6 +89,28 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/all-whisky-winners-from-the-travel-retail-masters-2026-1-500x256.png"
+    },
+    {
+      "id": "943218aa92743d7f713f",
+      "title": "Tamdhu 49 Year Old Offered at £1,000 a Dram at The Balmoral’s SCOTCH",
+      "url": "https://thewhiskeywash.com/whiskey-news/tamdhu-49-year-old-offered-at-1000-a-dram-at-the-balmorals-scotch/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-18T11:08:25Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/tamdhu-49-year-old-offered-at-1000-a-dram-at-the-balmorals-scotch-500x256.png"
+    },
+    {
+      "id": "19b4ad1d45bd26f874f4",
+      "title": "Built different: Deanston celebrates 60 years of whisky-making - DRAM Scotland",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nSWpRNjhnbUFwQTBncU1mcnZTbWo3NUkxREhzVUVJTGl5bVdnRVgxVlRBdDFJWklFeE5XWk9LOXlhTmNBTDU1bm44MVVNQnVJZkp2YWhiWGdLeDZINUhNUnU2dklCUFI0YjYzMm80NzV1OHd4VXc?oc=5",
+      "source": "DRAM Scotland",
+      "publishedAt": "2026-12-18T11:07:49Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
     },
     {
       "id": "bada55a452b35de6c31b",
@@ -114,6 +202,17 @@
       "imageChecked": true
     },
     {
+      "id": "b234f7e269c4d61c567c",
+      "title": "Interview: Destilería Siderit on making the World’s Best Rye Whisky in Spain - Whisky Magazine",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWFBDbzg3OFFIVmNPMTIwaFhtd1JLb1o5SGFjYldpd1hseVJOQlA0U0RNUWVKWjc2MmlWYXFBOXBlY2JBdVR5MWJscWxNelk5aWFkeHlwOUU5RnFOeWNCdDNkRnEwWlR0QXIxRzIxRlJwdzY5RFJaWmcxLS1EaTlLZ2xXTzNtZEFVTWFPYkttNUVoVzBXUWRQM3hlU2hseHNDUi1taEhVMkFvSWFJR1dZMw?oc=5",
+      "source": "Whisky Magazine",
+      "publishedAt": "2026-12-18T09:42:37Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "622b00ba8a5e66029bb1",
       "title": "What could English Whisky’s protected status mean for Scotch whisky? - The Scotsman",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd0UwQVFZTWJ4a2l2anNJZ3FLRWVQSXdQWXk1S1REeXRQejFHY3pKbHV3MkhUSUcwYWROZ1NzZFl0OEpTT21WRW9YTWhpSVVmZDFWRUtFRUN2RVdBNW9tTVgzeWVZaDV0UUNoMW1CSXByVXNLcEhXdVIyOUxqLVVUcVFpLUxPSHJSSXkzblc4Z1Y2UQ?oc=5",
@@ -125,12 +224,23 @@
       "imageChecked": true
     },
     {
-      "id": "ea8487ca3493bef63e48",
-      "title": "＜画像4 / 7＞サントリーウイスキー「プレミアム角瓶」が新発売！試飲会で飲んでみた - ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MNnJaVDVNeFhnbHJQZDd4TEZZN0R2MHAxdUlkQlJPN01DUXotaDY2UFZmYk9nSWZkZDZTMmVQQ3AyVk9fZ09hTTdyc0wxeFlPUGU5emx3RTJyOXRma1A5NWQ1LVNPZUJP?oc=5",
-      "source": "ウォーカープラス",
-      "publishedAt": "2026-12-18T08:20:27Z",
-      "category": "new",
+      "id": "16902197977bfaf0a8af",
+      "title": "ローソンで568円(税込)の「カバラン ヴィーニョバリック シングルモルトハイボール」を飲んでみた（コアライオン） - エキスパート - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaWdJNkozR3N5eUJZS0dfamRGME0weFNFdW0zR01tb0FyMXpCY0Q2eUdLMVhucW1QMXdEanFiOEZWQm1zYV82OGxfcFJzOFRwZ0E3TWlXQi1ZU2xPdzNWdjNCaWdwNHNCSE9jME41QWxubU11TExzVnVVOHNoUGZzN3NqcHV3QWpD?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-18T08:31:00Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "851877322fb4d2d5511e",
+      "title": "【10年かけて熟成の変化を楽しむ！北海道産ミズナラ樽で育つシングルモルトウイスキー】KURAND「時をたしなむウイスキー」サービス開始 | nomooo（ノモー） - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBBVlpxaVFnZGxoTXlJYWQtZXVzUm5UbVRZTTlmbjhFMjB6OXh6ZWJpU2psbVEwaGRUYXpr?oc=5",
+      "source": "Howl.Link",
+      "publishedAt": "2026-12-18T08:00:03Z",
+      "category": "industry",
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
@@ -268,6 +378,17 @@
       "imageChecked": true
     },
     {
+      "id": "46c728fbe3a6e0a432f9",
+      "title": "Octomore 5 year old 17.2, 59.5% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rb1pQd05qbGR5MUtjbjk1RkdqVk9abFFzb0tibmI3UE5GaXM5SVVVSGlzbi1Zc2cyTzJsaW81dlJXYjZDeVVNS0JjT1ROaTk0eFNEYWxZTFVOal91d3N1WElyd0R4Rk0?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-17T19:02:54Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "75a2a794beda5c7cc2c3",
       "title": "Octomore 5 year old 17.3, 60.9% - Whisky Advocate",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpMlRjcGkyV0VBSFBic1hLd2VGN1hYZWpvUWdsRHItX01HeVA2bWxwV1pvYy10MkZoN1pqenFGaEY1QmRSM3E5cUc4emxkanlZeUFNUzRaendTTmhmUWt1SW9lLWRWeE0?oc=5",
@@ -295,6 +416,17 @@
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00cW9zQ3BxWDR0djdBMExoSVlZUm9QQUV4QkFOekw4NHUwc2lIZUxpN21vX1NNT0l3dWJ4SDczdGFvYkRFenR4ZjVxRklKbjVsVHpLOU1PU2lFb3dpcmM5SllQYlB3bGplMXJ6OE9fUGhiSjh6bDcw?oc=5",
       "source": "Whisky Advocate",
       "publishedAt": "2026-12-17T17:31:46Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "7173616919d2450ea9a6",
+      "title": "Garrison Brothers Cowboy, 70.5% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzWWsxVDdOWFpoRXc0VWhVclNRUVdSMzJaUUY0RGxYbzZEaUxXM0xlYVFLZEhXVXZVY0tFUTB3YWp0MVg0Q3E5WndoalpNWmZLVkVtUndoQUM3MDVKOFI1dmNJUXl0SkU?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-17T17:30:52Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -819,10 +951,10 @@
     },
     {
       "id": "6021de9fd6bb61fcfbfd",
-      "title": "The Best Scotch Whiskies I Drank in 2026, From £28 Bargains to Rare Single Malts",
-      "url": "https://thewhiskeywash.com/whiskey-articles/the-best-scotch-whiskies-i-drank-in-2026-from-28-bargains-to-rare-single-malts/",
+      "title": "The Best Scotch Whiskies I Drank in 2026, From £28 Bargains to Rare Single Malts - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnd2bGhXOXhTeWhValpaSVEwcGh3RE5KeDR0REdEcktBcFRoX2kwM0J3b1J4cmJRUU90ZWtjcUFzbV9rNldqRFJheUJ2bFk2ZlNkZ19NNVBPM1I5bDZfbHZxZ0gzLS1jNnRiazk3T2YwbmZRRWFiR1ZidzFINVBtYWxhX040eEVMdldQbEpQZ2NaQ0RLY0tYWmhVLWg1cEZBNWNXV1lNME9QTllSTnNJRjJFMDJCX0hQQklwY3VFRFA?oc=5",
       "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-16T12:30:57Z",
+      "publishedAt": "2026-12-16T12:44:54Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -1186,138 +1318,6 @@
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE45bVVKeDVwSUtyZW5qVXNrRm1NUTJBeF9BXzkwM0hDbUphMXBYVldwZWI1V1pTamFWZU1vYXIxRjFNVTM5UUNJWWFidGtqWGVFTFhWRG16Tng5NWxYZWpINkcwT05xbmFJV1ZEcQ?oc=5",
       "source": "Whisky Advocate",
       "publishedAt": "2026-12-16T08:33:23Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "16902197977bfaf0a8af",
-      "title": "ローソンで568円(税込)の「カバラン ヴィーニョバリック シングルモルトハイボール」を飲んでみた（コアライオン） - エキスパート - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaWdJNkozR3N5eUJZS0dfamRGME0weFNFdW0zR01tb0FyMXpCY0Q2eUdLMVhucW1QMXdEanFiOEZWQm1zYV82OGxfcFJzOFRwZ0E3TWlXQi1ZU2xPdzNWdjNCaWdwNHNCSE9jME41QWxubU11TExzVnVVOHNoUGZzN3NqcHV3QWpD?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-16T08:30:50Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "26b92712e76abc131ef1",
-      "title": "Great Northern Distillery Eyes January 2027 Comeback - Whisky Monkeys",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkZxT1FYazh2dG9OTUJERmVZbGh1djFwVGVucThrOTFtUVdua25DRzZPb1h4bGZpejVGZC1pQjMtZHZmWjFaM2ozdS1jNnlmcWUxV3pTZnpILUVKOE9SNUJTSnVkcE12RG9RYzkyaExxd2xqVnczVTlSc3FiMnpCdGhlTTl3UzMzSXRsVU5Obw?oc=5",
-      "source": "Whisky Monkeys",
-      "publishedAt": "2026-12-16T07:09:00Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "806ba9f1f500eab57eaa",
-      "title": "【伊勢萬】ジャパニーズウイスキー「シングルモルトウイスキー 伊勢 -2026 Edition-」300本限定生産、12月23日より先行販売 - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mOFBaLVR2V0NKcE52MHBIMmkwMmkxSnRsVXBZYVR2SnM1b0F4elVpTUNWVTlWdENwY1Z4Q2JZOEh2bnBCUjFVbTF6MGg0RzktU25rQXZPdjcyZHM?oc=5",
-      "source": "朝日新聞",
-      "publishedAt": "2026-12-16T07:00:00Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "e328a16cd42196171b6e",
-      "title": "シングルモルトウイスキー 霧島／霧島 VIP LIMITED EDITION 2種類を 12月1６日(水)新発売 【霧島横川蒸留所】 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jM2V2RC1WLW44ZmJIcGlvM3U1dzZrdFZvNkJtMW1STjlzS0RLeV9WMXFxYzNocjdtTmRQSTc0R3JrM0ZWR0tVNnRZNlB2THdNYjBMVGk2bl9TYmxtdDRlajRoVkpLdlNsRHc?oc=5",
-      "source": "PR TIMES",
-      "publishedAt": "2026-12-16T04:22:59Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "2678e6064262e97f5e3c",
-      "title": "ボウモア、山崎、知多の原酒もブレンド。サントリーが約8年ぶりに発売するミドルクラスの新ウイスキー「gate」を味わってみた！ - おとなの週末Web",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxUlZlNmsybkxNTXBxTE0zaTRycURxOGtqQmNIY09QZjJ5elJQSW1pSGtzY3dBUTYzcVZjbXpmM0ZrRHA4TXdNWE01RzJfc2lxNEF3cmRVTQ?oc=5",
-      "source": "おとなの週末Web",
-      "publishedAt": "2026-12-16T02:03:36Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "000c75bff8d636a23aea",
-      "title": "世界が認めた台湾ウイスキー・カバラン。麻布台ヒルズにてポップアップイベントを開催 - GOETHE[ゲーテ]",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZcHU0a0pza08tQVpCSVJZcDQ4QkpHZUliTXdBTFMyRE4yUGdnQWNUVFFncWI1OUplRFRYbFU0YmRuemlyM3FZOUNnX0VJcnJOVElNZUpCcGh5dVhwdDVsSENLOA?oc=5",
-      "source": "GOETHE[ゲーテ]",
-      "publishedAt": "2026-12-16T01:25:00Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "621ab7a42015886c6cc8",
-      "title": "Sagamore High Rye (Batch No. 2B), 54% - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WYnFRSDdUTjF5RHhEQmkyemJqS1c1bGh6c3hGSEFCd18xbm5CblBYSUdNdnhCOTVIYTU0MnFDWlVHV3FfVFBDSDgyUzl0VDh4ZDN5WTRINWJvT2Y2VWJkTWUzYVRDWUQxMXpB?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-15T21:48:55Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "52039f29506b9c722176",
-      "title": "【新商品】松井酒造、初の菓子商材/「マツイウイスキーチョコレートセレクション」を新発売！ - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WaEl3enpuMUQ2SHZtd0ZzcmhDZ2s1UHN5TWpBMEZoSmQ5V0hMV3UyeHRkU1RjbFZnS0J3MUFhNkZ6SkVmeUFtbDNkZ2lrSTN5YzJzNF9NelJLNzE0WHBlZEk1Q3NYdjg?oc=5",
-      "source": "山陽新聞",
-      "publishedAt": "2026-12-15T21:45:11Z",
-      "category": "new",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "af3e04fa22978a330cb0",
-      "title": "JR東海、静岡限定ウイスキー 蒸留所と連携、県内4駅で - 日刊工業新聞",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5hQnlpaTBHMVFaODB0d1hOdlU0SUduN0Eyc2lwZ21BRXVNOXdwTlB3Xy10WnNUbVFRQnh2c1dZUjlZSFRjaWZQNF9mWFZVSGR0UUtpMUZNM1g?oc=5",
-      "source": "日刊工業新聞",
-      "publishedAt": "2026-12-15T20:00:00Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "0e2d89a1bcbe4b63590b",
-      "title": "Buffalo Trace Is Adding Two Limited-Edition Prohibition-Era Whiskeys to Its Lineup - Robb Report",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZE10a3RUT0tBd0lublNnc0E4ZDYyYXpHLXluM2hjTGdyOV9mSF9oM3hrenh0ZV9iWXI2WGpKY2E2LXkybS1hUnAxdldpRXBacXg5MENfTXRVV2N1RC1aN1Bmd0VsLVpjeWJTdDZLTWhjbWIwU3ZNelRiRUxuUUE2czhfUzgtRVhoOG5PbzBNQnVjdmJoQi00QUJ6aTlQbjc1M3dQVWNKRUZkWG04SWxZ?oc=5",
-      "source": "Robb Report",
-      "publishedAt": "2026-12-15T20:00:00Z",
-      "category": "limited",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "bc2d10b2ccb46089d77a",
-      "title": "After a 100-Year Dry Spell, “Storm Whisky” Is Putting the Faroe Islands on the Map - Men's Journal",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xdmh4SUp0RHhieEJnbndvcWFrTkdGN2tSdGlQdmdaUDJWWVpuWnpuNmJCdU0xejc3bm5fSGFvaUNFcGdlOFgzb0F4WnpXMjVycjNyRWhFVHFCcERLakZoVGVTSldXQjctNDYwT3Z4MVdWbVlEV2ZRbUFlWl8?oc=5",
-      "source": "Men's Journal",
-      "publishedAt": "2026-12-15T19:05:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "262aa7ac28465adaa7be",
-      "title": "Buffalo Trace’s New $35 Whiskey Revives a Prohibition-Era Bourbon Alternative - Gear Patrol",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemJyLTJZSm9tVTBqSzNDMWFlM0M4SUZhaE9PZUdTX29hdFlKNi1QT3llSm9SMkNDWThHdlpiRXgwVGtZaVAyWXgwWERRT2RQYWRsMEZ5cmxwWW1ONnBIcnczSkJDSGJQMjAydjkxZ0F4aFdtZG95T0hCQnN3bk0xS21HLTNYaXc1WS1JQUtjdm50eEhpcngzWkF0VXk5VVFiVW00RS1nNENrOEtzaVE5Sw?oc=5",
-      "source": "Gear Patrol",
-      "publishedAt": "2026-12-15T17:40:13Z",
       "category": "industry",
       "language": "en",
       "region": "international",
