@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T22:45:39.693726Z",
+  "updatedAt": "2026-12-19T02:07:14.251080Z",
   "count": 120,
   "articles": [
     {
@@ -12,17 +12,6 @@
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
-    },
-    {
-      "id": "05c6a29f6377d4e53776",
-      "title": "Suntory Has a New Plan To Win Over the Next Generation of Whisky Drinkers - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGdQSmtudy0xTDF1QkJHTXhUWVZSa1kzdjdZSEcwTXI4X18zUTdLUVhDZFNFOFNOaVlGNVJOMEEyc2dCMkp5NDdZaVZMZERsM1NtLTJER0hMdTZzZHdsX1pnaVpscm44a0J1Z2pHaXE1MTd1NWVRNDZITUpnRHdRM19tUnY0SVpXV0V2X1JkZG5fWk9JQlhrSlFBVk85VDJNcXBya1hCTlp6RHpjSGJsRFZnY2QzcjYtS2c?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T19:30:28Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/suntory-has-a-new-plan-to-win-over-the-next-generation-of-whisky-drinkers-1-500x256.png"
     },
     {
       "id": "a42c75d0253598d8c274",
@@ -58,6 +47,17 @@
       "imageChecked": true
     },
     {
+      "id": "05c6a29f6377d4e53776",
+      "title": "Suntory Has a New Plan To Win Over the Next Generation of Whisky Drinkers",
+      "url": "https://thewhiskeywash.com/whiskey-articles/suntory-has-a-new-plan-to-win-over-the-next-generation-of-whisky-drinkers/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-18T16:00:13Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/suntory-has-a-new-plan-to-win-over-the-next-generation-of-whisky-drinkers-1-500x256.png"
+    },
+    {
       "id": "df7c7958e19239865331",
       "title": "Aldi’s Scottish gin and whisky crowned among the world’s best - Retail Times",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUEJtTUgxYmdaMWdjNnlMWnAzUVhyYWhYWmotWVA3ZlgxY21sOF9xM0dCQnpXdHBvbHBJSXB6WkRvb0pXQnF0Ukx1eHdMX29LNzR6SzdlakFtNDVhZG4yWFNjenhaRXlhUEpSZTVQVTJwcGlsTktGcUxDOVMxcFBTaVg5SFVGZXNkTkUwZnRhVQ?oc=5",
@@ -69,28 +69,6 @@
       "imageChecked": true
     },
     {
-      "id": "943218aa92743d7f713f",
-      "title": "Tamdhu 49 Year Old Offered at £1,000 a Dram at The Balmoral’s SCOTCH - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnhIeWdHM2tVOEpvazBOT3RHY040WHhEMDhZdUV6OG5zcmVQV3NNaWZra0dRNzhHQlVmRUx5UF9lQ29BSTVubTdhQ2VVWHFremQweW9qM19RdnY4T0g0eXZWU0VrQVBDSFlVUkdkZGNfa2E3ZGVZd1pldUExbkc3aFV5VFY5RDJLbUhLTmJJVFB0ZTFqWV9fWDdGbHhOWDZHbVpld2hpVzB3QQ?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T15:14:09Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/tamdhu-49-year-old-offered-at-1000-a-dram-at-the-balmorals-scotch-500x256.png"
-    },
-    {
-      "id": "c61ab2738d000b3f53c0",
-      "title": "How To Drink The Glenlivet 12 Year Old: Getting The Best Out Of A $40 Scotch - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CZ0VUTG9vcTdscDVkR05HR2NKMkZteWxhd2tubGVmaS05TS1JZzBmUS1Sbm1TUXIyZ0tycXQwQk5XQnY1b09raXdLamU?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T14:57:02Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/how-to-drink-the-glenlivet-12-year-old-getting-the-best-out-of-a-40-scotch-500x256.png"
-    },
-    {
       "id": "793c9b2318956231b9f5",
       "title": "Octomore 17.1 Ranks No.6 in Whisky Advocate Top 20 of 2026",
       "url": "https://thewhiskeywash.com/whiskey-news/octomore-17-1-ranks-no-6-in-whisky-advocate-top-20-of-2026/",
@@ -100,6 +78,17 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/octomore-17-1-ranks-no-6-in-whisky-advocate-top-20-of-2026-500x256.png"
+    },
+    {
+      "id": "c61ab2738d000b3f53c0",
+      "title": "How To Drink The Glenlivet 12 Year Old: Getting The Best Out Of A $40 Scotch",
+      "url": "https://thewhiskeywash.com/whiskey-articles/how-to-drink-the-glenlivet-12-year-old-getting-the-best-out-of-a-40-scotch/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-18T14:30:44Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/how-to-drink-the-glenlivet-12-year-old-getting-the-best-out-of-a-40-scotch-500x256.png"
     },
     {
       "id": "680c1d52d631bdb696d7",
@@ -124,17 +113,6 @@
       "imageChecked": true
     },
     {
-      "id": "8482c05b301784bf386d",
-      "title": "All Whisky Winners From The Travel Retail Masters 2026 - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0VpWm1yRy1DdUZVbnAwblVFZ25rRWt5eTEtTXQzekZscXVEZkhRTjU3Z0xxQnZfUDF6amtMbkJlVEFYLUswaU1obGZYR05CTjdLM2NmbENaNWdycmNmV0xDbFNGQTRzODRjOG5JOEY2bThiX1N3ODZFU0FubUZJVWJzdDJ5cjBCdnl0TVVBQXA1M0RqTW96WmJSUXBOQQ?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T12:49:34Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/all-whisky-winners-from-the-travel-retail-masters-2026-1-500x256.png"
-    },
-    {
       "id": "f50e6024adac3fe46dda",
       "title": "Highland whisky distillery wins world's best tour title for third year running - The Herald",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYklWSGMxbkNJU3BqYkxfQW4zZ1FDaFgtczFjZlZVYlMtQVJNVE1JYjByeHdqdWpmUzZiVmNEWS1mWjljaWhpZjZlYV9zTktRSVNYeVJURXJwelZLZnY4bEk4c0VXenRrQ1hQZWlNUlVyNHUtU2VZOFlkX3I3aGhXelctVHlzU3JQbVgxTktDRmlJTE9PVm9kV3MtYWdRUXZWU2c?oc=5",
@@ -144,6 +122,28 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
+    },
+    {
+      "id": "8482c05b301784bf386d",
+      "title": "All Whisky Winners From The Travel Retail Masters 2026",
+      "url": "https://thewhiskeywash.com/whiskey-awards/all-whisky-winners-from-the-travel-retail-masters-2026/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-18T11:16:09Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/all-whisky-winners-from-the-travel-retail-masters-2026-1-500x256.png"
+    },
+    {
+      "id": "943218aa92743d7f713f",
+      "title": "Tamdhu 49 Year Old Offered at £1,000 a Dram at The Balmoral’s SCOTCH",
+      "url": "https://thewhiskeywash.com/whiskey-news/tamdhu-49-year-old-offered-at-1000-a-dram-at-the-balmorals-scotch/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-18T11:08:25Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/tamdhu-49-year-old-offered-at-1000-a-dram-at-the-balmorals-scotch-500x256.png"
     },
     {
       "id": "19b4ad1d45bd26f874f4",
@@ -157,27 +157,16 @@
       "imageChecked": true
     },
     {
-      "id": "270d0a1d9b8d1c8b24e3",
-      "title": "The Exceptional Scotch and Irish Whiskies Worth Discovering This Christmas - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORE13Z1ZnTmMwMVBjYUdyZjRidkZtQkZDaUR5ZDhucGR3SHd4QWpnQzNEaXFoOTNZQlhfeGVaX3UzM3lvQ0dkTUFVclhtaUVvWHVzRnJhMjNpanZ1X05kbDlHMzR0ZDNkMmpTSVVfaEVYR1NQWXJsRkxsTGRrSzFkamVPRW5nRjRQc0kzUlhCajJ5R0VtQjZDaVpWWS00NXZPVjYwZ2hkT2Z2RFd6V0VWb0twWk1EZWFQN3U4?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T11:07:15Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2027/12/the-exceptional-scotch-and-irish-whiskies-worth-discovering-this-christmas-500x256.png"
-    },
-    {
       "id": "aa932076dde41c401ed1",
-      "title": "The Best Scotch Whiskies At The Travel Retail Masters 2026 - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZzhaYjdCZ2RDUXEyZGdMLWRfYmJPOG1Ldmx3TUVCQ3Yxc3hUOEphRDg3eWdBRVVzbHAxVnI0MHBmeTJycDJyZDN0eG5hY1p3bkJHbDFaMWN6QmdtV0NTOExvc3JSZ041d3FyQnlCWi1URGtDZ00tLTdjLW0yTW9hZ09FekRlN2ItdUloaHRUNFQwS21NemtmTVMtRFJJUEhmSC0xNlJCdWcwckdH?oc=5",
+      "title": "The Best Scotch Whiskies At The Travel Retail Masters 2026",
+      "url": "https://thewhiskeywash.com/whiskey-awards/the-best-scotch-whiskies-at-the-global-travel-retail-masters-2026/",
       "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T11:02:38Z",
+      "publishedAt": "2026-12-18T10:38:37Z",
       "category": "industry",
       "language": "en",
       "region": "international",
-      "imageChecked": true,
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/the-best-scotch-whiskies-at-the-global-travel-retail-masters-2026-1-500x256.png"
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/the-best-scotch-whiskies-at-the-global-travel-retail-masters-2026-1-500x256.png",
+      "imageChecked": true
     },
     {
       "id": "7d7d552143976b4b163e",
@@ -211,6 +200,17 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
+    },
+    {
+      "id": "270d0a1d9b8d1c8b24e3",
+      "title": "The Exceptional Scotch and Irish Whiskies Worth Discovering This Christmas",
+      "url": "https://thewhiskeywash.com/whiskey-articles/the-exceptional-scotch-and-irish-whiskies-worth-discovering-this-christmas/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-18T10:10:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2027/12/the-exceptional-scotch-and-irish-whiskies-worth-discovering-this-christmas-500x256.png"
     },
     {
       "id": "cc057645944a3e4c49e1",
@@ -455,6 +455,17 @@
       "imageChecked": true
     },
     {
+      "id": "0768a1e43b6833eec27e",
+      "title": "Woodinville 7 year old Single Barrel (No. 12538), 58.77% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaTJEbFQ5d0NWMzAxSmNldVBCZnFtVFZ5NlNPTEYxY3ZIeURxc0JUVTZBalN3RkpVZUR3anJqTXlFRzl0cER4ZnpOZ2hoTWhkU2JVamtUUm8wVF8wTndCOFhBcG9ZdENOb1NQZ3lLWG4wSXVwWV8xYS1WNjhfNm9kck1iSF8?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-17T21:01:44Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "5ad7c086c444c5638536",
       "title": "Woodinville 7 year old Single Barrel, 57.95% - Whisky Advocate",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52TWxabTdfdjczNzMzcGE4UW9qNlNsbUNfWFBwZkI3X1BBaWlZM0xuUEV1ZTVIUmlrc04wOWVKTzk4QVZnV214MkNXQ0lwWUpFcjFYQ2g2SS0tNnNjd1lXem95bnIxdDZmdktFbGRPY1ZjdWtweC1ocw?oc=5",
@@ -474,6 +485,17 @@
       "category": "industry",
       "language": "ja",
       "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "3ba84f8a79af37f39dcc",
+      "title": "Laphroaig 35 year old Strong Characters Dugald Johnston 1847-1877, 43.8% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcTNXN1RTbHZwQkVQbTJFdnVSNlEtbUl5ZlNPcGJUX3ljajAtZDNsMXJ4M2VGdUdFeHZzbmUtTG54OFl0UTc2N0tMS0dZMkM2RVQ4dlAwUFZ1aUtEN3ItcTlvbzFQY0dGSF9GWVpONjh4d2xBVGVqeDNUR1RocU9OSk5vektZNmVsdWI0emJCaGVKRGM3MHgzbVBiUFV6dw?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-17T20:01:33Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
       "imageChecked": true
     },
     {
@@ -625,6 +647,17 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBES0dzRzFKeUFLZlVCS0F0QTFySnNreU5ZWGNKZXgyWF9YVThnWktrM0JPbG9raTh2OVUtZWN5YlpWdS1LSWhPWHk1OGw1ZVQ5eXZPQmJxdGpQaHRwRklzOXI2TnU?oc=5",
       "source": "Whisky Advocate",
       "publishedAt": "2026-12-17T15:23:30Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "8dd8fd5bbe4bfc0bc6ff",
+      "title": "Glenrothes 14 Bourbon Cask Drops Sherry for $80 - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWFNqZjl6ZFNJTnR3V29MOHF6MEdoSWhyNEtyZHhGclh1dWVpR2pLME9ST0JxRldvTXhLLTFpOXB6VTBtSlBLVTJweDRDUUdYVnpnSFVhY2VDcTdXVDhEYkJwazhyN3VlVGF6VmRDQ3Z0X0R2MTlLTVd0aGdKc0pzWmU5Smg2YnJjRXJfWE05TlEyLXN4dG95Sm1RdXEwYlM5YVotZ2dhczlkRFNrclE?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-17T14:51:35Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -1286,39 +1319,6 @@
       "source": "Whisky Advocate",
       "publishedAt": "2026-12-16T10:03:21Z",
       "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "f44560b7e2e2558a83a6",
-      "title": "Annandale 10 year old Man O' Swords Single Cask (No. 523). 60.3% - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSU1Hbld4THNIOGxkeUhaOGdtTmdBS1N1QS1pbGNOM0NDUEx2WGxiZHJURzBjNEdMVFNMc0ZtTUVhZTlZZjhXbnVxd2xReThMRFhzVXR0U2dUeU14a3lUZzd0dXhCUXBlcDRzaE1XZ19rTEtEbmxsQmNfZlBFRHlobEt4NXBJcktMZW81SXF3?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-16T10:01:58Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "8b638690fae75fdb43f4",
-      "title": "Hibiki 12 year old, 45%, - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zUW5WekhpbVphSG11d1FJRWUtbFQtWTlTeE5Yak9HUGhPSklkZkhOQTh2T0txVXJIOGJkTEppcTlnbE9vTEVaOTRPUUdZdmZuSGtQSm1NajNNUHVY?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-16T09:55:09Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "ab6ed34a675a814466b4",
-      "title": "Gordon & MacPhail Vintage Moments Sir Kenny Dalglish “Debut Appearance” 1951 from Glen Grant Cask No. 2763, 49.8%, £100,000 (approx. $134,000) (part of a5 five-bottle set) - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQdTFUWHlBYkQxY0ZyUEpFenhhNzhaMjFSMGZCVGlMbTFTVUpTMUgyV244UzdYQkpUbVhJOGdRN2hMYUJKalFnMWJvVjRjZ1VhUHhNV0lFRU4xZVV0b2VLWDlaUWxiYkNIWl9Yd0FwSDk0N2RUMk1kWHdiX2FBOHVaQ1d3aVVibU1BWXNNZVYycFl3WnZjMmdrMjBhM2haSkF2bVBwelpEUWxwOGNqaHJFcUZ2SjBFRHVNdFM0d3RyNzJ4MFU2amFPdXZSempPTDJwZHdEMGNNZ3hkb3NjdGxsQVYySEw5dkJhTjQtQ2phOW9FVnE5a0lnTlFLN0cxcWt1d3AzbFVPWi1IZm5WUjd3MC1n?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-16T09:55:08Z",
-      "category": "new",
       "language": "en",
       "region": "international",
       "imageChecked": true
