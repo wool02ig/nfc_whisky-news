@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:05:53.801389Z",
+  "updatedAt": "2026-12-20T00:55:14.691890Z",
   "count": 120,
   "articles": [
     {
@@ -7,7 +7,7 @@
       "title": "Pernod Ricard and Diageo Oppose India’s Plan to Require Labels to Disclose How Much Scotch Is in Whisky Blends - Vinetur",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUGEtOUdhMWFVaDJfZ3ZJdm9VV293QjllaktRc1lwRzIxOFRrQWkzRmNGZjY5eUVHYTByVXlDSko4cmpwRi10dUd4UU9VV1FsVVM0b1pLMVl1S3I4WlB1WC1UMXlDOHVBZkNiRlgyckZZUWVlRHBybmRsT2J5RjA3X01EZHlmZTFrWmJyalpnYm9ZZ0NxVG9HRl9aQm5GMUFaM2RxUnhtNnRnM3BLZHVhMmpTUXBmRllhdVNvSjA2c1VIcW4tZ2NSSzU1V25ueWxGWnJqVjZiT2daLWc0ZDAyc1lsbjI2VFhlb0czVtIB8gFBVV95cUxNVDk2WHZtaENBQ1VJdGNETDZzeGRtN2ozQTA4NTFCUUFGME9raVdsQ2tkMjZ2Ty03T0RaQUZOVHZpUXlROXl3VXYzUjlDQU9kV1V6MEozTnJiTWxjalotMl9IR3BFd1lXakVLclRqSW9panJSNHdWNHk1S3NnZHpWYXEyazFiS1M5OHo1RVloMWNWT1VGSzJvd1g4d1prR3hWcUd2bXdEakpKcm1JeENGSlB6R2lnSnQwVk81RlhaX1hFNVE4WmN5YVh2N05zNDJjcXFNT2RpaUtPdWFxdDhIXzdod0lDakJKaExqWC0xMzQwZw?oc=5",
       "source": "Vinetur",
-      "publishedAt": "2026-12-19T19:38:13Z",
+      "publishedAt": "2026-12-19T19:37:53Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -16,7 +16,7 @@
     {
       "id": "34fdf322315d3b96df31",
       "title": "How Billy Walker Is Growing The GlenAllachie On His Own Terms - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWlA1SVlDYWpXVzl5dTdtdjlpd0VDOXZfRDZieGR5S1IwQ1Facl9DMTFwTmxTc3lSejdxUndtZEVkbm1aVG1jUFY1MmpHYlVVdWVsb0tab3R3X2ZkSzFRMWZNLWQ2VGtLak5IQjhOdThlampobVlRSkp5TUtRVnNESncyb3lhNF9hVmZyby1qNEdIWXR6WENTbXlyaGp5ZTlJbk9jLXRGMTgydw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yc1dCSnNMSm94aGZxZ2ZOZi1obEVkclIwM2g3dnlmeGZUel9lSVd1OXlmOEVURVZLdmRTZXlDWTQzUXV2SmppMHhsd3Y?oc=5",
       "source": "The Whiskey Wash",
       "publishedAt": "2026-12-19T17:47:14Z",
       "category": "industry",
@@ -365,6 +365,17 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2027/12/the-exceptional-scotch-and-irish-whiskies-worth-discovering-this-christmas-500x256.png"
+    },
+    {
+      "id": "04889e6944b306293358",
+      "title": "Too 'Scottish' to be Canadian? Whisky maker loses bid to register Dunrobin trademark in Singapore - The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMlNRV2c3dE80TTNyNUxsUGF4UUVGdmxHRkJZNE94M25JNkR3RWFFaTNmQmFQNVhpS0k1cnJ6RlRDWkY0eTk3UUVtS0hrbHRzaU1lTVFOWU4ybnJ1RWRZTGs3ZktUWWZScGl1dTcyWHVlOVBlS2N0eG1WaHZHUkxEdmluNmxjbkQ5a2JVS3NiNU1BV3FOUHNwem5uUFNsSG1xUTkyUjNaY1dnNGp6NnEyXy0tZHNqaHlFWnE5MldKazJNZ1p5RHpiLUhBUXI?oc=5",
+      "source": "The Straits Times",
+      "publishedAt": "2026-12-18T10:05:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
     },
     {
       "id": "cc057645944a3e4c49e1",
@@ -1307,17 +1318,6 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcDR0SEJhV3pJYmQ4VTNkZlkzX0wzbFZvc2Fib1JUMFZCczR0MU5odk1taUJ1SnBTcUoxT3JfWU9iX1AxWUp4a1VMU2ZidHJHMUczTkZzbEVrZGEwSFNKWWxXdVhNaTVwTXRhaHF4bGFrYlVsVUVFTm1hUHJqd2cyYlJ0MDNMLWlablMySU1LOXN6SGdUOHQ0QkFkaWREUQ?oc=5",
       "source": "Whisky Advocate",
       "publishedAt": "2026-12-16T12:13:33Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "c81c154228078bdaddb8",
-      "title": "Coors Whiskey Co. 8 year old Blended American Malt, 55.25% - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUFBiNGFkbkZzM0dkZnEzbFNVaFJMaGVxZXVXODZWeUNGUEtycldWdmw4OGtkYmJSSjBXSWtoOWxjY1BOUUNoTlNtd0xBakcyMzZoQ3RZVUw4SUlyYml5NkJMcldwV0xPaWczX0hCUjEtemx2UFlRZWRxT0U5ODk3VEk0VEVOYW9rX1E?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-16T12:09:27Z",
       "category": "industry",
       "language": "en",
       "region": "international",
