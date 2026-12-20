@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-20T06:16:55.092965Z",
+  "updatedAt": "2026-12-20T12:30:40.024508Z",
   "count": 120,
   "articles": [
+    {
+      "id": "49461c7b2e0820acc2e7",
+      "title": "Historic Scottish distillery crowned Scotland’s most sustainable whisky producer - ScottishNews.com",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGlzY2JzX1V4MTRmaUdLNWZINkIzOEtBSmRoSTZrRUp0RHIzNDFxdjRfNTdQYkdKYTJkZ2VkVzBoNXZCTUhMUVljWDVvajZDanE4X2ItUFItWkdUdHJ0V0gweU1MQ1pxeV9ObDVCaWt2WUxJaXlwbGdtaXMyX1oyeVJVUENHc25fNXc2OFN5WUNuazQ0UzExSnF6cXgxRjlkdE1jaXRvMDM3WHdfS0IzSnBSdmtpaGZ2?oc=5",
+      "source": "ScottishNews.com",
+      "publishedAt": "2026-12-20T05:41:57Z",
+      "category": "distillery",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
     {
       "id": "5d3278f2ac8fc1aaa3f7",
       "title": "サントリー公式が実施した抽選販売より安い。ウイスキー「白州 2026」がAmazonで“1万7400円” - グルメ Watch",
@@ -33,6 +44,17 @@
       "category": "industry",
       "language": "ja",
       "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "d6cf6b872b5619657062",
+      "title": "Highland distillery named world’s best whisky tour for third consecutive year - ScottishNews.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGNXa3JxSFJsOEVMUFdxaTkyRlZmVGFzRDJtcTVPczdHZjh1eDM0SWVyX2FfTXVodnBtX21CVG14TFJOcVZJVl9QdFM0am8tazF4M1FMV3M1WVV0YTRjQ1lfVGNyZ2VfNW55WVRXOUZ5Q1ZHdFJ2SkFCVldlYVJrN3ZnTmNtRU5HOUg5TWhpZUhSd3ZEQlUxa19yT1d4Q1hiNGdnNXdmSktnejZvSDNpTFQtS3FhMURxR0stLU52UmxjTms?oc=5",
+      "source": "ScottishNews.com",
+      "publishedAt": "2026-12-19T20:34:40Z",
+      "category": "distillery",
+      "language": "en",
+      "region": "international",
       "imageChecked": true
     },
     {
@@ -124,22 +146,11 @@
       "imageChecked": true
     },
     {
-      "id": "49461c7b2e0820acc2e7",
-      "title": "Historic Scottish distillery crowned Scotland’s most sustainable whisky producer - ScottishNews.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGlzY2JzX1V4MTRmaUdLNWZINkIzOEtBSmRoSTZrRUp0RHIzNDFxdjRfNTdQYkdKYTJkZ2VkVzBoNXZCTUhMUVljWDVvajZDanE4X2ItUFItWkdUdHJ0V0gweU1MQ1pxeV9ObDVCaWt2WUxJaXlwbGdtaXMyX1oyeVJVUENHc25fNXc2OFN5WUNuazQ0UzExSnF6cXgxRjlkdE1jaXRvMDM3WHdfS0IzSnBSdmtpaGZ2?oc=5",
-      "source": "ScottishNews.com",
-      "publishedAt": "2026-12-19T01:10:31Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
       "id": "b28adf5f5fa20baa6b44",
-      "title": "「野沢温泉蒸留所」初のウイスキー誕生。最初の一本を村の人に届けた理由 (Web LEON) - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaXE1YWN5VVhNX0NZYkszaWRMUmpIeUltZ21nUzNhVDJldk1zaURnRHlaR1dLSnFlMFNyQ05uQUJCaFp4MGE3UmJ1T0ZmVWZ2WjZLdHk2SEtqOHNacmt0U0xNRVRpRjZJRkNBNVRGXzdBU3VNMDktcUVEY19iMXowZ3AzM21ObkR5QlBxSXF3?oc=5",
+      "title": "「野沢温泉蒸留所」初のウイスキー誕生。最初の一本を村の人に届けた理由（Web LEON） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwYmxENDQzM2FicVYtY3NtQWJwZDNYVU1SWDZvME5hUWd0aUFHd3RRTEprTjVXQ0FfbUFuNW1aZ2NHRjB4dE5UZW9YUHdXXzFGTEhRRGY0Y252Xy1tNTdqUnIybGhqWVYyV0h0VjM2X0o3MzZxNVd3UlM3VjYzaWM?oc=5",
       "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-18T23:35:00Z",
+      "publishedAt": "2026-12-18T23:03:55Z",
       "category": "distillery",
       "language": "ja",
       "region": "domestic",
@@ -273,6 +284,17 @@
       "source": "High Plains Journal",
       "publishedAt": "2026-12-18T14:30:04Z",
       "category": "distillery",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "32aa4063694d44c3d06f",
+      "title": "India, UK Eye Corrigendum for Scotch Whisky Duty Dispute - Rediff Money",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZi1uM0R2NWswQVZpd0kwVXl6NS1XRmNTT0x6TVN0MHFGbG9LOXVLM1c3TUwtRWVuRlpzZUduU3FjdTNVaUw1QXRJUDdhQ1RFNHY4OGpraF9BTkRUdlRRUWoyYlR4TUF0RlBQUVZ0dW1hMmNnemh2MkdLakFuMkdFNUZTYzVLTHZlUXN0S2NTYXVJUjlrQkFSaUtHcHc3X21SZEt3eDFQeHRjemfSAbABQVVfeXFMT2hQaktEc1Q1SlNvajYyUVhtcENITW02M2plY2gxTTZxcG04amVZekd1RHFDQ2Jwd0VrY3JnVkd5UjJLNDhLWEZyNEF1YU0tRWp2X0dYNXBNOWtqdHJhcElCdDFyVzhKUFllOTJYSkhhXzB0NloteGQxSDRwdVRibWtuM0lSSDY5UWt1S3RVOFBIOTNyY3o0LWU2NjRIOEltSjhjRkQtWThvalBNOXo1X2M?oc=5",
+      "source": "Rediff Money",
+      "publishedAt": "2026-12-18T13:04:06Z",
+      "category": "industry",
       "language": "en",
       "region": "international",
       "imageChecked": true
@@ -648,17 +670,6 @@
       "source": "Yahoo",
       "publishedAt": "2026-12-17T22:00:00Z",
       "category": "new",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "d6cf6b872b5619657062",
-      "title": "Highland distillery named world’s best whisky tour for third consecutive year - ScottishNews.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbGNXa3JxSFJsOEVMUFdxaTkyRlZmVGFzRDJtcTVPczdHZjh1eDM0SWVyX2FfTXVodnBtX21CVG14TFJOcVZJVl9QdFM0am8tazF4M1FMV3M1WVV0YTRjQ1lfVGNyZ2VfNW55WVRXOUZ5Q1ZHdFJ2SkFCVldlYVJrN3ZnTmNtRU5HOUg5TWhpZUhSd3ZEQlUxa19yT1d4Q1hiNGdnNXdmSktnejZvSDNpTFQtS3FhMURxR0stLU52UmxjTms?oc=5",
-      "source": "ScottishNews.com",
-      "publishedAt": "2026-12-17T21:08:14Z",
-      "category": "distillery",
       "language": "en",
       "region": "international",
       "imageChecked": true
@@ -1104,8 +1115,8 @@
       "imageChecked": true
     },
     {
-      "id": "a0330ea317bf92010cd5",
-      "title": "10 Best Whiskeys Of 2026 - Tasting Table",
+      "id": "895a5c312e906993f5c4",
+      "title": "15 Best Whiskeys Of 2026 - Tasting Table",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sSUFNRVU0b3ZCcWNKSEVmS1NLLVF6emtGVUdRRHNnMW50MTZxVmNVQkNjT0xXZEw5VWZWWUYyQXFsUGY5djYwTTNvYkJCZnVWMmdLQnFuSVZRalAwOE9JZmUwZnFjU2s?oc=5",
       "source": "Tasting Table",
       "publishedAt": "2026-12-16T22:03:39Z",
@@ -1311,17 +1322,6 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
-    },
-    {
-      "id": "6021de9fd6bb61fcfbfd",
-      "title": "The Best Scotch Whiskies I Drank in 2026, From £28 Bargains to Rare Single Malts - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbnd2bGhXOXhTeWhValpaSVEwcGh3RE5KeDR0REdEcktBcFRoX2kwM0J3b1J4cmJRUU90ZWtjcUFzbV9rNldqRFJheUJ2bFk2ZlNkZ19NNVBPM1I5bDZfbHZxZ0gzLS1jNnRiazk3T2YwbmZRRWFiR1ZidzFINVBtYWxhX040eEVMdldQbEpQZ2NaQ0RLY0tYWmhVLWg1cEZBNWNXV1lNME9QTllSTnNJRjJFMDJCX0hQQklwY3VFRFA?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-16T12:44:54Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/the-best-scotch-whiskies-i-drank-in-2026-from-28-bargains-to-rare-single-malts-500x256.png"
     }
   ]
 }
