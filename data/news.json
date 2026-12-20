@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:44:27.392638Z",
+  "updatedAt": "2026-12-20T21:34:49.847815Z",
   "count": 120,
   "articles": [
     {
@@ -31,6 +31,28 @@
       "source": "ScottishNews.com",
       "publishedAt": "2026-12-20T05:41:57Z",
       "category": "distillery",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "389fb4e0e7b4136de4c7",
+      "title": "【新発売】ウイスキーベースの新感覚 果実リキュール「大山 りんごフレーバー」「大山 はっさくフレーバー」が登場！ - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SSWFzMnNHNmZxN0FZOHRtQWFKVWVsREZJOVB0UFM2OUswRmpWdHd4YjExTU1rU3Boc0RxTldEMWhsWUlEanpFZW9xcURlbXFHQ1pfVnoxVHpTbm8?oc=5",
+      "source": "山陽新聞",
+      "publishedAt": "2026-12-20T04:13:12Z",
+      "category": "new",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "727d586c53fd73098d8b",
+      "title": "India fully committed to UK trade pact, seeks fix for Scotch whisky tariff issue - Cityairnews",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2pRemJjUFplVzhWTnNIRGRmakZwOVZJQk9udW54enk1aWxKZGpXclNBMG10SmxzaFBaQ3dhYXF2d19xb1NETGxYXzlrNGhrWEFsWUMtV2tIMUZ4d2FZQzgyS3hpZkJzQjVOMjROaEw4Y3VuWUV1YlRPcEpLUzVlNHZBMzJ4b0N3TFhIaThHemNacHg0S25tbXQwNG9Ubll6TDFlc1pQMDJfdlZjakY1ZjQwU1hLUQ?oc=5",
+      "source": "Cityairnews",
+      "publishedAt": "2026-12-20T03:17:29Z",
+      "category": "industry",
       "language": "en",
       "region": "international",
       "imageChecked": true
@@ -107,6 +129,17 @@
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0yc1dCSnNMSm94aGZxZ2ZOZi1obEVkclIwM2g3dnlmeGZUel9lSVd1OXlmOEVURVZLdmRTZXlDWTQzUXV2SmppMHhsd3Y?oc=5",
       "source": "The Whiskey Wash",
       "publishedAt": "2026-12-19T17:47:14Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "7a644e2047b1603d4ef6",
+      "title": "23 Whiskey Books to Gift a Bourbon Lover - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeVRrblZ2NmVTcE90MUlqc0hidjdrTHFJQWwwcjE4TXNjZWRMRUw0RDMzVlZ3X0RwQTZUVWY5MmI1Z0FEYWl5UEV6ZUhaSGpPcS03cFk4bG5ocC16QXEyT2RRSUZhOTBITUk0N2VaX1VnNWxfUVgwRElkTUtONGxLbWtsZjJhUDA3VnRhUk5pZXZwNTh5QlY4aUt6eklIRTQ1TVExVi13?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "publishedAt": "2026-12-19T15:16:06Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -1285,39 +1318,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSEJSbV8zTVNPTUhHWldwcE1HVnNTUW9tdTBFaGZRcl9DRGFJUWU0NmJJbTR6SlhseVZ3dlBPaHRUWlg0QURpV0tuMFgyNl9EVnFTX1VCUDdySVh4RUFjWllLVHNlSmdrSXNjXzRmZDVZRWoydGxuWHhZLVU5THFVVjJIS3pWT1l4d0pGS3l3MzY0UUtTV3FjUjBDOEpkWlc2ZnpvZw?oc=5",
       "source": "The Whiskey Wash",
       "publishedAt": "2026-12-16T16:58:19Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "1b603338384040aa11ce",
-      "title": "Aberfeldy 14 Year Old Hogmanay 2026: 296 bottles - https://thedailywhisky.com/",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9RRDNYSWFtSHVFV3E0ZU9CQzZGSkpKTTRNUGZEQkk0SFh1X0VaSTZaMTV5ajZoODREWUszZG5wd0N1S1dKQTRqSGY2QnFDbVI0MFg5WmxNRXRUVHBRODc3TWV5YVgtSkxQZmRuRWctTk8?oc=5",
-      "source": "https://thedailywhisky.com/",
-      "publishedAt": "2026-12-16T16:42:01Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "b15f76e73e75f8d305d1",
-      "title": "This Bourbon Returned to Its Original Barrel, So Why Didn’t It Get Any Older?",
-      "url": "https://thewhiskeywash.com/whiskey-articles/this-bourbon-returned-to-its-original-barrel-so-why-didnt-it-get-any-older/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-16T16:00:17Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/this-bourbon-returned-to-its-original-barrel-so-why-didnt-it-get-any-older-500x256.png"
-    },
-    {
-      "id": "a37ec231a04637c692a8",
-      "title": "The Best English Single Malt Whiskies to Try in 2027 - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15ZUlVQjV2d1lkdDA0eHVWWTdZVGpPV3FsdWRDQjJvX2d5M3hqYThqR3I2bW94SGZWZC01TzhGWTA4V09neG5yOU1GNng?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-16T15:32:11Z",
       "category": "industry",
       "language": "en",
       "region": "international",
