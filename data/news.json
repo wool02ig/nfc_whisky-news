@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-21T01:15:43.387680Z",
+  "updatedAt": "2026-12-21T07:18:22.130053Z",
   "count": 120,
   "articles": [
+    {
+      "id": "db3eec1995e976a44bd9",
+      "title": "ウイスキー「響 BLENDER'S CHOICE」がAmazonで抽選なし“1万6848円”で販売中 - グルメ Watch",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEeE01Z2IxQmNhT2M1ZGltN3YyUUhmQndYNGFXYVkyYnhEY01IRDFUaDVDZ3lralRmQ1VDMzBPc2RPWnhYenJHU1ljeUFTT2RNZ0t1RXJueXRHS2FYTDA1QzF6Umhicl9RTjZlNER4Tnd4eU0?oc=5",
+      "source": "グルメ Watch",
+      "publishedAt": "2026-12-21T06:00:00Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
     {
       "id": "005bf100664f55379434",
       "title": "【あなたの1本が、誰かの忘れられない一杯に】ウイスキー愛好家が“とっておきの1本”を分かち合う、特別な新年会の予約受付開始！1月9日（土）に新宿で開催。40名限定・年内早割あり - PR TIMES",
@@ -44,6 +55,17 @@
       "category": "new",
       "language": "en",
       "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "9e1168dfdff442d95916",
+      "title": "【写真・画像】長野・野沢温泉でウイスキー完成 山々の水使ったシングルモルト | | 全国のニュース - 佐賀新聞",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iS2k4VWhmR1pUMVlLdnJvd01NNGMzLWo4QUZrbVhJdmR4ckZhYlh1TTh3dHVqc2poSnBkTVluUWZfZjFmeTgwTVI3eVFSdnF0cHo3UlNfcGRhclppQXRUUGJXQUs?oc=5",
+      "source": "佐賀新聞",
+      "publishedAt": "2026-12-20T10:30:50Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
       "imageChecked": true
     },
     {
@@ -708,6 +730,17 @@
       "imageChecked": true
     },
     {
+      "id": "76c11dea60448f5c5ed7",
+      "title": "豪華講師陣によるテイスティングセミナーを全8講座開催！ウイスキー・ジン・焼酎などの大規模試飲イベント「ウイスキー＆スピリッツフェスティバル2027 in 横浜」 - ヨコハマ経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ISm50aUdvRWxfMlJId0FtUTMtNU80by1tWFB4TnBvalJCd2VmenBrWlVRWERic1lienp0TG13UDVmZk12NTVYQmhYbDdYNDFk?oc=5",
+      "source": "ヨコハマ経済新聞",
+      "publishedAt": "2026-12-18T04:03:02Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
       "id": "6e96bb53acf450c75b72",
       "title": "豪華講師陣によるテイスティングセミナーを全8講座開催！ウイスキー・ジン・焼酎などの大規模試飲イベント「ウイスキー＆スピ - ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CMzlneVRlTkZJVFV0QnA3c3hrUXRSREVqaWstc2NxaVAzbnJyeVc2WlpXdTkwZTVpLUtJRnlpNnp1NUFOQUxrZVdMUHZHT3J2ZVkyaw?oc=5",
@@ -725,17 +758,6 @@
       "source": "Howl.Link",
       "publishedAt": "2026-12-18T02:45:03Z",
       "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "76c11dea60448f5c5ed7",
-      "title": "豪華講師陣によるテイスティングセミナーを全8講座開催！ウイスキー・ジン・焼酎などの大規模試飲イベント「ウイスキー＆スピリッツフェスティバル2027 in 横浜」 - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oZzNoTnhIcXB0OEFRUmZlcnZqaHlnOW1SMHphdnl4THFrRC1NbkJLbE0xQjFpeWFvYUxXNlNLeWV4Q0lBWlFPaFFCdFhnS0dMXzZtT2hUaXp3dDMxU2xMQld3azdKaGFZUHhF?oc=5",
-      "source": "PR TIMES",
-      "publishedAt": "2026-12-18T00:13:10Z",
-      "category": "industry",
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
@@ -1300,28 +1322,6 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
-    },
-    {
-      "id": "0a686de6c07624b31475",
-      "title": "English whisky must use UK grain – why Scottish growers want same - The Scottish Farmer",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVWd4QlNsUDlmWkhNa1ZCWGs0MmNnSUVEUURubThINlJNLU1fcW1ObncwOGctcm93Z1RUbTI2ZDJCVDZTOVdDUGlRUUVpTnNLdUlUV1lDbEVHS3p4b20xWTNHQktzNzE0eW0ybUx2N1pwWFAxeXB6QVFKdlF2TFM3elBqRjNOYWJwSm14RHJ1VGVuT2h4amZaZWhPV1BHNmNkak9nRw?oc=5",
-      "source": "The Scottish Farmer",
-      "publishedAt": "2026-12-16T18:00:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "9c1a91ef07b5e865433b",
-      "title": "Aberfeldy Celebrates Hogmanay With Exclusive 14 Year Old Whisky - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZTZzWVhxTWc3NEFiREpXSnJsa1FxN3pyckJSODJUZ2NXT3B6N25lUEk5N3NoS3hFWjczUHNUeU1iZHp6ZnZCSGotVUdYc0duLVZid0lWUW43bDRjdWxRMmJDbVBLSmxEa3gzV3lUVHhnT0h2ZWVxck1iaHB6MmJJbTVscmdFTGVSRjBPQk15R3VjTjRhNG9rem5GLTNXYWJ0NnVqR0pobw?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-16T17:27:34Z",
-      "category": "limited",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/aberfeldy-celebrates-hogmanay-with-exclusive-14-year-old-whisky-1-500x256.png"
     }
   ]
 }
