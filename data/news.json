@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-21T17:54:01.506798Z",
+  "updatedAt": "2026-12-22T00:32:50.268258Z",
   "count": 120,
   "articles": [
+    {
+      "id": "cb59696d1c829cc8ebf2",
+      "title": "Minden Mill Distillery Launches The Estate Edition Collection: A Trio of Innovative, Single-Estate Whiskeys - BevNET.com",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZUVScXlyVDVIek9RZkc4RW14QkdKcjM2c292bGl0OEFLYnVtdm8tWXBZRmx3WGU0dHMtRy1VQnZvejVHVEdmMXNWYzA3dzFTU3IzZy1JbzJEbk92ZlVkdjMxUEdFdXFtU1FvWDJ2dDhLM1BfeU0xRkI3cGU0UEFoNHBOT2NQUVh4cVV4VEs2N1pHVWpza0NraEFFdHN6MGdZSG1fdThEVUE5eEdJUUswVnZOaUFySmRVMGdMSkpxQWxQMjA0R3k2NUZlcDhKUGZ4cm5HVW5MQ0w?oc=5",
+      "source": "BevNET.com",
+      "publishedAt": "2026-12-21T21:45:00Z",
+      "category": "distillery",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "a08e3e24b153c6c39512",
+      "title": "Halewood targets Scotch whisky growth in travel retail, with India in focus - Global Travel Retail Magazine",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVDZycWNhR2xuZS0wa2d1MkNMRTNMTDJBd09mRWFpVk5oWVZHcldaT3ByMUpqYzlrNjRyUkNUTWtZOFM1dFRZYlB1bERHTjFFLXlnYWFpbmlXSTZSeWJZTWRjMDdGNGI3Z2J3cV9ySmpQNWVaSDNrQlBBYlRCa2M1UGxqbHdNRTVBRExlQ1l5X0R3SUgxdEtRMTR3OUdoVnZYUjhPeA?oc=5",
+      "source": "Global Travel Retail Magazine",
+      "publishedAt": "2026-12-21T21:03:31Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
     {
       "id": "b86e1a35309e555fd242",
       "title": "This $100 Bottle of Bourbon Just Sold for $102,400 at Auction",
@@ -47,6 +69,17 @@
       "imageChecked": true
     },
     {
+      "id": "928daa7f7c3b7c723163",
+      "title": "Aberfeldy Hogmanay: What Does the Name of This Scotch Whisky Mean? (Whisky Names Explained) - Whisky Monkeys",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObEMxc0ZsY1hkeG1xWkIzZXpBc0czaXhKTVEzOEE4WU5mWk54Sk9QTE1jR29YbjZnWllUOVBISzgtOGtQWXRpVzJYX0N0VXE3YnpENGZNeGM0aXRmUW1IRVZuUEg0YmIyWk1KZ0JSQUtlVkVJUGZxbWtRQXBIX3RFeHNKUHAwMk9mQTlieTBaLVlpQ092a253TnVwUlFMdDJjLWVxcTNSblJjdEs2N2lJcVFnckFKZVAtRjd5cW5UNnpqUFU?oc=5",
+      "source": "Whisky Monkeys",
+      "publishedAt": "2026-12-21T14:45:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "240605284f5c68ad352c",
       "title": "The Kentucky Town That Gave Us Peerless Bourbon Has a New Distillery",
       "url": "https://thewhiskeywash.com/whiskey-news/the-kentucky-town-that-gave-us-peerless-bourbon-has-a-new-distillery/",
@@ -56,6 +89,17 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/the-kentucky-town-that-gave-us-peerless-bourbon-has-a-new-distillery-1-500x256.png"
+    },
+    {
+      "id": "41b6198d92a5dbf11bb5",
+      "title": "The Old-Fashioned Is Just the Start: 13 Whisky Cocktails - Wine Spectator",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiQlV1UGpUYzgtQ0VCQXJYSXloRFo4N1ByVWkxRU9JWXE4aFVyNTl5Y3RNTVU5Qm1Yd0phbkNJME0zVFdONS1QZm9jVXZiaFkyVGNRc2dQOF9yYlBjYlNxRUhkZTN3UnVsZ1M3NUE1ZnE0WWdnX0E?oc=5",
+      "source": "Wine Spectator",
+      "publishedAt": "2026-12-21T14:00:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
     },
     {
       "id": "b08aff20084060ee8ab2",
@@ -154,6 +198,17 @@
       "category": "industry",
       "language": "en",
       "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "53c45b987d1691bcfd99",
+      "title": "ウイスキー「山崎」ハイボール缶、いよいよ明日発売！ Amazonはマスターズドリームとセットで“3638円” - グルメ Watch",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZNGxKQUNIS0ZWSE9jREpBRHBDTXpfU0tKTERjUFVZOHRuelNYNnVrODlBc3J1TFFtWFRfWHdYQU1jOHIyQkI0THJ2SnkzdFQ5TjJYTFY0YVVJOE5lYjgzRkROVFpaTHNIVEc3SVRNUnhrWlk?oc=5",
+      "source": "グルメ Watch",
+      "publishedAt": "2026-12-21T02:43:18Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
       "imageChecked": true
     },
     {
@@ -1093,9 +1148,9 @@
       "imageChecked": true
     },
     {
-      "id": "19f28ee743346619bf13",
-      "title": "Isle of Barra Distillers Lands Booker Listing in Scotland - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQWNsYzhYX2NlanhDbTZIQ0k0UGhlUGZSLXRkSWE3eFFUWlI0ZlhnemJxbFNsb3ZYMU1oMEsxTE1CTzBabVJnRGpobExOTTVfOFdweVhyTDRRVWJRMkVKOE9GZmZ6S2gwemNXaS0taU5ZQTBMTTY1RGhXMUtOUzhLV041TmNhdXFzNkRDR3FvQ0lkeC0xdU5pWDE3Sy16cjQ?oc=5",
+      "id": "05ecf93c5bcef4b65611",
+      "title": "Royal Mile Whiskies Sees Record Turnover In 2026 - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONXVnYllBN0xHMGZxZUNTSjVFMFNtQkJOdnBCWE96UC1FMm9Dc0gweF91ZUZpRW9MdFRBTUJ5cC1KTVJYZnhUdXg3eXdNRzFBMVB3YnV6b1FOX0Z0ejhlbTRROENYRnBIbi1PeU9JdVUzTlBZckhjZW1EMHVNcENoM3o3Y2FLQ0NnNWlDaUpFLXBtMEU?oc=5",
       "source": "The Whiskey Wash",
       "publishedAt": "2026-12-17T17:30:16Z",
       "category": "industry",
@@ -1104,9 +1159,9 @@
       "imageChecked": true
     },
     {
-      "id": "05ecf93c5bcef4b65611",
-      "title": "Royal Mile Whiskies Sees Record Turnover In 2026 - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONXVnYllBN0xHMGZxZUNTSjVFMFNtQkJOdnBCWE96UC1FMm9Dc0gweF91ZUZpRW9MdFRBTUJ5cC1KTVJYZnhUdXg3eXdNRzFBMVB3YnV6b1FOX0Z0ejhlbTRROENYRnBIbi1PeU9JdVUzTlBZckhjZW1EMHVNcENoM3o3Y2FLQ0NnNWlDaUpFLXBtMEU?oc=5",
+      "id": "19f28ee743346619bf13",
+      "title": "Isle of Barra Distillers Lands Booker Listing in Scotland - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQWNsYzhYX2NlanhDbTZIQ0k0UGhlUGZSLXRkSWE3eFFUWlI0ZlhnemJxbFNsb3ZYMU1oMEsxTE1CTzBabVJnRGpobExOTTVfOFdweVhyTDRRVWJRMkVKOE9GZmZ6S2gwemNXaS0taU5ZQTBMTTY1RGhXMUtOUzhLV041TmNhdXFzNkRDR3FvQ0lkeC0xdU5pWDE3Sy16cjQ?oc=5",
       "source": "The Whiskey Wash",
       "publishedAt": "2026-12-17T17:30:16Z",
       "category": "industry",
@@ -1264,61 +1319,6 @@
       "source": "DRAM Scotland",
       "publishedAt": "2026-12-17T10:54:56Z",
       "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "fbc86b69069bdd4fa3d5",
-      "title": "Scotch whisky is a national asset that deserves our support - The Scotsman",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRmxFcmhuNkRDVmo5MWZabFhyZmZBWjJLVXFrUEJPMWdlNjhRamp1Z1RCbGpiMWpnaTJqeGZ1Q1RKeFFmX0FoSjRQU1gwTUpTNG5tVkRwSWtVZkZTRXN4OF9Fa2ZWRmZqTUczdUwzcWFJRmJDd25nZ1FzYU1NN0Z1RnpmNDQwYXExT2hVeEZ3cDQ5TG9zNEtJd2NVRzNnVUtoZXJN?oc=5",
-      "source": "The Scotsman",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "08e135ce6ced62606a96",
-      "title": "New Scotch whisky distilleries blending old and new to secure industry’s future - The Scotsman",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUTIzQkQ3bzBmdmlfS1Vrby0xcjJxYnVtNVVoYUlPMzROVHBVbGdQRHFkeTVfb09OZ1BoUVA3Q25IbWdkSkY3ZVFONUg0YkJuNzNCdXZHSUhzbGljSGp4WGRvSTBkME44VnRwQ18xc29CX2I3RHFLZl9Td1RzUVA0dHBwSXpLalpnaXUwaFlyRFJBbU1ZYUNDYnZ0OFFxbk9Hc2JwMndpUUktUGdUVEZBOTNCZFN4bVZQY3dLMA?oc=5",
-      "source": "The Scotsman",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "3db033251fcb30e80390",
-      "title": "Scotch Whisky industry has reasons for optimism after a turbulent year - The Scotsman",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX2gwTnl1Q2J4YWN6VDhlelVQZnozY1pfTFljRXlRQk9ROERFQk82V01rMWg5aUZBZERVQzFMNVRnTHk4a0FMS290blJaZmRZcWp2cFgweWhKQ0hKd0FTYUJ6cHo5VlVWWUsxQUIzNUZKaWdoRTBDUmtnVTZpcGhMWVNzTHJDV3RFdDhBUGJtR2VqMUZzLTExNTkzc2Noc0ZEOUtCZU50Wjh4c3NnTmVBRUtB?oc=5",
-      "source": "The Scotsman",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "373c69a343e720df028a",
-      "title": "Whisky industry raising a glass after challenging year - The Scotsman",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTExFRUg5RjQ0MkpQS3FrcldpanVzcTZWUXVyVjNuVHdhVXZONE1UUk5Lb09JV2V4MUhGQzFvallEZUVtMURBZVB4TjlkenpZNFIzdjY5SWF3WEJnYWc3QUs1QUlGbElUM3VLQmF6THVwRUgzN1BCdVNkY255dWhxNmF2eWZfQ2ZZb0hlTXJGVHJ4SFJqamtiZWhaNFQ?oc=5",
-      "source": "The Scotsman",
-      "publishedAt": "2026-12-17T10:00:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "2234896d4c5b9145b781",
-      "title": "Jura Scotch whisky reveals Aurora travel retail-exclusive collection - Moodie Davitt Report",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ1JjRUs3bVl4QjVCMGQ5Und0c0t1OC1oTnAySks5Y1FPcTM0Q0NGQ1ZTeFdXRW9ITVpsSElLUzhFZUJIR3djcXpaRFFONGVNbW1iM2xmY0lyZ2VWNExYRGxwblhRWlYwcmdoSHhDMGhmYkRIWVVsR0lFai1DaUFWMllSQThpZ0NCTnFXcHpTNjBiUTF4V3Vsci1ZQ3hweFlETFE?oc=5",
-      "source": "Moodie Davitt Report",
-      "publishedAt": "2026-12-17T09:48:25Z",
-      "category": "limited",
       "language": "en",
       "region": "international",
       "imageChecked": true
