@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-22T15:51:34.592937Z",
+  "updatedAt": "2026-12-22T21:27:17.108183Z",
   "count": 120,
   "articles": [
+    {
+      "id": "650ea0f17129338e928e",
+      "title": "An Edinburgh Hotel Bar Is the Only Place You Can Taste This 49-Year-Old Single Malt Scotch - Robb Report",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaGY0ZTVOVklXekNPbmZYSUhHMFJXUDIzNXBkRjkxcVotZVdoMGlCS3hyMW9ta2lnblR5aDV2RkxXQXUwRUswU1hyTTNLRWwwSnRGY01pRFVvMm1xWDJ4ZC1Ec3NEa0hPeWZfWC1rc0k2RkNzekxTYktYSlU5eTBQZXJYZ3VGamtMOHJYckYtaEtGd2U1MWNFZWI0ZjEzdTRhSWR4VG5ZVQ?oc=5",
+      "source": "Robb Report",
+      "publishedAt": "2026-12-22T20:00:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "5efa65cd485ab4a8ae7e",
+      "title": "Springbank Distillery tour review: the old way for £18 - https://thedailywhisky.com/",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9EWGFCclVPMXFITHBHVzB6V0hIcmdKN19oV1BJYjVURzRtMXMyN1lLNWl6RnZoaVJ1b3BCUW0zRm1kQ0FTaUNMWnVvTmJOLVNuTHgwMEpFX1NIdzVpd0JYYzBlcnowRjVPcGlaMUJ3?oc=5",
+      "source": "https://thedailywhisky.com/",
+      "publishedAt": "2026-12-22T17:48:00Z",
+      "category": "distillery",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "59617da961434de36756",
+      "title": "GreatDrams Strathmill 10 Year Old Review - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNclplT1RCZXpvOGEyZ2ZIbjFlMmJDczk5cTBrLTc1LWFCeUg1clRvWmZaLWhxWE10VmJMZ1VtM1NVeHJuRjhEUlZVUldPY1lvSEhqc19JbEh5amNDZW4xZ3RSWG9VekRha2dhVW1Qb0lfeVFHaXdwWFdjNE45MDJFdU5uM1lzaGVqWXgyRUdXRlA2MkhLN3dRZWUwamU?oc=5",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-22T15:29:22Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
     {
       "id": "77a5ddbe240b6df82ab9",
       "title": "Glen Moray Launches ‘Open the Cask’ Collaboration Series - The Whiskey Wash",
@@ -25,6 +58,50 @@
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/the-worlds-best-selling-whisky-could-be-at-the-center-of-a-1-billion-ipo-500x256.png"
     },
     {
+      "id": "888aa8920e2d56cbb4a1",
+      "title": "Did you know this new whisky from Japan is partly from the Scottish island of Islay? - Whisky Monkeys",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQVIwU0pkYWQ5dFJkODRVVlUtcEdXMmJneEpDOVdoMUpDa1JMcVNkV2pmTjZQbkRkUHlTQ2V4WEV5S2g1QXROX2VoWnJuTUdyQnZYemVEWFVmWGphTjJ4cUVkS3lvTWhQNXBMV29zSkZ2TXplSVp1dkZ6RHZ0azFfa3RmSWJmOXM4Wk1UYng5Z3dDNFNKSjEyMEQxQWlySUJWdktULThUSkp3TWc5M0xiMUk3eWJ4T1dF?oc=5",
+      "source": "Whisky Monkeys",
+      "publishedAt": "2026-12-22T14:49:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "3f3ea1f8eff9da923f97",
+      "title": "SMWS Glasgow: a night with two Whisky Equinox drams - https://thedailywhisky.com/",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1fU0pnTWJrTlBuU3pBNnNNZ1NTMlp4bkVPQWRjUWNHZ2hsQzhSejZlZ3NmTzJRRTdWbEF2emMyZV84OG8zSjBMdk03cnNkWE1QSFRERWd5cV96N0hzY0ZacTl2VQ?oc=5",
+      "source": "https://thedailywhisky.com/",
+      "publishedAt": "2026-12-22T14:10:14Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "22b40cc1a6329141d7be",
+      "title": "Holiday Cookie Cocktails - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBTGpIdkhUM0QzYXpOX2NKVVN1Nk55OHhFNVdfM3VTOWRXT0JEcG9DTTVEbUZBOEl6WmRRd1Nqczd0b3oyYXRnbFdfNTloT0MtLTlrTEZnM3c1ZlJDNmpmUnlNQW8tN1dFNHNoQk5nQTZQRzVm?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-22T13:35:58Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "d876de4884860a3163d7",
+      "title": "Woodinville Spent a Decade Selling Every Barrel. Now It Gets to Choose Barrels - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMdjd3Z21RTDJJZ3dCczFlcEs2bkRkeW53ZGhWWm1xY2tmYmhoRnZyTGVLazJRZE9MRE1kMjFuaG52SmZNS3RaT2xkWDVFdjVVNUI0dTFYZ1d4M3Y5RjZwWUZvZVF5SGRZN1gxaFFaUVRLWk5QMWtHTjAzNUdwUQ?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-22T13:31:44Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "05a25b16a45672f2025e",
       "title": "Inside Garrison Brothers’ Texas Bourbon Playground: Oak Explosions, Snakes, and 140-Proof Whiskey",
       "url": "https://thewhiskeywash.com/whiskey-articles/inside-garrison-brothers-texas-bourbon-playground-oak-explosions-snakes-and-140-proof-whiskey/",
@@ -42,6 +119,17 @@
       "source": "グルメ Watch",
       "publishedAt": "2026-12-22T11:39:02Z",
       "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "5ae8df729093ea9a0a1f",
+      "title": "山崎蒸溜所で作られるウイスキーの魅力を缶で手軽に 数量限定 - au Webポータル",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2Rmk3V0JPUGt4ajhqWE9Pb0xzX3VOOGdfUXVPR1NRVTEwRHlNVkZTQlVhN1FRZk5MN0RVc2dNcTZTM2o3NGxVRWNqcWpiVlNYZC1ndVYtQkFjcUQ0NU01bE5QMmFiQ20tM2ZsNWZ3?oc=5",
+      "source": "au Webポータル",
+      "publishedAt": "2026-12-22T10:22:27Z",
+      "category": "limited",
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
@@ -121,6 +209,17 @@
       "category": "limited",
       "language": "ja",
       "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "693dae2c3e4b794f8aba",
+      "title": "Annandale 10 year old Man O' Words Single Cask (No. 523), 57.3% - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZnJ0ZkhiNkFFbnpscXRJTW96SDY4QUMyd0JncjV1d0xFYUg3Q211QTVWQUpaRzJmZGlWaGhBTzBVdmZ5cDJFVGlyMjBmMWU0eVhsQml1WU1LMHRYdXZaQUV5WVBZaTZ2VS1EWE5tTERqeHdpakR6ZEFQTm5RM3U4OEQzMDRZN2Q0YzFETg?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-22T03:43:36Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
       "imageChecked": true
     },
     {
@@ -1222,105 +1321,6 @@
       "category": "limited",
       "language": "ja",
       "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "73434170fd3a925620e6",
-      "title": "One of Scotland’s Most Underrated Whisky Distilleries Dropped a Superb 32-Year-Old Single Malt - Robb Report",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY0RjeTlqdXRRejVJWXBQa29NMjhnbmxKdFdnNFd6MElQY00xN3BlSjBOMmJmU09PQWpQNGRla2xhNFdqYUdubWJCRWZheTE1U0g0MDBRRVY0VDdJSGVpSVg2UnJhYzB0TnBxbWtaZDJOYzJSVTZUclNKd1RuUmxNUHFUa1pqX2xJbXV4azVCTDc0VURtcmpCRjViVzBONTF3N3c?oc=5",
-      "source": "Robb Report",
-      "publishedAt": "2026-12-17T22:00:00Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "fdbee014f3a58771ba08",
-      "title": "Old Forester is set to release its newest bourbon in its small batch 117 series - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQU9mcUN3ZG96VjlEbVR3TjVyY3hGR2oxTFU0RVE2NWJxWFp3ZHpMaEhDc0ZfblRPZHp5Qmt1eVF0TjhVMmxESjB0OUlVOFEwYjBLcUN0MTVRZGN1Zk5rZVRSU19XV1A0SzBESDBUbnczRko1ZWRpTEF3NlppV3pBYTRxTXhEVVd1YUxnUmxwbGlzaXpU?oc=5",
-      "source": "Yahoo",
-      "publishedAt": "2026-12-17T22:00:00Z",
-      "category": "new",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "0768a1e43b6833eec27e",
-      "title": "Woodinville 7 year old Single Barrel (No. 12538), 58.77% - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaTJEbFQ5d0NWMzAxSmNldVBCZnFtVFZ5NlNPTEYxY3ZIeURxc0JUVTZBalN3RkpVZUR3anJqTXlFRzl0cER4ZnpOZ2hoTWhkU2JVamtUUm8wVF8wTndCOFhBcG9ZdENOb1NQZ3lLWG4wSXVwWV8xYS1WNjhfNm9kck1iSF8?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-17T21:01:44Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "5ad7c086c444c5638536",
-      "title": "Woodinville 7 year old Single Barrel, 57.95% - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE52TWxabTdfdjczNzMzcGE4UW9qNlNsbUNfWFBwZkI3X1BBaWlZM0xuUEV1ZTVIUmlrc04wOWVKTzk4QVZnV214MkNXQ0lwWUpFcjFYQ2g2SS0tNnNjd1lXem95bnIxdDZmdktFbGRPY1ZjdWtweC1ocw?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-17T20:31:57Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "443c6bf1668eb1e3f068",
-      "title": "10年かけてウイスキーをお届けする新サービス「時をたしなむウイスキ」を販売開始 - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11emdQandKekw2RjctNENNVnlRX3d1aGVXekt0WlJSWWh1M21mT0hSck5ZSWlCTVpBbUkzaVE1S3BlLXAwaWNMbDc0YjVoRkxKOFJtd2Q4MkNhV0ZYejhTQ1BTZzh0ZGJiempadDkwdFNmMWs?oc=5",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-17T20:21:22Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "3ba84f8a79af37f39dcc",
-      "title": "Laphroaig 35 year old Strong Characters Dugald Johnston 1847-1877, 43.8% - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcTNXN1RTbHZwQkVQbTJFdnVSNlEtbUl5ZlNPcGJUX3ljajAtZDNsMXJ4M2VGdUdFeHZzbmUtTG54OFl0UTc2N0tMS0dZMkM2RVQ4dlAwUFZ1aUtEN3ItcTlvbzFQY0dGSF9GWVpONjh4d2xBVGVqeDNUR1RocU9OSk5vektZNmVsdWI0emJCaGVKRGM3MHgzbVBiUFV6dw?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-17T20:01:33Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "247509812f26513be34c",
-      "title": "The 10 Best Whiskeys of the Year - Robb Report",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY3Y1Z3pLN2hxU1hnYWkzejQ0Q1FkeEd0M2l1LVgzZHUxQTNRRV84X1RldG5MSEgwaVhvQXR4Vm9yaTJObHZPaXVBWW5TNTJ4eVRGV1NvNnpqdEZYLWdPdHc2dmNTLS15ZGxLSHd5RXJQZlpaMTdmNW5BTV9WZEVmNlZ4ZnNOeDdZOXUtamZRcw?oc=5",
-      "source": "Robb Report",
-      "publishedAt": "2026-12-17T20:00:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "7e4666a9654b3762083f",
-      "title": "Whispering Waters 36 year old Balve'ddich, 51.7% - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1kSXBnNzJ2a1p4UUFxaWJ4YWQ2eVJpeHZ5eC1FUGM1dE5kemR4QUEzVVg4UnZTUHA1X25BcTNRR1VETkpGRFF2V3U5N3hWeV9jbnl4bmI2RjV5d3JhNmppYW1FV0hsMUFYSW9fU1pobWNISEZiZlNQd1NCcEM5Zw?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-17T19:33:01Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "46c728fbe3a6e0a432f9",
-      "title": "Octomore 5 year old 17.2, 59.5% - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rb1pQd05qbGR5MUtjbjk1RkdqVk9abFFzb0tibmI3UE5GaXM5SVVVSGlzbi1Zc2cyTzJsaW81dlJXYjZDeVVNS0JjT1ROaTk0eFNEYWxZTFVOal91d3N1WElyd0R4Rk0?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-17T19:02:54Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
       "imageChecked": true
     }
   ]
