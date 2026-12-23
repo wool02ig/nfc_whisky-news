@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-22T21:27:17.108183Z",
+  "updatedAt": "2026-12-23T02:17:09.420206Z",
   "count": 120,
   "articles": [
+    {
+      "id": "cea545b16b3fd18b0b6e",
+      "title": "鹿児島・大崎の蒸留所見学ツアーが好評――ウイスキーファンが全国から続々…香りや味の違いを堪能、「学校に貯蔵、独特で面白い」 - 南日本新聞",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GV0ZGNTBIRE9WdUsxRmZGSXNPRUstaW9jNUVXTW1mMTdOdHQzbDg0VERkaWdKbVZZeHUtOVRIU3hiaDF1TDBOZ1p0djB6R2podDNPZWdsaG8?oc=5",
+      "source": "南日本新聞",
+      "publishedAt": "2026-12-23T01:30:00Z",
+      "category": "distillery",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
     {
       "id": "650ea0f17129338e928e",
       "title": "An Edinburgh Hotel Bar Is the Only Place You Can Taste This 49-Year-Old Single Malt Scotch - Robb Report",
@@ -27,7 +38,7 @@
     {
       "id": "59617da961434de36756",
       "title": "GreatDrams Strathmill 10 Year Old Review - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNclplT1RCZXpvOGEyZ2ZIbjFlMmJDczk5cTBrLTc1LWFCeUg1clRvWmZaLWhxWE10VmJMZ1VtM1NVeHJuRjhEUlZVUldPY1lvSEhqc19JbEh5amNDZW4xZ3RSWG9VekRha2dhVW1Qb0lfeVFHaXdwWFdjNE45MDJFdU5uM1lzaGVqWXgyRUdXRlA2MkhLN3dRZWUwamU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBfRTBLSlRvdTlFbFp5d3pTNmo5eTRDdFFFc0FrV2JxT3N0TmRGYUhDMmJ4bC1BcnNhRHNmWkJNMzM4d2ZqUmZnSWpXcDU?oc=5",
       "source": "The Whiskey Wash",
       "publishedAt": "2026-12-22T15:29:22Z",
       "category": "industry",
@@ -190,6 +201,17 @@
       "imageChecked": true
     },
     {
+      "id": "48967bdf4649b77f679e",
+      "title": "Starward Nova: What happens when Australian wine meets single malt whisky? (Review) - Whisky Monkeys",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONXBqVnhBc0RJaHlVUkNBX3hPaGliLUJXMml0UFVCSlI3eXUweGVncGY4VFJRZDVBLWUtR2d6TzBWLU1wSzlCd3pka283MGxRb05CblQ3cTJDR1FlekRncUhfbDE1Tm9iMmdKQjJCUndJb3JyRWV5WjV6eVpsTjM1cXJNSDQwMXF1dnQ5VG9nNm9SemdnY090VTZQQ2dyNTlDQ0M2WE4yOHpvdzNBcFBydUdsY2NjV1E?oc=5",
+      "source": "Whisky Monkeys",
+      "publishedAt": "2026-12-22T09:00:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "ff2b7d63291a7218e269",
       "title": "Minden Mill Estate Edition: Three Limited Whiskeys Debut",
       "url": "https://thewhiskeywash.com/whiskey-news/minden-mill-estate-edition-three-limited-whiskeys-debut/",
@@ -298,6 +320,17 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/this-100-bottle-of-bourbon-just-sold-for-102400-at-auction-500x256.png"
+    },
+    {
+      "id": "7393c4380149db10de26",
+      "title": "Georgian whisky: A pioneering distillery in the birthplace of wine - Decanter",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFFFV0F5dzdFTDkwV0FXVERoYWJvUjcyNlc0OXVsdElWN1dLdkl1NzdMTUR0djg2eTl2SzBGandlcVpBLWJ5aFI3b2pLcTMwVkc3WEZZUklud0ZMQWp5LUhYTmtyOHBjOGVpcDFnVWd4T2tocG1HQjF2SmFCQ1RRRWV2NWhBMGxPYzZFWG9XbEZCV283TmpLUlpKTXlTQW8tVGNMcVFZR3ZTQQ?oc=5",
+      "source": "Decanter",
+      "publishedAt": "2026-12-21T15:49:20Z",
+      "category": "distillery",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
     },
     {
       "id": "a4957ec6789ffa63f638",
@@ -927,6 +960,17 @@
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/tamdhu-49-year-old-offered-at-1000-a-dram-at-the-balmorals-scotch-500x256.png"
     },
     {
+      "id": "c61ab2738d000b3f53c0",
+      "title": "How To Drink The Glenlivet 12 Year Old: Getting The Best Out Of A $40 Scotch - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CZ0VUTG9vcTdscDVkR05HR2NKMkZteWxhd2tubGVmaS05TS1JZzBmUS1Sbm1TUXIyZ0tycXQwQk5XQnY1b09raXdLamU?oc=5",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-18T14:57:02Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/how-to-drink-the-glenlivet-12-year-old-getting-the-best-out-of-a-40-scotch-500x256.png"
+    },
+    {
       "id": "793c9b2318956231b9f5",
       "title": "Octomore 17.1 Ranks No.6 in Whisky Advocate Top 20 of 2026",
       "url": "https://thewhiskeywash.com/whiskey-news/octomore-17-1-ranks-no-6-in-whisky-advocate-top-20-of-2026/",
@@ -936,17 +980,6 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/octomore-17-1-ranks-no-6-in-whisky-advocate-top-20-of-2026-500x256.png"
-    },
-    {
-      "id": "c61ab2738d000b3f53c0",
-      "title": "How To Drink The Glenlivet 12 Year Old: Getting The Best Out Of A $40 Scotch",
-      "url": "https://thewhiskeywash.com/whiskey-articles/how-to-drink-the-glenlivet-12-year-old-getting-the-best-out-of-a-40-scotch/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T14:30:44Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/how-to-drink-the-glenlivet-12-year-old-getting-the-best-out-of-a-40-scotch-500x256.png"
     },
     {
       "id": "680c1d52d631bdb696d7",
@@ -1288,39 +1321,6 @@
       "category": "new",
       "language": "en",
       "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "76c11dea60448f5c5ed7",
-      "title": "豪華講師陣によるテイスティングセミナーを全8講座開催！ウイスキー・ジン・焼酎などの大規模試飲イベント「ウイスキー＆スピリッツフェスティバル2027 in 横浜」 - ヨコハマ経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ISm50aUdvRWxfMlJId0FtUTMtNU80by1tWFB4TnBvalJCd2VmenBrWlVRWERic1lienp0TG13UDVmZk12NTVYQmhYbDdYNDFk?oc=5",
-      "source": "ヨコハマ経済新聞",
-      "publishedAt": "2026-12-18T04:03:02Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "6e96bb53acf450c75b72",
-      "title": "豪華講師陣によるテイスティングセミナーを全8講座開催！ウイスキー・ジン・焼酎などの大規模試飲イベント「ウイスキー＆スピ - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CMzlneVRlTkZJVFV0QnA3c3hrUXRSREVqaWstc2NxaVAzbnJyeVc2WlpXdTkwZTVpLUtJRnlpNnp1NUFOQUxrZVdMUHZHT3J2ZVkyaw?oc=5",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-18T02:45:43Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "3552670d51e0ba5a8e09",
-      "title": "【マスター・オブ・ウイスキーが特別監修！5つの樽の個性が織りなす重厚でスモーキーな味わい】「シングルモルト長濱 PIN’s BLEND FIVE CASK RESERVE」数量限定発売 - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9pSTF1R1YtbUpmSmQ3SHd0MUgwcDVDekZIWlBRRjZoM21LUTBCbWtNREhxbjRmX1gxaHQw?oc=5",
-      "source": "Howl.Link",
-      "publishedAt": "2026-12-18T02:45:03Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
       "imageChecked": true
     }
   ]
