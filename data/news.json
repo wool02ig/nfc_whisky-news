@@ -1,7 +1,117 @@
 {
-  "updatedAt": "2026-12-23T08:52:27.860016Z",
+  "updatedAt": "2026-12-23T16:36:36.655840Z",
   "count": 120,
   "articles": [
+    {
+      "id": "39117c782a102994fa87",
+      "title": "India Offers Canadian Whisky a Lifeline as US Import Ban Continues",
+      "url": "https://thewhiskeywash.com/whiskey-news/india-offers-canadian-whisky-a-lifeline-as-us-import-ban-continues/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-23T16:00:10Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/india-offers-canadian-whisky-a-lifeline-as-us-import-ban-continues-500x256.png"
+    },
+    {
+      "id": "c278c0ae6879afb62ee5",
+      "title": "How Much Scotch Is Really in India’s Best-Selling Whiskies?",
+      "url": "https://thewhiskeywash.com/whiskey-news/how-much-scotch-is-really-in-indias-best-selling-whiskies/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-23T15:42:35Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/how-much-scotch-is-really-in-indias-best-selling-whiskies-500x256.png"
+    },
+    {
+      "id": "2d58af2cd0ab57b10ccc",
+      "title": "Austin 111 Cask Strength Light Whiskey Review",
+      "url": "https://thewhiskeywash.com/whiskey-reviews/review-austin-111-cask-strength-light-whiskey-review-2026/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-23T15:00:01Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/austin-111-cask-strength-light-whiskey-review-500x256.jpg"
+    },
+    {
+      "id": "986ad2c09b3d4fd840b8",
+      "title": "Canadian Whisky Maker Loses Trademark Battle Because Its Name Sounds Too Scottish",
+      "url": "https://thewhiskeywash.com/whiskey-news/canadian-whisky-maker-loses-trademark-battle-because-its-name-sounds-too-scottish/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-23T11:40:15Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/canadian-whisky-maker-loses-trademark-battle-because-its-name-sounds-too-scottish-1-500x256.png"
+    },
+    {
+      "id": "35854cfc8c8108318f9e",
+      "title": "台湾ウイスキー「カバラン」、日本初のポップアップ開催 ローソン限定の新商品をPR | 黃信維（コウ・シンイ） | ニュース - 風傳媒日本語版",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sNkdDc3dhQnNuMl9heDVhVlRfdEFEV2tYUHBTU3RfQnZ3aV9zVDQtQzVQQnQ0TDlZVnRNbC1MWFFxejQyRHU2cGtrS2dFcUN6?oc=5",
+      "source": "風傳媒日本語版",
+      "publishedAt": "2026-12-23T11:37:00Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "0060885106bf6a6fa206",
+      "title": "Titanic Distillers Unveils Belfast’s First Whiskey in 90 Years",
+      "url": "https://thewhiskeywash.com/whiskey-news/titanic-distillers-unveils-belfasts-first-whiskey-in-90-years/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-23T10:11:21Z",
+      "category": "new",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/titanic-distillers-unveils-belfasts-first-whiskey-in-90-years-500x256.png"
+    },
+    {
+      "id": "d229f0b67a2b9a047ec1",
+      "title": "$8 Million Bourbon Fund Lawsuit Comes as Barrel Prices Plummet",
+      "url": "https://thewhiskeywash.com/whiskey-news/8-million-bourbon-fund-lawsuit-comes-as-barrel-prices-plummet/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-23T09:48:09Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/8-million-bourbon-fund-lawsuit-comes-as-barrel-prices-plummet-1-500x256.png"
+    },
+    {
+      "id": "a7c8d25c440510578169",
+      "title": "水戸の明利酒類とダルメゾンがウイスキーショコラ販売 - 水戸経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LRHYtSUJUZF8yTW1Xc0NnaW9CaXh5ZGhCRkoyTENJOFd5UDQxLWVpVzduX3huc3gzeXlXS0NNVFNHLWdSQ2ctbDRTSUdIWVk?oc=5",
+      "source": "水戸経済新聞",
+      "publishedAt": "2026-12-23T09:36:06Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "79922a85b5c79247f2d8",
+      "title": "高蔵蒸留所のウイスキーと「高蔵 WHISKY GANACHE」 - 水戸経済新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvSWJzYnhFUEp2N1FyejRhVmdsWG11d09CX0h5ZFYyNUdvTF9WTmtiLVozQkxXZWNMNU5ZNXZxQlFLUzF3N2ZvZ3U4T0VxOS1XOVE?oc=5",
+      "source": "水戸経済新聞",
+      "publishedAt": "2026-12-23T09:08:48Z",
+      "category": "distillery",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "c19f0b86187e99525776",
+      "title": "Bourbon Barrel Prices Fell 40% in 2025, What Does This Mean for Scotch Whisky?",
+      "url": "https://thewhiskeywash.com/whiskey-articles/bourbon-barrel-prices-fell-40-in-2025-what-does-this-mean-for-scotch-whisky/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-23T09:00:46Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/bourbon-barrel-prices-fell-40-in-2025-what-does-this-mean-for-scotch-whisky-500x256.png"
+    },
     {
       "id": "8ca1517e69a67b25326d",
       "title": "サントリー、8年ぶりのウイスキー新ブランド ターゲットは若者（毎日新聞） - Yahoo!ニュース",
@@ -20,6 +130,17 @@
       "source": "南日本新聞",
       "publishedAt": "2026-12-23T01:30:00Z",
       "category": "distillery",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "52039f29506b9c722176",
+      "title": "【新商品】松井酒造、初の菓子商材/「マツイウイスキーチョコレートセレクション」を新発売！ - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XMkdRM0tJVUhncWZCeldhV1Rnd2ttb2diZVkwcGtwSzVZdEtNRW1aZzNIUFZvS0tGcHZrUmtuZ3Y1SGdYekJNN2tLemhwb1draFhoc1FGS001bUk?oc=5",
+      "source": "山陽新聞",
+      "publishedAt": "2026-12-22T22:07:31Z",
+      "category": "new",
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
@@ -377,6 +498,17 @@
       "imageChecked": true
     },
     {
+      "id": "240605284f5c68ad352c",
+      "title": "The Kentucky Town That Gave Us Peerless Bourbon Has a New Distillery - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CUGgzUVdVdFRqNjN1WW5VbTZ0dkZjdW8xeURsbndvZFpRYW5hMG02UzZSOGJjbnYxRkg2Sy00SWo2ZFh0a19GekM1ZzA?oc=5",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-21T15:14:10Z",
+      "category": "distillery",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/the-kentucky-town-that-gave-us-peerless-bourbon-has-a-new-distillery-1-500x256.png"
+    },
+    {
       "id": "652b4c9beeabd41155e0",
       "title": "Lark whisky distillery launches UK online shop - The Drinks Business",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUkx2T0FuZmNrTzYxOXJ2ZXFiNDhWWThjNzNaZjFtbkI3aGJvSXcwOHloWEFsNElsYU9adE9Wd0l4dVk3cnp4b014S1luNlpxRkJLNUtrOGFESVlKWkhpM3BnOXY4OXFSOHp4d3M3R2R5Nzl1MHRPQXRNV21SeEpMRWc5OFh1RmNnLXZkUmlRaHAxcms?oc=5",
@@ -408,17 +540,6 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
-    },
-    {
-      "id": "240605284f5c68ad352c",
-      "title": "The Kentucky Town That Gave Us Peerless Bourbon Has a New Distillery",
-      "url": "https://thewhiskeywash.com/whiskey-news/the-kentucky-town-that-gave-us-peerless-bourbon-has-a-new-distillery/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-21T14:30:36Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/the-kentucky-town-that-gave-us-peerless-bourbon-has-a-new-distillery-1-500x256.png"
     },
     {
       "id": "41b6198d92a5dbf11bb5",
@@ -1200,127 +1321,6 @@
       "category": "limited",
       "language": "en",
       "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "e9653fffd71ddb08d8e2",
-      "title": "Crafting Scotch, a luxury product with sustainable worldwide appeal - The Scotsman",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTBZZTg1dGtGSng4NUp6QS1KenVyTDR0YnFRVE11NHRHQldJdG85VHd5MV90RHUxaU9TMHd0cGlMYl9QNFpWalJIaXlPVDZ0b0xFV2I5ZFMtaHNya190YzNjc0Z3OFlUU2FSNUl6SjZvMWs2dzlIN19OSHJFNktqaFZUWk14MzdTYWJ4clBvREdkWGt1c0tJ?oc=5",
-      "source": "The Scotsman",
-      "publishedAt": "2026-12-18T09:44:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "b234f7e269c4d61c567c",
-      "title": "Interview: Destilería Siderit on making the World’s Best Rye Whisky in Spain - Whisky Magazine",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWFBDbzg3OFFIVmNPMTIwaFhtd1JLb1o5SGFjYldpd1hseVJOQlA0U0RNUWVKWjc2MmlWYXFBOXBlY2JBdVR5MWJscWxNelk5aWFkeHlwOUU5RnFOeWNCdDNkRnEwWlR0QXIxRzIxRlJwdzY5RFJaWmcxLS1EaTlLZ2xXTzNtZEFVTWFPYkttNUVoVzBXUWRQM3hlU2hseHNDUi1taEhVMkFvSWFJR1dZMw?oc=5",
-      "source": "Whisky Magazine",
-      "publishedAt": "2026-12-18T09:42:37Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "622b00ba8a5e66029bb1",
-      "title": "What could English Whisky’s protected status mean for Scotch whisky? - The Scotsman",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd0UwQVFZTWJ4a2l2anNJZ3FLRWVQSXdQWXk1S1REeXRQejFHY3pKbHV3MkhUSUcwYWROZ1NzZFl0OEpTT21WRW9YTWhpSVVmZDFWRUtFRUN2RVdBNW9tTVgzeWVZaDV0UUNoMW1CSXByVXNLcEhXdVIyOUxqLVVUcVFpLUxPSHJSSXkzblc4Z1Y2UQ?oc=5",
-      "source": "The Scotsman",
-      "publishedAt": "2026-12-18T09:19:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "ce60f2f25f476feaff64",
-      "title": "7 Best Peated Whiskies for Beginners: Where to Start - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVo1cHlrM3VBUXV6VTNmUTBIWXlqd3I0UURLNkxqbWhGamhiOFdkT01ZY29vMUtDUXlQcEdwRkd1bE9RYy1RTktlUzd0RTNqa2ZPcS1hRC04b0t1TVhuQkt3Wk16djJQX2lFZWNRX2dYanpONWk1TWltcE9tLU5XTjJhUnZ0WjhC?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T09:10:42Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "ca1d9a3ad4abb3a6a4c1",
-      "title": "Whisky Advocate Names Octomore 17.1 No. 6 in Top 20 Whiskies of 2026 - Webull",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Cb0hlSy05eGdoV2x5YVE4ZXRNcXlHV0s2RzAyaGFyZk01QWFvaFpWTzJyRGljRVV1TVVyazRPV3JrbFlkRXVTdEdEa29iRWIyRmY2emhoWjA?oc=5",
-      "source": "Webull",
-      "publishedAt": "2026-12-18T08:24:47Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "ea8487ca3493bef63e48",
-      "title": "＜画像4 / 7＞サントリーウイスキー「プレミアム角瓶」が新発売！試飲会で飲んでみた - ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MNnJaVDVNeFhnbHJQZDd4TEZZN0R2MHAxdUlkQlJPN01DUXotaDY2UFZmYk9nSWZkZDZTMmVQQ3AyVk9fZ09hTTdyc0wxeFlPUGU5emx3RTJyOXRma1A5NWQ1LVNPZUJP?oc=5",
-      "source": "ウォーカープラス",
-      "publishedAt": "2026-12-18T08:20:27Z",
-      "category": "new",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "851877322fb4d2d5511e",
-      "title": "【10年かけて熟成の変化を楽しむ！北海道産ミズナラ樽で育つシングルモルトウイスキー】KURAND「時をたしなむウイスキー」サービス開始 | nomooo（ノモー） - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBBVlpxaVFnZGxoTXlJYWQtZXVzUm5UbVRZTTlmbjhFMjB6OXh6ZWJpU2psbVEwaGRUYXpr?oc=5",
-      "source": "Howl.Link",
-      "publishedAt": "2026-12-18T08:00:03Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "34cd32fb7b309a54e7ef",
-      "title": "Why a New Scotch Whisky Distillery Is Buying Old Equipment - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX2l0ay1tRjlJeVh5WUR2QzRtLTZyZWRZZGRDUENiRXZtN3JJQzBvbVdRNGVEX1ZEZm94X2dyM0phNkNud2p4Yk14cnNaRktySUVXVTduSkliU1RfdmFkZ1UyWk1wcGRLWE1mNnFPWHBRTnVTU3hvZ2dhZkFPYTJUa3ZSZHU3S25HZkhTN05ldUtSS3oxZkxSYXpUM1d5dkx2?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T08:00:00Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "e44f504bf04711e2da75",
-      "title": "News | The cost of standing still: Scotch whisky’s real estate challenge - CoStar",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeS1VZXg1UmRBQ3JYQlFCMW9nU09OQy05bEpoLWtlR1dxZm1NY0UybEhSWE1xbkJXaEszTElLNjZFMzlZVFpxM3RBeW9DbGlxSms2dmRZeXhsamR4NUR3Z1h1VlRmSlpNVXdLdjlLNXpuR3JWTzcxUzJDbnY0akpCejlpZ0U1bk9UT0ZNeDZMLURPSHBScHRRc0pQWFZ4TWRIb01LVXRyRQ?oc=5",
-      "source": "CoStar",
-      "publishedAt": "2026-12-18T07:53:10Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "29fdb0a2fac54bd78d26",
-      "title": "NEIT and FRGMT Unveil a 300-Bottle Limited-Edition Irish Whiskey Designed by Hiroshi Fujiwara - Hypebeast",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSk9oVTlCWkZXOWtNQWIwVWlBaGVZNGVnbi0tR1NBc0Z4Wm9JbVFjSm5BWVZ3UG94a3JVVjF5a1pDaEU1UzF2ZS1GSGFsZlQ2N3ZqLV85RmlyYTA5NE5ITGlpX0ZQRXFIUkQwN1FfMkNrQWExM3EwRENEdXpkRlcyTkVKdENId1Q0R3g5bVpFWlJfdGpZUDBaTnhZbllWWFlQUTVHOU1WcnhmbnVEaW9kMm05S2Y3LWVv?oc=5",
-      "source": "Hypebeast",
-      "publishedAt": "2026-12-18T07:52:48Z",
-      "category": "limited",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "573504363814a2ce2b31",
-      "title": "世界が認めた台湾ウイスキー・カバラン。麻布台ヒルズにてポップアップイベントを開催（GOETHE） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2U2p2SG1EdWplcF9rdUJ3dXVBWDZvSFB5ckktRDJxRm8zcGJzbzVNRlBOY2Q4eERmT0NvRndFczN3S1lJSmJGbWlacEhTWDZEVGI4TDI5T1Z4WEpVWmRsN29fLTF0X0pWa0c1WUpMQVVtd1VzdjN3VVNfVlFreUk?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-18T07:30:32Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
       "imageChecked": true
     }
   ]
