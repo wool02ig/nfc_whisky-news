@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-24T02:36:29.281347Z",
+  "updatedAt": "2026-12-24T10:18:11.975833Z",
   "count": 120,
   "articles": [
+    {
+      "id": "07743bf65f7addb4bda4",
+      "title": "Think You Know Whisky Galore? 10 Questions Only Whisky Geeks Will Ace",
+      "url": "https://thewhiskeywash.com/whiskey-articles/think-you-know-whisky-galore-10-questions-only-whisky-geeks-will-ace/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-24T10:00:54Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/think-you-know-whisky-galore-10-questions-only-whisky-geeks-will-ace-500x256.png"
+    },
+    {
+      "id": "e81755b0e37c42933f9f",
+      "title": "【ウイスキーイベント】Water Dragon × 吉田電材 ― 新進気鋭のグレーン蒸留所、8種飲み比べ ― - 産経ニュース",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5MU3RTUXVXdC10OGxXN1QwR3NZTTNpdThnNnY1NEo2SllhWTJJbVgyZVlWMDQyaTVyZ3FXUEpiNzB4SkFOSG9kZEZNZ2NVVnphdm5lTlRJVkNEbHVKczZqazU5dnUxMmNlS0NJamV6aGhVUUN2V2o1eVRNQQ?oc=5",
+      "source": "産経ニュース",
+      "publishedAt": "2026-12-24T09:18:58Z",
+      "category": "distillery",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "cfe60a76dfe4e8098204",
+      "title": "A Glass of 49-Year-Old Tamdhu Whisky Costs £1,000 - Whisky Monkeys",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcEd5MXd5cmluT2tqRFdPQ0JERkJPdmpqRU9Ja2diU3JkdENlck5LdUpxd19iQkNNN3F6cXREY0VZZF8zd0N2Y3EwVUx0RGZpcVRVVGlEbXNpcmEyRkRIQlhlcFNzRG1SSFI2SWlhTUMxSE1XWm9CYXNTQWR2MkdpRy1fMS1hOFNZMUZjc2FqTUl6LVA3cmhULVJIOA?oc=5",
+      "source": "Whisky Monkeys",
+      "publishedAt": "2026-12-24T08:35:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "148f9275fc67695efb42",
+      "title": "年末年始はウイスキー「山崎 2026」とちょっといいビールで乾杯。抽選なしのセットがAmazonで“2万4416円” - グルメ Watch",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YeThxY1ZCS2FNam9ZLTE2aENtTExaWE5uMHN1cjhyeEZfZTl0SklqMENXcWo5NUxUS3VrdVQ5eDhETG92S3U5SndHNEhJaU01cHpuSm9IeVNoTGtBNTFuTjBWNGdhbVZXemwtLVdNbkRxR3c?oc=5",
+      "source": "グルメ Watch",
+      "publishedAt": "2026-12-24T04:15:58Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
     {
       "id": "0c350602c6fd0f9b277d",
       "title": "シングルモルトウイスキー市場で存在感強化…カバラン、新商品を前面にニッチ市場を開拓 - 매일경제",
@@ -25,11 +69,11 @@
       "imageChecked": true
     },
     {
-      "id": "35854cfc8c8108318f9e",
-      "title": "台湾ウイスキー「カバラン」、日本初のポップアップ開催 ローソン限定の新商品をPR | 黃信維（コウ・シンイ） | ニュース - 風傳媒日本語版",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sNkdDc3dhQnNuMl9heDVhVlRfdEFEV2tYUHBTU3RfQnZ3aV9zVDQtQzVQQnQ0TDlZVnRNbC1MWFFxejQyRHU2cGtrS2dFcUN6?oc=5",
-      "source": "風傳媒日本語版",
-      "publishedAt": "2026-12-24T01:22:18Z",
+      "id": "36dc90789d95f255efb9",
+      "title": "ＪＲ東海、三島産ウイスキーを数量限定発売 沿線の蒸留所と共同企画 厳選たるの原酒瓶詰め - 47NEWS",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90XzhHT0hzMm9kR1lPU09MX1VEazJuWk02dnRNSXZmSzhQTXBOTXBmU0w5MnlXX2plRnU0Wk5VdFJ2RXBQUGF0YzZMMA?oc=5",
+      "source": "47NEWS",
+      "publishedAt": "2026-12-24T01:53:00Z",
       "category": "limited",
       "language": "ja",
       "region": "domestic",
@@ -177,6 +221,17 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/canadian-whisky-maker-loses-trademark-battle-because-its-name-sounds-too-scottish-1-500x256.png"
+    },
+    {
+      "id": "35854cfc8c8108318f9e",
+      "title": "台湾ウイスキー「カバラン」、日本初のポップアップ開催 ローソン限定の新商品をPR | 黃信維（コウ・シンイ） | ニュース - 風傳媒日本語版",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sNkdDc3dhQnNuMl9heDVhVlRfdEFEV2tYUHBTU3RfQnZ3aV9zVDQtQzVQQnQ0TDlZVnRNbC1MWFFxejQyRHU2cGtrS2dFcUN6?oc=5",
+      "source": "風傳媒日本語版",
+      "publishedAt": "2026-12-23T11:37:00Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
     },
     {
       "id": "0060885106bf6a6fa206",
@@ -489,7 +544,7 @@
     {
       "id": "f019c0ca57773cba115b",
       "title": "山崎蒸溜所で作られるウイスキーの魅力を缶で手軽に 数量限定 - J-CAST ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OTFRMN0ZXZVp4VUQyVl8ybkNBaG45RnNvU29CN2ZhYWJZYWVaNjdRT19kSWVqakZ2WExtV2MxZ3o5WElFY0pkLU9hOTdzODV0VUx5djBGdzNQV19WQjBv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxQkpkbWdTOUthcXhxQm8wNUhXZmpCOUI0YlZ3aEhDME1ZTmtQLVJHaVI2eWI5bDVlRWRKOGZHUVpwNzdxcWN2aWYxMmF3VllzNDVFX1NCaW5ReFp3aE94YWRMTkMyM2vSAWRBVV95cUxQeDRyRkQ4UmExTmxRNnFNV3JiWWtycHhEUkxieTBFQmRpdjNMTFVZWmZOMEJ1Y1BJYzhfTmROajNxYk9iMnY3ZnN6SU1BaUZGem9ZQlNyYnpSdFdZTWU4QktQVlZG?oc=5",
       "source": "J-CAST ニュース",
       "publishedAt": "2026-12-22T10:00:00Z",
       "category": "limited",
@@ -551,17 +606,6 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/minden-mill-estate-edition-three-limited-whiskeys-debut-500x256.png"
-    },
-    {
-      "id": "c0a8beb899eb67aa41ca",
-      "title": "世界最高峰のジャパニーズウイスキー「山崎」の真髄を銀座で体感。「THE YAMAZAKI EXPERIENCE IN GINZA」が期間限定で開催中 - ウォーカープラス",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0MXhzNnN5UUpxWkUyc3BfRC1uN3JoZHRHb1I3VkJqVnlaY3BzM3lMRW1FQnVucmZpUzRWTG1OU3AySUZnWUs4X1FNOUtyQnYxSmhvUWlR0gFbQVVfeXFMTl9sclpfVm9ZbE9WZ2phX2ZxZG1iLUs5MU9tVDctTE5Fc2pHV1JGSnl3WG81MURfaFpWSkZLS3V4eGdMb0VPNk12cWxVTUpCY1VfTnp6UGhwQmNqNA?oc=5",
-      "source": "ウォーカープラス",
-      "publishedAt": "2026-12-22T08:00:00Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
     },
     {
       "id": "b10705b368621388d420",
@@ -1204,7 +1248,7 @@
     {
       "id": "05c6a29f6377d4e53776",
       "title": "Suntory Has a New Plan To Win Over the Next Generation of Whisky Drinkers - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YNS1YczFzT01hRFRMNnlHc25YazZHanQzTDItQUZpQ2poSVk0c2Y2UmlnWG1ONUNYY2I2Si15cU5HVW5mVy1sNUpzY3o?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUGdQSmtudy0xTDF1QkJHTXhUWVZSa1kzdjdZSEcwTXI4X18zUTdLUVhDZFNFOFNOaVlGNVJOMEEyc2dCMkp5NDdZaVZMZERsM1NtLTJER0hMdTZzZHdsX1pnaVpscm44a0J1Z2pHaXE1MTd1NWVRNDZITUpnRHdRM19tUnY0SVpXV0V2X1JkZG5fWk9JQlhrSlFBVk85VDJNcXBya1hCTlp6RHpjSGJsRFZnY2QzcjYtS2c?oc=5",
       "source": "The Whiskey Wash",
       "publishedAt": "2026-12-18T19:30:28Z",
       "category": "industry",
@@ -1277,50 +1321,6 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
-    },
-    {
-      "id": "df7c7958e19239865331",
-      "title": "Aldi’s Scottish gin and whisky crowned among the world’s best - Retail Times",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUEJtTUgxYmdaMWdjNnlMWnAzUVhyYWhYWmotWVA3ZlgxY21sOF9xM0dCQnpXdHBvbHBJSXB6WkRvb0pXQnF0Ukx1eHdMX29LNzR6SzdlakFtNDVhZG4yWFNjenhaRXlhUEpSZTVQVTJwcGlsTktGcUxDOVMxcFBTaVg5SFVGZXNkTkUwZnRhVQ?oc=5",
-      "source": "Retail Times",
-      "publishedAt": "2026-12-18T15:24:22Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "943218aa92743d7f713f",
-      "title": "Tamdhu 49 Year Old Offered at £1,000 a Dram at The Balmoral’s SCOTCH - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnhIeWdHM2tVOEpvazBOT3RHY040WHhEMDhZdUV6OG5zcmVQV3NNaWZra0dRNzhHQlVmRUx5UF9lQ29BSTVubTdhQ2VVWHFremQweW9qM19RdnY4T0g0eXZWU0VrQVBDSFlVUkdkZGNfa2E3ZGVZd1pldUExbkc3aFV5VFY5RDJLbUhLTmJJVFB0ZTFqWV9fWDdGbHhOWDZHbVpld2hpVzB3QQ?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T15:14:09Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/tamdhu-49-year-old-offered-at-1000-a-dram-at-the-balmorals-scotch-500x256.png"
-    },
-    {
-      "id": "c61ab2738d000b3f53c0",
-      "title": "How To Drink The Glenlivet 12 Year Old: Getting The Best Out Of A $40 Scotch - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1CZ0VUTG9vcTdscDVkR05HR2NKMkZteWxhd2tubGVmaS05TS1JZzBmUS1Sbm1TUXIyZ0tycXQwQk5XQnY1b09raXdLamU?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T14:57:02Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/how-to-drink-the-glenlivet-12-year-old-getting-the-best-out-of-a-40-scotch-500x256.png"
-    },
-    {
-      "id": "793c9b2318956231b9f5",
-      "title": "Octomore 17.1 Ranks No.6 in Whisky Advocate Top 20 of 2026",
-      "url": "https://thewhiskeywash.com/whiskey-news/octomore-17-1-ranks-no-6-in-whisky-advocate-top-20-of-2026/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T14:46:06Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/octomore-17-1-ranks-no-6-in-whisky-advocate-top-20-of-2026-500x256.png"
     }
   ]
 }
