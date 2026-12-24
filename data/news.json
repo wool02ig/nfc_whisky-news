@@ -1,7 +1,62 @@
 {
-  "updatedAt": "2026-12-23T21:55:44.850121Z",
+  "updatedAt": "2026-12-24T02:36:29.281347Z",
   "count": 120,
   "articles": [
+    {
+      "id": "0c350602c6fd0f9b277d",
+      "title": "シングルモルトウイスキー市場で存在感強化…カバラン、新商品を前面にニッチ市場を開拓 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUcHIxTUt1M3FENlgzV1lQRVJtNWJ0THRsUURFVEhMRFM4N2JnMVpXYVRqYmFkMy1kTm9FLUF4WkhjajZBTkdrWG5UMkpKNHc2YkJn?oc=5",
+      "source": "매일경제",
+      "publishedAt": "2026-12-24T02:13:04Z",
+      "category": "new",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "c73558df4552811977a1",
+      "title": "JR東海、三島産ウイスキーを数量限定発売 沿線の蒸留所と共同企画 厳選たるの原酒瓶詰め（静岡新聞DIGITAL） - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SRlZwVjBpMGNKaUt6YUt2THpZVWtmVllWbFpDS2JvMnZGc3dfaFMycWhPOXhKVGlFZVNDQzVadEt3VHNhODY0RTAyZ2VZcldpLVNpZHU2NnBSalJHSVlVdEpvTzJRTjZZb2hGTWktVUlnM1g5QU1qdUtkVzhuUjg?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-24T01:53:00Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "35854cfc8c8108318f9e",
+      "title": "台湾ウイスキー「カバラン」、日本初のポップアップ開催 ローソン限定の新商品をPR | 黃信維（コウ・シンイ） | ニュース - 風傳媒日本語版",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sNkdDc3dhQnNuMl9heDVhVlRfdEFEV2tYUHBTU3RfQnZ3aV9zVDQtQzVQQnQ0TDlZVnRNbC1MWFFxejQyRHU2cGtrS2dFcUN6?oc=5",
+      "source": "風傳媒日本語版",
+      "publishedAt": "2026-12-24T01:22:18Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "3228ade0f6898d0209f8",
+      "title": "Armenian American Museum Announces Exclusive Limited-Edition Glenmorangie Whisky Release - Oragark",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjV3cWpzYVhlTmM2Z013ZjJ0dl8zV2JmRTFvN1Y3TC1Qa01NTE9uM2RGN2M2Q3Y3SmJWU1NDR2VKNy15SEpOYVVtMERPZVhFX3R6bDF1NEZxVTUwMHRFWWd1YktwLTRWRXNMVnRCYUYyODRsVHhWdE5rSENTbGIzVDc0YlJqcEhkR0R2R1BlVHVkWDBua2hVSHZnSU9FVlpFZnJVLXdENUFDNC1QTGR3Y283UQ?oc=5",
+      "source": "Oragark",
+      "publishedAt": "2026-12-24T01:20:11Z",
+      "category": "limited",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "34b5ec1832f635a1c851",
+      "title": "[Today's New Products] GS25 Launches Limited-Edition Whiskey and Wine for Year of the Red Sheep - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tTlBuaDRTUHZncm9rWDVQdlFTanROVmtTT1gtbXVvZTZ3TXdaSnItcDhaeGFtOEl5S0tEUG1EbVBTeVNYMDB1NUpNcmN5d2ZzQmluQmluQXNxOEtsMGpxVnJHSDk?oc=5",
+      "source": "아시아경제",
+      "publishedAt": "2026-12-23T23:37:02Z",
+      "category": "limited",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
     {
       "id": "a441d3f6eb0cd0a09752",
       "title": "SNP warn Hogmanay dram may be under threat from Labour whisky tax - Deadline News",
@@ -53,6 +108,17 @@
       "source": "https://thedailywhisky.com/",
       "publishedAt": "2026-12-23T15:28:00Z",
       "category": "distillery",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "5004ef2419712656ec9c",
+      "title": "Whiskey, Biscuits, and Pickles: Jacob's Pickles' Pours - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJVjdQYkxNNWdLSkxuZEh2YnZFdEhJUG84LWV0YldrMm52bHR3SW9NR1FhbkhCQXhsbVZtdEtfWmhYdkJPd1RUQ0ZVNFVuVm50VWNxTEh6MXpsTXdQd1ZpdHNoVQ?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-23T15:13:50Z",
+      "category": "industry",
       "language": "en",
       "region": "international",
       "imageChecked": true
@@ -111,17 +177,6 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/canadian-whisky-maker-loses-trademark-battle-because-its-name-sounds-too-scottish-1-500x256.png"
-    },
-    {
-      "id": "35854cfc8c8108318f9e",
-      "title": "台湾ウイスキー「カバラン」、日本初のポップアップ開催 ローソン限定の新商品をPR | 黃信維（コウ・シンイ） | ニュース - 風傳媒日本語版",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sNkdDc3dhQnNuMl9heDVhVlRfdEFEV2tYUHBTU3RfQnZ3aV9zVDQtQzVQQnQ0TDlZVnRNbC1MWFFxejQyRHU2cGtrS2dFcUN6?oc=5",
-      "source": "風傳媒日本語版",
-      "publishedAt": "2026-12-23T11:37:00Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
     },
     {
       "id": "0060885106bf6a6fa206",
@@ -496,6 +551,17 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/minden-mill-estate-edition-three-limited-whiskeys-debut-500x256.png"
+    },
+    {
+      "id": "c0a8beb899eb67aa41ca",
+      "title": "世界最高峰のジャパニーズウイスキー「山崎」の真髄を銀座で体感。「THE YAMAZAKI EXPERIENCE IN GINZA」が期間限定で開催中 - ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0MXhzNnN5UUpxWkUyc3BfRC1uN3JoZHRHb1I3VkJqVnlaY3BzM3lMRW1FQnVucmZpUzRWTG1OU3AySUZnWUs4X1FNOUtyQnYxSmhvUWlR0gFbQVVfeXFMTl9sclpfVm9ZbE9WZ2phX2ZxZG1iLUs5MU9tVDctTE5Fc2pHV1JGSnl3WG81MURfaFpWSkZLS3V4eGdMb0VPNk12cWxVTUpCY1VfTnp6UGhwQmNqNA?oc=5",
+      "source": "ウォーカープラス",
+      "publishedAt": "2026-12-22T08:00:00Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
     },
     {
       "id": "b10705b368621388d420",
@@ -1255,72 +1321,6 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/octomore-17-1-ranks-no-6-in-whisky-advocate-top-20-of-2026-500x256.png"
-    },
-    {
-      "id": "680c1d52d631bdb696d7",
-      "title": "Smithfield and Reservoir Distillery release bacon-infused bourbon - High Plains Journal",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oV0dyVTNMa0lQZVpIV19KZW95eUh6TV84N2VQYTJDMzRvWlgyQ014N0NDRDVzcFpST29QUGxrZ0VhUndLUjdIbi16X3dtR3owZ21KLWJlbEdlX3FGcXo2S29JeU1KZw?oc=5",
-      "source": "High Plains Journal",
-      "publishedAt": "2026-12-18T14:30:04Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "32aa4063694d44c3d06f",
-      "title": "India, UK Eye Corrigendum for Scotch Whisky Duty Dispute - Rediff Money",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZi1uM0R2NWswQVZpd0kwVXl6NS1XRmNTT0x6TVN0MHFGbG9LOXVLM1c3TUwtRWVuRlpzZUduU3FjdTNVaUw1QXRJUDdhQ1RFNHY4OGpraF9BTkRUdlRRUWoyYlR4TUF0RlBQUVZ0dW1hMmNnemh2MkdLakFuMkdFNUZTYzVLTHZlUXN0S2NTYXVJUjlrQkFSaUtHcHc3X21SZEt3eDFQeHRjemfSAbABQVVfeXFMT2hQaktEc1Q1SlNvajYyUVhtcENITW02M2plY2gxTTZxcG04amVZekd1RHFDQ2Jwd0VrY3JnVkd5UjJLNDhLWEZyNEF1YU0tRWp2X0dYNXBNOWtqdHJhcElCdDFyVzhKUFllOTJYSkhhXzB0NloteGQxSDRwdVRibWtuM0lSSDY5UWt1S3RVOFBIOTNyY3o0LWU2NjRIOEltSjhjRkQtWThvalBNOXo1X2M?oc=5",
-      "source": "Rediff Money",
-      "publishedAt": "2026-12-18T13:04:06Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "7dbf9c1a7aac631430b6",
-      "title": "Auction Update: Johnnie Walker Makes Auction History, Bowmore Goes Big, and Bruichladdich's Yellow Submarine Makes a Splash - Whisky Advocate",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fdHFFWEhSVi1DbGp1YTRFUmFoOGhtTjhkckRpWjU0WEZKU0NOV0ZDcllidHJXelF6eUhfa0xwdjZCd1VtY2VNZmJ5eS1kVTdpTmZ3eVpPTEZBTjdHbUtLV1Q1SVlXTVlkVF9OeFFOckRmcWdFaWc?oc=5",
-      "source": "Whisky Advocate",
-      "publishedAt": "2026-12-18T12:55:08Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "8482c05b301784bf386d",
-      "title": "All Whisky Winners From The Travel Retail Masters 2026 - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0VpWm1yRy1DdUZVbnAwblVFZ25rRWt5eTEtTXQzekZscXVEZkhRTjU3Z0xxQnZfUDF6amtMbkJlVEFYLUswaU1obGZYR05CTjdLM2NmbENaNWdycmNmV0xDbFNGQTRzODRjOG5JOEY2bThiX1N3ODZFU0FubUZJVWJzdDJ5cjBCdnl0TVVBQXA1M0RqTW96WmJSUXBOQQ?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-18T12:49:34Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/all-whisky-winners-from-the-travel-retail-masters-2026-1-500x256.png"
-    },
-    {
-      "id": "f50e6024adac3fe46dda",
-      "title": "Highland whisky distillery wins world's best tour title for third year running - The Herald",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYklWSGMxbkNJU3BqYkxfQW4zZ1FDaFgtczFjZlZVYlMtQVJNVE1JYjByeHdqdWpmUzZiVmNEWS1mWjljaWhpZjZlYV9zTktRSVNYeVJURXJwelZLZnY4bEk4c0VXenRrQ1hQZWlNUlVyNHUtU2VZOFlkX3I3aGhXelctVHlzU3JQbVgxTktDRmlJTE9PVm9kV3MtYWdRUXZWU2c?oc=5",
-      "source": "The Herald",
-      "publishedAt": "2026-12-18T12:07:30Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "ebfa9ad190f2c9b6350f",
-      "title": "三郎丸蒸留所 2027 福袋販売のお知らせ - 若鶴酒造株式会社",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtSFgwLUFxV2ZJb09NSVVnZ2JmM0tyemg0bUlqc3ZwRFFNTHlRVUZWQ0Q5N1h4YzJlQVhOeEtWSU1ieFpBQTdaeGhXZWVzUDV1a295S2MzQUExVzR2NFJETmZhanNWQW1vcFNfTEF4Nk1jNDNB?oc=5",
-      "source": "若鶴酒造株式会社",
-      "publishedAt": "2026-12-18T11:24:01Z",
-      "category": "distillery",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
     }
   ]
 }
