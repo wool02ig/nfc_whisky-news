@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-25T17:43:49.966356Z",
+  "updatedAt": "2026-12-25T22:51:59.963611Z",
   "count": 120,
   "articles": [
+    {
+      "id": "e7857fd4ce2850e9f2f0",
+      "title": "三郎丸蒸留所、ダブル最優秀賞 米英国際コンテスト ウイスキーと見学施設 新田知事に受賞報告 - 北國新聞",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zMXhycFN0OHR4VEZpSGtxd0lTZ1ZMbXRma2ZMV3k4YVN4ZzBCQWgwR0todmMyWTBUSjlPVHJaR2w1dG1TUnE2Mlk0a2FDZGR3WEItMnBjbw?oc=5",
+      "source": "北國新聞",
+      "publishedAt": "2026-12-25T20:00:00Z",
+      "category": "distillery",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
     {
       "id": "ea5e678b962e62d1d37c",
       "title": "8 distinctive Scotch whiskies to consider for Hogmanay - ScottishNews.com",
@@ -48,10 +59,10 @@
     },
     {
       "id": "c80876d130ff630fc4ad",
-      "title": "【厚岸ウイスキー】二十四節気シリーズ完結後の商品ラインナップについて - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uX0YwSEtQaVlUejN4RjZGM1k4cUowbUtnTVA4cW1XWXZqWVdZX3NHcFhWaUl3dm0zVkpmbkZZWUJYM2hVcjNvN2tUOHY1bVZZYTRSbVNwZDJUUGVVUi0tOVJvNDhGeG1ZZ1FpYUlVWGhTdw?oc=5",
-      "source": "Infoseek",
-      "publishedAt": "2026-12-25T04:45:23Z",
+      "title": "【厚岸ウイスキー】二十四節気シリーズ完結後の商品ラインナップについて - オリコンニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTTzN0Ml9LdGthN0FXTjc1WXpUNjJGWFZEWko5aFpGSjgxeEVjdkRneE9EdWxtaEdDYWgzZDZZcHVtdldrcWdlNEFMWUZ5UGNxMjBHYTFTc2xvQQ?oc=5",
+      "source": "オリコンニュース",
+      "publishedAt": "2026-12-25T04:46:00Z",
       "category": "industry",
       "language": "ja",
       "region": "domestic",
@@ -75,6 +86,17 @@
       "source": "PR TIMES",
       "publishedAt": "2026-12-25T00:30:02Z",
       "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "635ac004deb619be4090",
+      "title": "“スモーキーを極める” 三郎丸蒸留所 × 大阪大学地域の未来を応援するウイスキー「緒方洪庵」2種を発売 - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XdlBCMkZYX19KaUNVMjRmX0UyMmlqRmxQNkZlN055RVdrRTN5OVpHX1JhNFB5RzBMaVZZT0pCdjlqa2JlSTlTUlEyVzlaWmJHdVFNT2xrcVBQVkZVWVFpUG9YN0FFdEZ0bUZOVFU1aw?oc=5",
+      "source": "山陽新聞",
+      "publishedAt": "2026-12-25T00:07:42Z",
+      "category": "distillery",
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
@@ -235,9 +257,9 @@
     },
     {
       "id": "e81755b0e37c42933f9f",
-      "title": "【ウイスキーイベント】Water Dragon × 吉田電材 ― 新進気鋭のグレーン蒸留所、8種飲み比べ ― - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PRk50N1lDZnA4WDU5REs2T2FOUUtuVVRUYlNZamFKUnhha3YwbmxpWVhGaUo4Ukc0dndGR203OTFfVjduRUxXMm1iTFpvbFhyS2VWaWtiTFBpX0k?oc=5",
-      "source": "朝日新聞",
+      "title": "【ウイスキーイベント】Water Dragon × 吉田電材 ― 新進気鋭のグレーン蒸留所、8種飲み比べ ― - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1leE9sTTc3Y3BYYWtyUk8wVWlvajZkZkdYZWFHVnZZR2NxLU1YR1dJcXZqOHJPcS1odTVueENSTE43VVYyV3h2cHB0T00yN1lCbjRPcjlSVGV2LVNBUVdPT3RGZkUwcjY1MXQw?oc=5",
+      "source": "PR TIMES",
       "publishedAt": "2026-12-24T09:18:58Z",
       "category": "distillery",
       "language": "ja",
@@ -575,17 +597,6 @@
       "imageChecked": true
     },
     {
-      "id": "635ac004deb619be4090",
-      "title": "“スモーキーを極める” 三郎丸蒸留所 × 大阪大学地域の未来を応援するウイスキー「緒方洪庵」2種を発売 - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUTdBWFJ4S1N6MzBmdl8wVE9jVnd1dlI1N0JYMUI5Vk81bHhIVjhCdUVvcVkxOERGcmoyY0FGajRTUnZZQVlnaGRKbW5RRFd2M2g5LVY1bWlkb3dIdklRQVZibWlkbGNkdm1IVHpqZHNWLXA0RTBaclFZVFVocGdXaTduYnFpZFl0WWFSVjRB?oc=5",
-      "source": "山陽新聞",
-      "publishedAt": "2026-12-23T01:08:22Z",
-      "category": "distillery",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
       "id": "52039f29506b9c722176",
       "title": "【新商品】松井酒造、初の菓子商材/「マツイウイスキーチョコレートセレクション」を新発売！ - 山陽新聞",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XMkdRM0tJVUhncWZCeldhV1Rnd2ttb2diZVkwcGtwSzVZdEtNRW1aZzNIUFZvS0tGcHZrUmtuZ3Y1SGdYekJNN2tLemhwb1draFhoc1FGS001bUk?oc=5",
@@ -605,6 +616,17 @@
       "category": "industry",
       "language": "en",
       "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "ea8487ca3493bef63e48",
+      "title": "＜画像4 / 7＞サントリーウイスキー「プレミアム角瓶」が新発売！試飲会で飲んでみた - ウォーカープラス",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MNnJaVDVNeFhnbHJQZDd4TEZZN0R2MHAxdUlkQlJPN01DUXotaDY2UFZmYk9nSWZkZDZTMmVQQ3AyVk9fZ09hTTdyc0wxeFlPUGU5emx3RTJyOXRma1A5NWQ1LVNPZUJP?oc=5",
+      "source": "ウォーカープラス",
+      "publishedAt": "2026-12-22T19:54:04Z",
+      "category": "new",
+      "language": "ja",
+      "region": "domestic",
       "imageChecked": true
     },
     {
@@ -1296,28 +1318,6 @@
       "source": "ScottishNews.com",
       "publishedAt": "2026-12-20T05:41:57Z",
       "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "389fb4e0e7b4136de4c7",
-      "title": "【新発売】ウイスキーベースの新感覚 果実リキュール「大山 りんごフレーバー」「大山 はっさくフレーバー」が登場！ - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SSWFzMnNHNmZxN0FZOHRtQWFKVWVsREZJOVB0UFM2OUswRmpWdHd4YjExTU1rU3Boc0RxTldEMWhsWUlEanpFZW9xcURlbXFHQ1pfVnoxVHpTbm8?oc=5",
-      "source": "山陽新聞",
-      "publishedAt": "2026-12-20T04:13:12Z",
-      "category": "new",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "727d586c53fd73098d8b",
-      "title": "India fully committed to UK trade pact, seeks fix for Scotch whisky tariff issue - Cityairnews",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR2pRemJjUFplVzhWTnNIRGRmakZwOVZJQk9udW54enk1aWxKZGpXclNBMG10SmxzaFBaQ3dhYXF2d19xb1NETGxYXzlrNGhrWEFsWUMtV2tIMUZ4d2FZQzgyS3hpZkJzQjVOMjROaEw4Y3VuWUV1YlRPcEpLUzVlNHZBMzJ4b0N3TFhIaThHemNacHg0S25tbXQwNG9Ubll6TDFlc1pQMDJfdlZjakY1ZjQwU1hLUQ?oc=5",
-      "source": "Cityairnews",
-      "publishedAt": "2026-12-20T03:17:29Z",
-      "category": "industry",
       "language": "en",
       "region": "international",
       "imageChecked": true
