@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:22:14.317689Z",
+  "updatedAt": "2026-12-26T20:52:05.003655Z",
   "count": 120,
   "articles": [
     {
@@ -7,7 +7,29 @@
       "title": "Industry Forecast Projects a 19.25% Drop in Scotch Whisky Production From 2025 to 2027 - Vinetur",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYnZWZ1FRS2RmS0ZaRzNHdGYycjdzWnlpUm9Da2RnZm5rOG1jblNWZktPUms4Rnp5RXd6UWFEdGpDeUgteUxtYVRzUE00Yzk4QnlzNkR4VWVRdzZ1bHhYNFlzaDZmck5CbEVzTlFLaGdQUWVqcm5VRFlnbmRmTjUzWUpGcGZWVEJoUkR1RWdkRjBYT3F3QkVhelNtVGtJU2VKdzlYT2EyUmpxX3Q4X1Bud0p6STV0ZU5YTU1TY3d0MU81S3B5V0tBRkRIc9IB0AFBVV95cUxNczFIZXJRUnQ5VVQ0dWpLbk1sYzdaX0c4a2xzUHpGa0VLeG14RHB4Y0ktWHBreDZyUUNvblBPbndiR0VaS2Z2SldhRXB6MmJYSnR6WmVVSXp3ZnZ1YXJPYVFoS2plWGgzT0hzdzZ1TF9HMGZKLUhoZnV1eTUtVHF5ZVZjU1NaWW9KUHlVN2FtOTEtcWRULS1Fc0lBbjBPVUhuS0ZoOWV2TFFYM01qRVNPNnhHUEZtMW1sSF9WbjJodFNGenJnZlZNa0gxekg2S2RM?oc=5",
       "source": "Vinetur",
-      "publishedAt": "2026-12-26T15:27:40Z",
+      "publishedAt": "2026-12-26T15:27:33Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "07e1983d3d7cdbc1c8d6",
+      "title": "Scotland whisky trip: 8 days on Islay and in Campbeltown - https://thedailywhisky.com/",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByLUdwMmxGM2NzVTN2VDloVVBTWnM2Z1RqQllVYUNoQUI1NWM0dzRzcXFBaXdTTEtVWmRsdE00bEJjb1dRZnJsRlVncDJDZlMyQU5Qb2o3Y21PdG5KNkpQUGFJb1otTFlUUnh2WEJ4MGU5ZDVt?oc=5",
+      "source": "https://thedailywhisky.com/",
+      "publishedAt": "2026-12-26T15:25:14Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "142efa1956cb77a48b85",
+      "title": "Kilchoman Rockside 11 Year Old Review - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tcVJLTUhpVVphNHJKUmY3Smx2TDlNZmNucThFcF9TU1dvdEM4YmZMSU4xRFE1bWcwaVVSSmNObGttcFdQTmEzcDVyMHA?oc=5",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-26T15:19:10Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -16,7 +38,7 @@
     {
       "id": "4cc13daf0069e57b38a4",
       "title": "10 Whiskies That Made Aqvavitae’s 2026 Shortlist - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaVVnLTV0a1NaNlUwMlVrWmtWUzdHRmVpd1pWR01wU3BqRXpRU1lHWlpva0lDSm9rZ0lBVDB6TXktanRjSUFWZERyNlVrNl8tLWVBM2ZHeTBRVlRZaHhDQWJ5RW96VjlzTU1RM2hGeEJTQmhHaDJYM0FJemtFUF95VVBKcWJpanNCM3JWNTZqUmlPQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5TendkM05HZkFsYTh5VXAwSlpsMmFUd2VtRElqMGRZbEZ1US1GaXVtZmx0WlpLeTdXTjVMZGtVMGs3OWtpcTNNZUlEcVE?oc=5",
       "source": "The Whiskey Wash",
       "publishedAt": "2026-12-26T14:43:24Z",
       "category": "industry",
@@ -53,6 +75,17 @@
       "source": "グルメ Watch",
       "publishedAt": "2026-12-26T05:00:00Z",
       "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "52039f29506b9c722176",
+      "title": "【新商品】松井酒造、初の菓子商材/「マツイウイスキーチョコレートセレクション」を新発売！ - 山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vb2Izelc3OUxGZTlUOUpiUlRrSngyMGh0UUVDZVZnYWRpS1NfeElzeWlqLU42N0k5RTN5XzJEV19mNDFpU0JfRjh2ZHN5N3hBcnNVUTIwUGd0Qms?oc=5",
+      "source": "山陽新聞",
+      "publishedAt": "2026-12-26T00:52:08Z",
+      "category": "new",
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
@@ -162,6 +195,17 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQenZBU2hnaW5CUlByU3c2akJSQm00azItZG53X3ZBZ284and3Q1l0LWZTaFREMzctLWIza3cwcUs0QTl3YlhLdG5LSGJ5Uk5CeDlhUk9IMG1RMHpIcW1lYURudS1aS0F3MkxGek5rUXRuUzMtMlZ5c29YTnplckJZU0ZCTlJURVZTUTZLbWdB?oc=5",
       "source": "Yahoo!ニュース",
       "publishedAt": "2026-12-24T23:00:00Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "172abf37b879d06b0bf0",
+      "title": "画像ページ (2/9) 【Amazonブラックフライデーでウイスキーがセール中】クラシック・ラディ10年が15％オフ、ポートシャーロット10年が11％オフ、アードベッグ10年が5％オフ！ - ファミ通",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uTm1uTW9qcG15dXpJSkpOYnE5Q0pORkNJbVQta0R5dzBQQUc0TWxwT0p5Z3JNeXZoMUJPRUJnejZvSGlIQUx5QUlvOFlMZ2gxb1pTVW5fTUx5WWFyekdFQmRYdkp0MGllanc?oc=5",
+      "source": "ファミ通",
+      "publishedAt": "2026-12-24T19:51:00Z",
       "category": "industry",
       "language": "ja",
       "region": "domestic",
@@ -658,17 +702,6 @@
       "source": "南日本新聞",
       "publishedAt": "2026-12-23T01:30:00Z",
       "category": "distillery",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "52039f29506b9c722176",
-      "title": "【新商品】松井酒造、初の菓子商材/「マツイウイスキーチョコレートセレクション」を新発売！ - 山陽新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XMkdRM0tJVUhncWZCeldhV1Rnd2ttb2diZVkwcGtwSzVZdEtNRW1aZzNIUFZvS0tGcHZrUmtuZ3Y1SGdYekJNN2tLemhwb1draFhoc1FGS001bUk?oc=5",
-      "source": "山陽新聞",
-      "publishedAt": "2026-12-22T22:07:31Z",
-      "category": "new",
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
@@ -1284,39 +1317,6 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZNGxKQUNIS0ZWSE9jREpBRHBDTXpfU0tKTERjUFVZOHRuelNYNnVrODlBc3J1TFFtWFRfWHdYQU1jOHIyQkI0THJ2SnkzdFQ5TjJYTFY0YVVJOE5lYjgzRkROVFpaTHNIVEc3SVRNUnhrWlk?oc=5",
       "source": "グルメ Watch",
       "publishedAt": "2026-12-21T02:43:18Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "005bf100664f55379434",
-      "title": "【あなたの1本が、誰かの忘れられない一杯に】ウイスキー愛好家が“とっておきの1本”を分かち合う、特別な新年会の予約受付開始！1月9日（土）に新宿で開催。40名限定・年内早割あり - PR TIMES",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mZXZ0dVZoNjY0Ukc0MUdFanR0UEJBb1ZiMEpTM2l3RjhXc3FXR01pTXhTZ0tOa1BOV09zVk4zNEVTaVdCVHp5WDV6YzlrTTN6bVM4cnZYVUxad0FBd0VZQTZ6T2dLMU1kbVdR?oc=5",
-      "source": "PR TIMES",
-      "publishedAt": "2026-12-21T00:05:26Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "e37f9085801ab2ada760",
-      "title": "3年待った一杯と迎える初めての正月。小諸蒸留所が赤福との紅白饅頭で祝う新春特別営業 - finders.me",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBydGFtQWw2RVlwTnVHTGZtTlVHOE5UMThyWmhnV19XcDB3d0tEV0NrVmVOY3VlbjgyTVQ3WW5ScTBCaHEyRzA5WUNHMkdTUQ?oc=5",
-      "source": "finders.me",
-      "publishedAt": "2026-12-20T23:03:05Z",
-      "category": "distillery",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "55848e3eadc1a65d2fab",
-      "title": "ウイスキー、ジン、焼酎、泡盛など！国内最大級のウイスキー＆スピリッツの大規模試飲イベント「ウイスキー＆スピリッツフェスティバル2027 in 横浜」来年も開催決定！ - 朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wdUtPOWh6MFVzNm5DMFJTS1NERmJCbGdOdWJKS0VfUzJlc0tJd1k4ME1oV0VPTUV4dEdQeWZ4SzN0YWVoeWxGTnFPVkZPWDF4TjdNNkF1SHNuLWM?oc=5",
-      "source": "朝日新聞",
-      "publishedAt": "2026-12-20T22:20:27Z",
       "category": "industry",
       "language": "ja",
       "region": "domestic",
