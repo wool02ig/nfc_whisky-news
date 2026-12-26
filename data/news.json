@@ -1,7 +1,40 @@
 {
-  "updatedAt": "2026-12-26T09:55:19.915753Z",
+  "updatedAt": "2026-12-26T16:22:14.317689Z",
   "count": 120,
   "articles": [
+    {
+      "id": "ce8efecbd002042c3fc6",
+      "title": "Industry Forecast Projects a 19.25% Drop in Scotch Whisky Production From 2025 to 2027 - Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYnZWZ1FRS2RmS0ZaRzNHdGYycjdzWnlpUm9Da2RnZm5rOG1jblNWZktPUms4Rnp5RXd6UWFEdGpDeUgteUxtYVRzUE00Yzk4QnlzNkR4VWVRdzZ1bHhYNFlzaDZmck5CbEVzTlFLaGdQUWVqcm5VRFlnbmRmTjUzWUpGcGZWVEJoUkR1RWdkRjBYT3F3QkVhelNtVGtJU2VKdzlYT2EyUmpxX3Q4X1Bud0p6STV0ZU5YTU1TY3d0MU81S3B5V0tBRkRIc9IB0AFBVV95cUxNczFIZXJRUnQ5VVQ0dWpLbk1sYzdaX0c4a2xzUHpGa0VLeG14RHB4Y0ktWHBreDZyUUNvblBPbndiR0VaS2Z2SldhRXB6MmJYSnR6WmVVSXp3ZnZ1YXJPYVFoS2plWGgzT0hzdzZ1TF9HMGZKLUhoZnV1eTUtVHF5ZVZjU1NaWW9KUHlVN2FtOTEtcWRULS1Fc0lBbjBPVUhuS0ZoOWV2TFFYM01qRVNPNnhHUEZtMW1sSF9WbjJodFNGenJnZlZNa0gxekg2S2RM?oc=5",
+      "source": "Vinetur",
+      "publishedAt": "2026-12-26T15:27:40Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "4cc13daf0069e57b38a4",
+      "title": "10 Whiskies That Made Aqvavitae’s 2026 Shortlist - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaVVnLTV0a1NaNlUwMlVrWmtWUzdHRmVpd1pWR01wU3BqRXpRU1lHWlpva0lDSm9rZ0lBVDB6TXktanRjSUFWZERyNlVrNl8tLWVBM2ZHeTBRVlRZaHhDQWJ5RW96VjlzTU1RM2hGeEJTQmhHaDJYM0FJemtFUF95VVBKcWJpanNCM3JWNTZqUmlPQQ?oc=5",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-26T14:43:24Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "ddc51045ee43518aef94",
+      "title": "5 Affordable Smoky Scotches That Prove Peat Has Range",
+      "url": "https://thewhiskeywash.com/whiskey-articles/5-affordable-smoky-scotches-that-prove-peat-has-range/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-26T12:30:19Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/5-affordable-smoky-scotches-that-prove-peat-has-range-1-500x256.png"
+    },
     {
       "id": "6d5888fe4afd9b476f9c",
       "title": "Best Whiskies To Gift For New Year 2027 With Prices: Glenmorangie 12, Bowmore 14 To Indri Agneya Whisky, Here Are 5 - Esquire India",
@@ -59,10 +92,10 @@
     },
     {
       "id": "4cc2666763bb54233ee9",
-      "title": "富士急行創立100周年記念シングルモルトウイスキー「FUJIKYU 100th ANNIVERSARY WHISKY」2026年12月28日(月)数量限定発売 - オリコンニュース",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xQWxnaFREWTNRTEx2VTVuM0hJOVlwbWZ4dnF6b1hiWV8tdjRvbjFrcFNGMGZHci1URnFLbEUyUjFTTzhYcEMzdXJmaUFsby1ZQ2RNRThmYS1QUQ?oc=5",
-      "source": "オリコンニュース",
-      "publishedAt": "2026-12-25T08:46:00Z",
+      "title": "富士急行創立100周年記念シングルモルトウイスキー「FUJIKYU 100th ANNIVERSARY WHISKY」2026年12月28日(月)数量限定発売 - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1BZkp2dUtLdHIyRjhvZlJMN2pOUF9yOTAzd3RBWlhNUmk5b3RUZHE2MTRQdmdFNl9KZVJyekpFcDFvR1RkYTNLcGJSN0wtX0xGRHNaMTZCT0k5NE1PY0R3dGxPRnFUWGhhdzNr?oc=5",
+      "source": "PR TIMES",
+      "publishedAt": "2026-12-25T08:00:01Z",
       "category": "limited",
       "language": "ja",
       "region": "domestic",
@@ -121,6 +154,28 @@
       "category": "distillery",
       "language": "ja",
       "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "a06f2149de8fba8d34e2",
+      "title": "厚岸ウイスキー、チョコに 北海道厚岸のコンキリエで販売「購入お早めに」 (釧路新聞電子版) - Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQenZBU2hnaW5CUlByU3c2akJSQm00azItZG53X3ZBZ284and3Q1l0LWZTaFREMzctLWIza3cwcUs0QTl3YlhLdG5LSGJ5Uk5CeDlhUk9IMG1RMHpIcW1lYURudS1aS0F3MkxGek5rUXRuUzMtMlZ5c29YTnplckJZU0ZCTlJURVZTUTZLbWdB?oc=5",
+      "source": "Yahoo!ニュース",
+      "publishedAt": "2026-12-24T23:00:00Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "3228ade0f6898d0209f8",
+      "title": "Armenian American Museum Announces Exclusive Limited-Edition Glenmorangie Whisky Release - Asbarez",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVXo2ZDdBY21QU245aDFWbDZISXFoeGEwSGRyaGJCTjlvTGtmMFFIcWNsakhVd2l6OE1QbDRCVXZYbUxlbUZWclpseE1zSzZkTUFwTmJDWC1wYWFyQXdES2hkcUtRaWgzYWkxR2lFd01JZ29ZU3oyTGFVQTlzcUsydW8wU2MtU096bVhIMnZneV8xUUdaUGRMYjRzTzFreDFIZTJFVS1WOWlMdkhPYVE?oc=5",
+      "source": "Asbarez",
+      "publishedAt": "2026-12-24T18:40:48Z",
+      "category": "limited",
+      "language": "en",
+      "region": "international",
       "imageChecked": true
     },
     {
@@ -363,17 +418,6 @@
       "category": "limited",
       "language": "ja",
       "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "3228ade0f6898d0209f8",
-      "title": "Armenian American Museum Announces Exclusive Limited-Edition Glenmorangie Whisky Release - Oragark",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjV3cWpzYVhlTmM2Z013ZjJ0dl8zV2JmRTFvN1Y3TC1Qa01NTE9uM2RGN2M2Q3Y3SmJWU1NDR2VKNy15SEpOYVVtMERPZVhFX3R6bDF1NEZxVTUwMHRFWWd1YktwLTRWRXNMVnRCYUYyODRsVHhWdE5rSENTbGIzVDc0YlJqcEhkR0R2R1BlVHVkWDBua2hVSHZnSU9FVlpFZnJVLXdENUFDNC1QTGR3Y283UQ?oc=5",
-      "source": "Oragark",
-      "publishedAt": "2026-12-24T01:20:11Z",
-      "category": "limited",
-      "language": "en",
-      "region": "international",
       "imageChecked": true
     },
     {
@@ -718,6 +762,17 @@
       "imageChecked": true
     },
     {
+      "id": "5c2cf0bb6deb38987d97",
+      "title": "The World’s Best-Selling Whisky Could Be at the Center of a $1 Billion IPO - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOU3Z4emFjNzFDS3lTTXNONUtOQmxWV01tajNfOENMeWhTX2lMYTVpY25XM1M5X0pGOTdmVlE1blA5UXVIQk1Lb1dYMjdrc3RRU2FrVkNMWG13eHJVRG93Z1BGaTVLdDdNeGJUWW0xSi0tX1U4SGctYi00Q1BQT0NOMVVXc1YxM3E4Z2JjcEVSUjQ3X0JDM3FDWVBESTZiOVY2bkFHZFkyUVpsbVdkRm9OdVgtNA?oc=5",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-22T15:21:26Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/the-worlds-best-selling-whisky-could-be-at-the-center-of-a-1-billion-ipo-500x256.png"
+    },
+    {
       "id": "77a5ddbe240b6df82ab9",
       "title": "Glen Moray Launches ‘Open the Cask’ Collaboration Series - The Whiskey Wash",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcG1xNEZaU2ZpWklnbks4elRMbkRpMlpZZTNJRkc3LXV5TW1GeTgyaXkwUlhxc1N3YVVuS0MzZUJGTFZSZV83c25fTzhuRzBoNU40OVNibFlXRUpTQWlnQTI0OTFXYXk3OEI0ZTJQSE51YWRFREVpemdLU3hLZmZZZlpEcWZWeXRhY1JVb1BiOW0zWGxYRnZfUnlGSQ?oc=5",
@@ -727,17 +782,6 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
-    },
-    {
-      "id": "5c2cf0bb6deb38987d97",
-      "title": "The World’s Best-Selling Whisky Could Be at the Center of a $1 Billion IPO",
-      "url": "https://thewhiskeywash.com/whiskey-news/the-worlds-best-selling-whisky-could-be-at-the-center-of-a-1-billion-ipo/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-22T15:15:04Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/the-worlds-best-selling-whisky-could-be-at-the-center-of-a-1-billion-ipo-500x256.png"
     },
     {
       "id": "ff2b7d63291a7218e269",
@@ -1277,50 +1321,6 @@
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
-    },
-    {
-      "id": "4030e4865e968e3a2442",
-      "title": "初のウイスキーと迎える正月 小諸蒸留所で赤福の紅白饅頭も（FINDERS） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sSGRGNlVTTy1DT3J0X1Y3dVJRRDlETVZUS2tabGQ5RUR5OVRUTVF1QmxSQ295Rm9lUVdzQ2lpYldxRWF5WUZfZExjWnAwamdkbHdOM2NDaDdsOEc1SnhVTm55czFMMER1ejRqazBRaTNWTlJBYWJhcVdSWkFncnc?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-20T22:01:53Z",
-      "category": "distillery",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "8d18dadfe7399eb5df20",
-      "title": "The World's 15 Strongest Whiskeys - Tasting Table",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1adU9KUjViLVJ0NkZwek9yUzN5R2dZUEtUUndGa0xHYl9UZ3pPTl9vaU5qR2RNeXRjUzd6RjYtSnh2V1BYLUpWVERVRWJKT0ladl8xcDRpUWxYaUxiTzhHYnRNSTkwVnp3UnhjajFHVlI?oc=5",
-      "source": "Tasting Table",
-      "publishedAt": "2026-12-20T17:40:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "2ff44cfff4eacfd7f316",
-      "title": "「JR東海印のウイスキー」登場！ 地域事業者とコラボした特別なウイスキー、12月22日に数量限定で発売 画像 - Tetsudo.com（鉄道コム）",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAyOE43OXFLR1Nna2l4a0ZwaGtVQ0RFbmN2SWxpTXJ3ZFRnNDFra3p0eHVKNlpUY1RKZVBseTFyZ2ZVTFFtaFV4bTFaYms4aHp0Ul9xRFQzc1M0UHdPV1I1NVJ6dl82ZEhBYTh6OTJOYnlKSTg?oc=5",
-      "source": "Tetsudo.com（鉄道コム）",
-      "publishedAt": "2026-12-20T16:25:40Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "0f8d62b57a47cd430fd7",
-      "title": "Isle of Skye Magma Stone Toasted Blended Scotch Whisky Review",
-      "url": "https://thewhiskeywash.com/whiskey-reviews/review-isle-of-skye-magma-stone-toasted-blended-scotch-whisky-review-2026/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-20T15:00:49Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/isle-of-skye-magma-stone-toasted-blended-scotch-whisky-review-500x256.jpg"
     }
   ]
 }
