@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2026-12-27T07:11:34.476346Z",
+  "updatedAt": "2026-12-27T14:32:49.456472Z",
   "count": 120,
   "articles": [
+    {
+      "id": "3f0253b467962f6afa01",
+      "title": "My Top Whiskies of 2026 & The £50 Whisky That Beat Everything Else",
+      "url": "https://thewhiskeywash.com/whiskey-articles/my-top-whiskies-of-2026-the-50-whisky-that-beat-everything-else/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-27T12:30:14Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/my-top-whiskies-of-2026-the-50-whisky-that-beat-everything-else-500x256.png"
+    },
+    {
+      "id": "67b8d6674a4eb68420a7",
+      "title": "Bottled in India, Made in Scotland: Is Your Whisky Still Scotch?",
+      "url": "https://thewhiskeywash.com/whiskey-articles/bottled-in-india-made-in-scotland-is-your-whisky-still-scotch/",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-27T10:00:51Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/bottled-in-india-made-in-scotland-is-your-whisky-still-scotch-500x256.png"
+    },
     {
       "id": "d6a408ab6fc634d27f65",
       "title": "Whisky distillery with SNP links awarded £500k taxpayer loan months before collapse - Daily Record",
@@ -751,6 +773,17 @@
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/8-million-bourbon-fund-lawsuit-comes-as-barrel-prices-plummet-1-500x256.png"
     },
     {
+      "id": "c19f0b86187e99525776",
+      "title": "Bourbon Barrel Prices Fell 40% in 2025, What Does This Mean for Scotch Whisky? - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85VUdiUEl5dV90TEV4cUlxYVFkNDdOeEFXWHQ4WlpHQUhXcUloSGd4Q3BfdlRVZjRTOWxLOWtyZ09XS3dITkJudmUzWHg?oc=5",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-23T09:38:34Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/bourbon-barrel-prices-fell-40-in-2025-what-does-this-mean-for-scotch-whisky-500x256.png"
+    },
+    {
       "id": "a7c8d25c440510578169",
       "title": "水戸の明利酒類とダルメゾンがウイスキーショコラ販売 - 水戸経済新聞",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LRHYtSUJUZF8yTW1Xc0NnaW9CaXh5ZGhCRkoyTENJOFd5UDQxLWVpVzduX3huc3gzeXlXS0NNVFNHLWdSQ2ctbDRTSUdIWVk?oc=5",
@@ -771,17 +804,6 @@
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
-    },
-    {
-      "id": "c19f0b86187e99525776",
-      "title": "Bourbon Barrel Prices Fell 40% in 2025, What Does This Mean for Scotch Whisky?",
-      "url": "https://thewhiskeywash.com/whiskey-articles/bourbon-barrel-prices-fell-40-in-2025-what-does-this-mean-for-scotch-whisky/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-23T09:00:46Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/bourbon-barrel-prices-fell-40-in-2025-what-does-this-mean-for-scotch-whisky-500x256.png"
     },
     {
       "id": "8ca1517e69a67b25326d",
@@ -1299,28 +1321,6 @@
       "language": "en",
       "region": "international",
       "imageChecked": true
-    },
-    {
-      "id": "41b6198d92a5dbf11bb5",
-      "title": "The Old-Fashioned Is Just the Start: 13 Whisky Cocktails - Wine Spectator",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiQlV1UGpUYzgtQ0VCQXJYSXloRFo4N1ByVWkxRU9JWXE4aFVyNTl5Y3RNTVU5Qm1Yd0phbkNJME0zVFdONS1QZm9jVXZiaFkyVGNRc2dQOF9yYlBjYlNxRUhkZTN3UnVsZ1M3NUE1ZnE0WWdnX0E?oc=5",
-      "source": "Wine Spectator",
-      "publishedAt": "2026-12-21T14:00:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "c4398dfb9e044b4a3f0c",
-      "title": "5 Scotches That Bourbon Drinkers Will Actually Like - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBYdVF4UEVWeWlxME5FdTFacUpCdEY2OVp0SWNnNzZhbWs3WHRaLTZWUmg1U2UzRzRUemlrZG1CVEJ0Z01UejhZUzJ6TUc?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-21T12:46:49Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/5-scotches-that-bourbon-drinkers-will-actually-like-1-500x256.png"
     }
   ]
 }
