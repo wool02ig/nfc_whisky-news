@@ -1,13 +1,57 @@
 {
-  "updatedAt": "2026-12-29T17:58:33.865676Z",
+  "updatedAt": "2026-12-29T23:35:12.990384Z",
   "count": 120,
   "articles": [
+    {
+      "id": "8861854e4b7968f2191d",
+      "title": "Suntory Made a Mellow Scotch and Japanese Whisky Blend to Appeal to Young Drinkers - Robb Report",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQXJkMDhYYTNYRU81ZFBOcjVjNUNKbDlERFVkaEhST0dwVW9ZdHdfeFBQa0F4TUgtOFlpTm4xZEhOT2ZHQ3dRT2hac2lOWkdnN20wTzJOZkR2WmJ3UnRiWFhLaUFtN0IwaUE1VXoyNUw5MzliV2ZCUlA0UW15WndPeWlHcEQ4TG5YZzh6Q2RiZ0V4N0JPdnNUSVhUWUIxR2ZQMnVmWQ?oc=5",
+      "source": "Robb Report",
+      "publishedAt": "2026-12-29T21:00:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "bd7e7ada7d5e825c2f46",
+      "title": "India Says It Reviewed 93 Shipments of Scotch Whisky Concentrate in Tariff Dispute - Vinetur",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMFZQYmRtS0dLVTBOQlBZOEZfamxTeEVEeWpycVBadWw2dGl5UkNuTklFZ3pNVThoaHgtd19jRUttR1BLSUNTcEZzb1pEbEFIa2JNWVJhQ3M4Wkd2eUNwYkp0N3Q5MFg2akNMVmdFekVaRmtoMjlCTk9aM3FtUWp1d2N6OVBaZnF5MTBsMXczWW5vU0tNLVZSVktGZVFERlpCSkJhNmlsV0FXdTV1emlZeldCd0tnRkZRN203ZjNRSVRVQWtuMER0StIBzgFBVV95cUxQcWhIMlhUXzItU1lzV2NaZEJMUjhhNHdpbTlRWi1IWS1kNUFTQU95bkl3OWpCejRPVHF0dFpsWGxNQ1RjZFRXRjZ6MUNEdTRpOG15ZFU2Ym1WYzhRZkMzQ0FReXhQcFNWbkM0RkVmZlNDVEpjdHp4a2FHeUc2OXRxdmRsWElUS2VWU1hCaG9NUy1YVU9KMmd4RkVncFdFa1ZfQ0htdUhZLURNUUNCUHNnSXVtaWJyNGdBdzFjZXdNTUp0UlZ0b296N3AyWTFUdw?oc=5",
+      "source": "Vinetur",
+      "publishedAt": "2026-12-29T19:31:28Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "79127d9878ccf1f68682",
+      "title": "Whisky regions of Scotland: the five-region guide - https://thedailywhisky.com/",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ySF96dnNqNUFaN3JMMWlrTEJNRGJMZEFSWkRRMnY2T3ZTUUxGVzhxR0ptTnQxMlF2OWhETDZUX3FLQVI4OEdhbTRDZmtzVmtJb0Q4YlFmd3pySEFLQXZFVmk3S1I?oc=5",
+      "source": "https://thedailywhisky.com/",
+      "publishedAt": "2026-12-29T19:21:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "ed8f285a31a963117bc6",
+      "title": "Boplaas 13 Year Old Single Cask – Christmas Cask Whisky Review - The Whiskey Wash",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzlvRTVxQ2xjeHE5WU1CSG1EME9IWUZuTExMaWJSdmxjVUEzalNQelFWb0xDQjBnX2VubGpWWWZJZ2llWUI4RFBlSmsxTVpMNjdNdmV6dDQ4eGxMZ2d5dDNPc2VIRi1sbTVxcmx1ejV6TjRJWVBTUFhRYldZekk0ekNNZDVvMURaWVFRdkxsRi11dEV2YWt1UHBWT05yRFBlVVZ6WS1HSGFub2lhX2xDT2d1d19jQ2c?oc=5",
+      "source": "The Whiskey Wash",
+      "publishedAt": "2026-12-29T18:47:55Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
     {
       "id": "e5fb06a188a83cde2344",
       "title": "India’s Customs Board Advises Provisional Clearance for Disputed Scotch Whisky Concentrate Imports - Vinetur",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNDYzYnl5b1duRnVTdG9ibDQxY1Y0Wk52WmFPMDc4LVl6WFNEVFNvcjR6OW5xODlqMDJuOUlTLTJKNVpXMHpnWTkzYlJicHFmSndzcTdqQXFLZGJERlJhX0tDZE1jR1lIa1pSbVA3ZENPTEtDTzY5QWxyb1p2UkJsNk5fWWY0ZkFLRFc0WWRNRk9XMGlpdVdJSmVIWmlLMGRDS2ExRDVvSUJueGxfYVVPRDBrNUoyN2YtSHBCUmhNMURHcFRzYWJtOXlLT1h2eW1hcFdxZGMyTnhlTDRj0gHiAUFVX3lxTE92cUh5V0JlcHhYRU1FV0ZSUzRNMzVoM280cUJveGE1dk9PRVNOdjNha05zdV94TnpPVUlLMGRWT2ZGWm56MUhMcUtTalAyV3E0MjB2dmtFVE50RElLU3cxcEJsMDYtTXRHd2ZBcEM4dVlVZ1pCTUx3TmVMeGtOSkx6b3Z3NzJvYXFJZ19hSC03d0xNbnBvUG5DVlIwRjF0OGVrNUFLLVJDOFdYd01KTUlZc3RJWDNzVnNaYXdpSFpBdXhqS19MckllUXdyYTlmcmpmbXp3ZW9zTWZJY2x0U25xYlE?oc=5",
       "source": "Vinetur",
-      "publishedAt": "2026-12-29T16:49:21Z",
+      "publishedAt": "2026-12-29T16:48:53Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -56,6 +100,17 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2027/01/the-most-awarded-blended-scotch-of-2026-every-major-medal-counted-500x256.png"
+    },
+    {
+      "id": "2a286ce575c785644abe",
+      "title": "Inside House of Amrut, Jersey City's Indian Single Malt Bar - Whisky Advocate",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yVE52QXpxeG1Wa1E2M3A5ZmtRX1ZLc3FuTm5iVHVnRTNEVENDUG9lSnZRWWRUWFh5a2s5Q1R4RnV5T0JfejdqUHJJV29kakhVejFneTdlQkJYU1EtdGUxSlpuWXN0M0Z1UFJB?oc=5",
+      "source": "Whisky Advocate",
+      "publishedAt": "2026-12-29T14:16:10Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
     },
     {
       "id": "c514b10284e3a4c7785f",
@@ -344,17 +399,6 @@
       "imageChecked": true
     },
     {
-      "id": "f70cb7714141bd57a0b1",
-      "title": "静岡・三島産ウイスキー、東レ三島工場の武道場で樽熟成へ - ニコニコニュース",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qNV9lUnVzeE00VlU3XzRpLWlWenYtdWd6SE9TZk1zYWFPOElvUzczY2hKSmVhbjNlWXB4V1RnZW1pU0RrbWdKZzZhbU95aTRFZjdvYU1FWEVzWDNHQnViRXhYdnBubzJxWjVoUFF1WVJuZk1mVUE?oc=5",
-      "source": "ニコニコニュース",
-      "publishedAt": "2026-12-28T03:18:20Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
       "id": "7f8673f1e5d38c6bbe79",
       "title": "限定ウイスキー「碧Ao SCOTCH EDITION」がちょっと安くなってAmazonに再登場！ - グルメ Watch",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKWjJzMEp4b3FYekM1WG9pa3oyWUVSRnloZFJvak5tZkI5QkxpeVRmendVMWJCb2lPc3Ztd3RKVEQ4M09qTG9MVjBZa3JjajF5TU0tLVgxSTBrNERLUzlGS2dhV1kyQlhRM1doTi1WNnFjY0E?oc=5",
@@ -383,6 +427,17 @@
       "source": "https://www.barrel365.com/",
       "publishedAt": "2026-12-28T01:39:13Z",
       "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "f70cb7714141bd57a0b1",
+      "title": "静岡・三島産ウイスキー、東レ三島工場の武道場で樽熟成へ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTSHloQUg1LVlTRlRvZFo4NGlsM01GajZwZ041VVFiR3pyMThTYzBhSUwzTUNMNDJwWmRfWkxpMXFXOGlIM19CQlA1cDMyVjZnZHFxY0VvMTVDR2ZIc0lOaDRmVGpSb1ZCdEtz?oc=5",
+      "source": "PR TIMES",
+      "publishedAt": "2026-12-28T01:00:02Z",
+      "category": "industry",
       "language": "ja",
       "region": "domestic",
       "imageChecked": true
@@ -476,6 +531,17 @@
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/my-top-whiskies-of-2026-the-50-whisky-that-beat-everything-else-500x256.png"
     },
     {
+      "id": "973e68b27e01ac4a2d51",
+      "title": "サントリー、ウイスキー新ブランド「ｇａｔｅ」を全国発売へ - Dellows News",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1maDFDVmtIb0NEM0ctSzFNXzNCc3pvQmNsYjdWZl9EMUwySUo1d2gtSDl2UmhqbldveDFhb3dmQkdLdzI0QmxR?oc=5",
+      "source": "Dellows News",
+      "publishedAt": "2026-12-27T10:23:19Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
       "id": "67b8d6674a4eb68420a7",
       "title": "Bottled in India, Made in Scotland: Is Your Whisky Still Scotch?",
       "url": "https://thewhiskeywash.com/whiskey-articles/bottled-in-india-made-in-scotland-is-your-whisky-still-scotch/",
@@ -485,6 +551,28 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/bottled-in-india-made-in-scotland-is-your-whisky-still-scotch-500x256.png"
+    },
+    {
+      "id": "bd713e052e91300b87e7",
+      "title": "【2027年版】ジャパニーズウイスキーのおすすめ銘柄｜国産ウイスキーの味わいと選び方 - https://www.barrel365.com/",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iNHpNbldkZ2lnSGIyN05iMjlQZ0I3dXZ4Nm5BQ19WZmR2YWwwUG4wRzdRaFVPaGs0ZlQ3ekV5OWhraHlYSTNfd2lmNVdVTGo1SkFtMkRn?oc=5",
+      "source": "https://www.barrel365.com/",
+      "publishedAt": "2026-12-27T08:00:00Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "6155de82935884c29a3c",
+      "title": "1,000円台で選ぶ日本のウイスキーおすすめ25選｜地ウイスキーから一升瓶まで - www.barrel365.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9DOUJ2NWR3eklJNWJWajc0REREdzM3QUtFY1lwb25qZEoycVNqTVl5cG9wangtcFJnUFk3c1oyOVQ2UWl6RWh1ajlfcVFNOXV0?oc=5",
+      "source": "www.barrel365.com",
+      "publishedAt": "2026-12-27T08:00:00Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
     },
     {
       "id": "d6a408ab6fc634d27f65",
@@ -872,17 +960,6 @@
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/8-amazon-prime-whisky-deals-still-worth-buying-before-new-year-from-talisker-to-johnnie-walker-500x256.png"
     },
     {
-      "id": "7389d05170cce80d0d8b",
-      "title": "『BLUE GIANT SUPREME』ラベル・ウイスキー 1月7日(木)より抽選販売受付開始！ - Infoseek",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4NmdrUUMtR1Uzam9POFVlYmNjMFB2VjhKYmEwWV9JVEFkTnJPeWtCVHl2SmIzakVPajhSLS13M1hXdXZVM2ZoY080RFBLMk9wY0tiRElTVWI2MzJCdlU2cnNMTDRmV1JTQ1FYd3lXbVpJQQ?oc=5",
-      "source": "Infoseek",
-      "publishedAt": "2026-12-24T15:15:43Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
       "id": "41f0749a2d12b4aa2a47",
       "title": "Silverthorn Reserve 10 Year Blender’s Art Bourbon Blend Review",
       "url": "https://thewhiskeywash.com/whiskey-reviews/review-silverthorn-reserve-10-year-blenders-art-bourbon-blend-review-2026/",
@@ -1042,6 +1119,17 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YeThxY1ZCS2FNam9ZLTE2aENtTExaWE5uMHN1cjhyeEZfZTl0SklqMENXcWo5NUxUS3VrdVQ5eDhETG92S3U5SndHNEhJaU01cHpuSm9IeVNoTGtBNTFuTjBWNGdhbVZXemwtLVdNbkRxR3c?oc=5",
       "source": "グルメ Watch",
       "publishedAt": "2026-12-24T04:15:58Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "7389d05170cce80d0d8b",
+      "title": "『BLUE GIANT SUPREME』ラベル・ウイスキー 1月7日(木)より抽選販売受付開始！ - PR TIMES",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9tbjBiZFNQaDRua2JtbmZmQ0xFcWtyaGZwMzh0a21GclRSR2FIYVBlZzNfYnVLZnJYVFp5ZEJiay1YeFdaQ3BhWEZfeGVsX3FteDE4dlJ2QS1pa2h1TTJ3bEJuNGlsTXVGRDUw?oc=5",
+      "source": "PR TIMES",
+      "publishedAt": "2026-12-24T03:00:02Z",
       "category": "limited",
       "language": "ja",
       "region": "domestic",
@@ -1232,94 +1320,6 @@
       "category": "industry",
       "language": "en",
       "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "986ad2c09b3d4fd840b8",
-      "title": "Canadian Whisky Maker Loses Trademark Battle Because Its Name Sounds Too Scottish - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV2lfMWxQb3FxWFlmX3dxeTRjRFZZajY3UkgyVjlDVDFGSGhsZFZsTFFBNHBrems0TEJSNDRlOF9FR2YxRDdjeGdYeW9tMGpQY1hGSmFBcTJEcE53b3FFMXJMdXVKeXllWllQUzd4S1R0dTh5bWY2WXI5WFNfTHJ1X08xajVsblNvYXJBSUEtekpYSW5nNmt1YXRBSW11OGtia1BhdlRnTGdsT0gwQnhXeXJWX1dMM25LTWZUME1fQQ?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-23T11:52:18Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/canadian-whisky-maker-loses-trademark-battle-because-its-name-sounds-too-scottish-1-500x256.png"
-    },
-    {
-      "id": "35854cfc8c8108318f9e",
-      "title": "台湾ウイスキー「カバラン」、日本初のポップアップ開催 ローソン限定の新商品をPR | 黃信維（コウ・シンイ） | ニュース - 風傳媒日本語版",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sNkdDc3dhQnNuMl9heDVhVlRfdEFEV2tYUHBTU3RfQnZ3aV9zVDQtQzVQQnQ0TDlZVnRNbC1MWFFxejQyRHU2cGtrS2dFcUN6?oc=5",
-      "source": "風傳媒日本語版",
-      "publishedAt": "2026-12-23T11:37:00Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "0060885106bf6a6fa206",
-      "title": "Titanic Distillers Unveils Belfast’s First Whiskey in 90 Years",
-      "url": "https://thewhiskeywash.com/whiskey-news/titanic-distillers-unveils-belfasts-first-whiskey-in-90-years/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-23T10:11:21Z",
-      "category": "new",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/titanic-distillers-unveils-belfasts-first-whiskey-in-90-years-500x256.png"
-    },
-    {
-      "id": "e3ed7aa78a1a6be838ad",
-      "title": "Kilkerran tour review: the small Glengyle distillery that surprised us for £14 - https://thedailywhisky.com/",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IQWYwVnVnT2cwSHZwX1Z4akN1OTZVMkxXNHQ2Y1JMWEh6WDVrSjNnNFNrRnlXMm1GRUdHMlZsYUl1RzBQdEtNQU9tZEIxNFhMUHZ4MWRlSHFBWndEY2c?oc=5",
-      "source": "https://thedailywhisky.com/",
-      "publishedAt": "2026-12-23T10:01:54Z",
-      "category": "distillery",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "d229f0b67a2b9a047ec1",
-      "title": "$8 Million Bourbon Fund Lawsuit Comes as Barrel Prices Plummet",
-      "url": "https://thewhiskeywash.com/whiskey-news/8-million-bourbon-fund-lawsuit-comes-as-barrel-prices-plummet/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-23T09:48:09Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/8-million-bourbon-fund-lawsuit-comes-as-barrel-prices-plummet-1-500x256.png"
-    },
-    {
-      "id": "c19f0b86187e99525776",
-      "title": "Bourbon Barrel Prices Fell 40% in 2025, What Does This Mean for Scotch Whisky? - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85VUdiUEl5dV90TEV4cUlxYVFkNDdOeEFXWHQ4WlpHQUhXcUloSGd4Q3BfdlRVZjRTOWxLOWtyZ09XS3dITkJudmUzWHg?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-23T09:38:34Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/bourbon-barrel-prices-fell-40-in-2025-what-does-this-mean-for-scotch-whisky-500x256.png"
-    },
-    {
-      "id": "a7c8d25c440510578169",
-      "title": "水戸の明利酒類とダルメゾンがウイスキーショコラ販売 - 水戸経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LRHYtSUJUZF8yTW1Xc0NnaW9CaXh5ZGhCRkoyTENJOFd5UDQxLWVpVzduX3huc3gzeXlXS0NNVFNHLWdSQ2ctbDRTSUdIWVk?oc=5",
-      "source": "水戸経済新聞",
-      "publishedAt": "2026-12-23T09:36:06Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "79922a85b5c79247f2d8",
-      "title": "高蔵蒸留所のウイスキーと「高蔵 WHISKY GANACHE」 - 水戸経済新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvSWJzYnhFUEp2N1FyejRhVmdsWG11d09CX0h5ZFYyNUdvTF9WTmtiLVozQkxXZWNMNU5ZNXZxQlFLUzF3N2ZvZ3U4T0VxOS1XOVE?oc=5",
-      "source": "水戸経済新聞",
-      "publishedAt": "2026-12-23T09:08:48Z",
-      "category": "distillery",
-      "language": "ja",
-      "region": "domestic",
       "imageChecked": true
     }
   ]
