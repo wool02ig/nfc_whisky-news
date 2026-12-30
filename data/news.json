@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-29T23:35:12.990384Z",
+  "updatedAt": "2026-12-30T06:20:28.842032Z",
   "count": 120,
   "articles": [
+    {
+      "id": "9d7d40b07986774266e2",
+      "title": "ウイスキー「響 JAPANESE HARMONY」がメーカー希望小売価格“8800円”で抽選販売 - グルメ Watch",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5wbTlrX2NPQndMeHd4dktNZjgzUEVmSkJqZmFfM210eWc5UjdTMkE2SUlVS1ZxcFVtQ3JCM1JsblhCSk9hd001bG91WERrc2JWVXl4OVp3NU1NRFpBbDhtQkg2aUt1aEhVVHpBSkE4anpkbG8?oc=5",
+      "source": "グルメ Watch",
+      "publishedAt": "2026-12-30T03:30:00Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "9ba8d9e56fa17aa2d7d2",
+      "title": "Golden Blue Launches New Year Limited-Edition Kavalan Whisky With Red Sheep Packaging, Targets Premium Market - 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSm01eTltemdpbFM3cDQ3cGp1ZkRNakFrUnNjc0lZT3lvUTREc3FzSG02NnJGZ0N1bUtGVHhSalFrdnZZVy1lZnRsUll4MFZISmpURWtiaWhjY18tTjdScmRac1N2RVZjVE9oS0U0M3RRbEtMVjZjcS1BaVhsVnVDUA?oc=5",
+      "source": "스포츠조선",
+      "publishedAt": "2026-12-30T00:25:23Z",
+      "category": "limited",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "80241462fe2c2a9e4dcb",
+      "title": "Chattanooga Whiskey announced the latest release in its limited Vault Series of whiskeys - The Manual",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaWo5cGtXQ0k5T2ZwMmNVai04aHBKcExvSkIzWHFQTHdBdDQ1ZUxEQXVjVUZILThVUFdMLVg2NF9TMEw1QWRyWmxxc0YzNmIxSnpZdHZQcGdjblZlUURhQzMyX2VuUTlTZ1oxS2hDZV9MNGJza19ESGMyc2FmbkVXU3NuUUQ5RUxZby1YYm5pcDBfVXJsNGdLdU1wZXY1M1JFdnpEdkpDcThIVm1VNHQzdGlDWEFXXzgtR3ZlMUNJcU1YRTZ6Q05PbGJ3?oc=5",
+      "source": "The Manual",
+      "publishedAt": "2026-12-30T00:00:00Z",
+      "category": "limited",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
+      "id": "64306779008e49f494c5",
+      "title": "Archer Eland Whiskey and Talnua Distillery collaborated to craft a unique, limited-edition whiskey - The Manual",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcXdhNWJDQUFxUHdsZVIwbTZSUHR2bWlzQ05IdmhId0NvVVNyMkMxWFF0VVkwaEFzcTRYNmV4a0ZpQnBWSlBxRG55VVNmbHlBcnFZeGJVOW9kM2JMR3pyd2xHZmtqSE5jOS04NlZNY2RyaU1OejVOQmh0Zm5Ob0lTeENtV25nOUNLQTBsX18zdlRZNXJzNmtLSlNWTTlpeU1yS04xUFNJdW01aXlGTjNTQXhIYWcwYm9oX2p4VklnSUtGci0zSDhOVUpDWEZXUHAwdEpqS3NB?oc=5",
+      "source": "The Manual",
+      "publishedAt": "2026-12-29T21:00:00Z",
+      "category": "limited",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
     {
       "id": "8861854e4b7968f2191d",
       "title": "Suntory Made a Mellow Scotch and Japanese Whisky Blend to Appeal to Young Drinkers - Robb Report",
@@ -25,6 +69,17 @@
       "imageChecked": true
     },
     {
+      "id": "bdfba4f88107a695e0ea",
+      "title": "The whisky regions of Scotland: how five areas shape what is in your glass - https://thedailywhisky.com/",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ySF96dnNqNUFaN3JMMWlrTEJNRGJMZEFSWkRRMnY2T3ZTUUxGVzhxR0ptTnQxMlF2OWhETDZUX3FLQVI4OEdhbTRDZmtzVmtJb0Q4YlFmd3pySEFLQXZFVmk3S1I?oc=5",
+      "source": "https://thedailywhisky.com/",
+      "publishedAt": "2026-12-29T19:21:00Z",
+      "category": "industry",
+      "language": "en",
+      "region": "international",
+      "imageChecked": true
+    },
+    {
       "id": "79127d9878ccf1f68682",
       "title": "Whisky regions of Scotland: the five-region guide - https://thedailywhisky.com/",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4ySF96dnNqNUFaN3JMMWlrTEJNRGJMZEFSWkRRMnY2T3ZTUUxGVzhxR0ptTnQxMlF2OWhETDZUX3FLQVI4OEdhbTRDZmtzVmtJb0Q4YlFmd3pySEFLQXZFVmk3S1I?oc=5",
@@ -38,9 +93,9 @@
     {
       "id": "ed8f285a31a963117bc6",
       "title": "Boplaas 13 Year Old Single Cask – Christmas Cask Whisky Review - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzlvRTVxQ2xjeHE5WU1CSG1EME9IWUZuTExMaWJSdmxjVUEzalNQelFWb0xDQjBnX2VubGpWWWZJZ2llWUI4RFBlSmsxTVpMNjdNdmV6dDQ4eGxMZ2d5dDNPc2VIRi1sbTVxcmx1ejV6TjRJWVBTUFhRYldZekk0ekNNZDVvMURaWVFRdkxsRi11dEV2YWt1UHBWT05yRFBlVVZ6WS1HSGFub2lhX2xDT2d1d19jQ2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9nVzZmc29GWVlrOVM1eUZSelhPYTU4UTBFdm9hY0Y4ZWJ3NkdOcjBfelZIZ0lZZnBmUXRHcm50UkFSUDJXQVEtSGpUdjg?oc=5",
       "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-29T18:47:55Z",
+      "publishedAt": "2026-12-29T18:47:49Z",
       "category": "industry",
       "language": "en",
       "region": "international",
@@ -465,6 +520,17 @@
       "imageChecked": true
     },
     {
+      "id": "1616d9d8bd8298c1cce5",
+      "title": "伝統の味を復活させたライウイスキー蒸留所「サガモア・スピリット」＝東部メリーランド州ボルティモア - 西日本新聞me",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9SY3IxeG5jY1FHM1k2LUZ1ZnVPaFZuaEczaUJTUExYdk16SkEzcWc4aFowVWxoQlo0T1JReXF4cG5HbWMxb0dmbjlsSmFBTldHRjRXTFdoYw?oc=5",
+      "source": "西日本新聞me",
+      "publishedAt": "2026-12-27T21:24:18Z",
+      "category": "distillery",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
       "id": "4bba64f30fb8c10a50c9",
       "title": "厚岸蒸溜所、2027年から年間5種類の商品を発売予定 - Dellows News",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9QNnRQandVZlNPVHNGcmc4NWdDN05VQ05EeTNlOHpyU2tRbVBzNTZ0MkUtX1RZaEE4UHlBRXpnbnZkTmhXQVZJ?oc=5",
@@ -529,17 +595,6 @@
       "language": "en",
       "region": "international",
       "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/my-top-whiskies-of-2026-the-50-whisky-that-beat-everything-else-500x256.png"
-    },
-    {
-      "id": "973e68b27e01ac4a2d51",
-      "title": "サントリー、ウイスキー新ブランド「ｇａｔｅ」を全国発売へ - Dellows News",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1maDFDVmtIb0NEM0ctSzFNXzNCc3pvQmNsYjdWZl9EMUwySUo1d2gtSDl2UmhqbldveDFhb3dmQkdLdzI0QmxR?oc=5",
-      "source": "Dellows News",
-      "publishedAt": "2026-12-27T10:23:19Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
     },
     {
       "id": "67b8d6674a4eb68420a7",
@@ -764,7 +819,7 @@
     {
       "id": "e7857fd4ce2850e9f2f0",
       "title": "三郎丸蒸留所、ダブル最優秀賞 米英国際コンテスト ウイスキーと見学施設 新田知事に受賞報告 - 北國新聞",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zMXhycFN0OHR4VEZpSGtxd0lTZ1ZMbXRma2ZMV3k4YVN4ZzBCQWgwR0todmMyWTBUSjlPVHJaR2w1dG1TUnE2Mlk0a2FDZGR3WEItMnBjbw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPM3o2LXZKRjlvSXVBQVU4N1VHenN5VmgyN0cxbXlwM2Qzc1p4c3dUV2swWXQ4TzlGUDNYZzBrR2FhWDV3RkJieUhqRXlqNUc2ZWh0WXBkeEZUUQ?oc=5",
       "source": "北國新聞",
       "publishedAt": "2026-12-25T20:00:00Z",
       "category": "distillery",
@@ -1262,61 +1317,6 @@
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBJVjdQYkxNNWdLSkxuZEh2YnZFdEhJUG84LWV0YldrMm52bHR3SW9NR1FhbkhCQXhsbVZtdEtfWmhYdkJPd1RUQ0ZVNFVuVm50VWNxTEh6MXpsTXdQd1ZpdHNoVQ?oc=5",
       "source": "Whisky Advocate",
       "publishedAt": "2026-12-23T15:13:50Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "2d58af2cd0ab57b10ccc",
-      "title": "Austin 111 Cask Strength Light Whiskey Review",
-      "url": "https://thewhiskeywash.com/whiskey-reviews/review-austin-111-cask-strength-light-whiskey-review-2026/",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-23T15:00:01Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "image": "https://thewhiskeywash.com/wp-content/uploads/2026/12/austin-111-cask-strength-light-whiskey-review-500x256.jpg"
-    },
-    {
-      "id": "2b8fd969f87045757636",
-      "title": "100％自社原酒でつくるブレンデッド・ジャパニーズウイスキー 「嘉之助メローブレンド」を11月27日発売 - 北海道新聞デジタル",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbXY3cmpBU3lpN1pHNXEzV0stSWtZbGh6eDVmdmtxSU1haWw4UWFJejA1TkJfSl9hZ3pyTzlYQld2ZTBLV2RsSlRGZUxjajJuOHBIamM1cjgtMTFRRnUtTE9WM3lsZXN6ZndtM2xsekgwTmdUdjg0Um1IS0trbEhOLXBCNTZKVE01?oc=5",
-      "source": "北海道新聞デジタル",
-      "publishedAt": "2026-12-23T14:12:45Z",
-      "category": "industry",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "16a305cbf1d05002a409",
-      "title": "American Whiskey Takes the Auction Market by Storm, Even Outselling The Macallan - Whisky Monkeys",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjl1VGZaOUhxaXJHQjFBcDU3amJvOWZGVVVsT3FsZ2xBZE5RV1RaMGZhR253LVoxRFBoN0NPQnFMUlJ5SThiYTlMRWxILVZyUmdZRDVrcEUtQ0xNM1p2cGE4R2VMRmdDa3BURVg2V2ppMC00NVVJak80T2pIQmI2akQ4RThyNzMxTUtpWHRPcHoxZktydTJHUVlZVWhmMDRvbTVkNFQ5TGJqRmJPbTZtUVd0aw?oc=5",
-      "source": "Whisky Monkeys",
-      "publishedAt": "2026-12-23T13:05:00Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "6f6e242ff5f39fd28cff",
-      "title": "5 Whiskies To Try If You Love Chivas Regal 12 Year Old - The Whiskey Wash",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTWhUZEdPc1JVZEJpZTNhdlVRME4wWGFVSmRwUk1iWG84OUw5NGZ1UVlhU0swM0t1R2I5cU0zOTdXNWVvMFR2dHMzOUhVR0dUczN5SFdWZDVidkJtZlVTMDhDci12SFNXcWR4b2ZsRnpfeU42aDZwV0JrbnhjOXZ5cGV3Tmx4akk4dS1CMW9VTks0Wm84OEZTdmc4X0I1c2dU?oc=5",
-      "source": "The Whiskey Wash",
-      "publishedAt": "2026-12-23T12:48:15Z",
-      "category": "industry",
-      "language": "en",
-      "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "de87b36f79ca3b7deb32",
-      "title": "Navigating India’s post-deal roadblocks on Scotch whisky - City AM",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ2Nha0QtTnl0b0ZTeE9wZHZFQVA1QjNKbDdCaUlyVVBlTDlVblR5WFEyZGJmTi1CdzlvdmRSUkdaMHB1SF9xekZrSUlmTmgzeTJwcU5aYW9NandMV3VOeW1ZUFVLWUx0SVoxOTBEZDVjd0pfSXhZbGFHVW9BRzBkNVRSb3RfUQ?oc=5",
-      "source": "City AM",
-      "publishedAt": "2026-12-23T12:08:18Z",
       "category": "industry",
       "language": "en",
       "region": "international",
