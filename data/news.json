@@ -1,7 +1,29 @@
 {
-  "updatedAt": "2027-01-01T22:44:15.798256Z",
+  "updatedAt": "2027-01-02T03:28:04.509342Z",
   "count": 120,
   "articles": [
+    {
+      "id": "f8a171d0c64d8b7face8",
+      "title": "埼玉県のウイスキーガイド｜おすすめ銘柄・限定のお土産・蒸溜所マップと見学情報 - https://www.barrel365.com/",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE84aFBUbEVuWjhwZUs5QjEzcFZJSVpzODdvdVhrcjQ2Z1VIeGFtdWhNNURuaFRHZUloWWdacXhFV2l6djlldnI3ZE9fYnMwT1VNekc0?oc=5",
+      "source": "https://www.barrel365.com/",
+      "publishedAt": "2027-01-02T02:07:14Z",
+      "category": "limited",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
+    {
+      "id": "26b39f279fac314fe9b9",
+      "title": "秋田県のウイスキーガイド｜ラッキーと両関の歴史、地元でおすすめのお土産 - https://www.barrel365.com/",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jalJocnVBUDJZaFZLU3NQZDhZRGJVUmFvaEJ4NmlZR1QzUW16QTRxZnc1ckRYWk1LT3NMMlpVSEEtZGlSNFZRbmltb0ljXzQ1?oc=5",
+      "source": "https://www.barrel365.com/",
+      "publishedAt": "2027-01-02T01:17:04Z",
+      "category": "industry",
+      "language": "ja",
+      "region": "domestic",
+      "imageChecked": true
+    },
     {
       "id": "e7276ed25b8d4a3c32f2",
       "title": "福島県のウイスキーガイド｜おすすめ銘柄・限定のお土産・蒸溜所マップと見学情報 - https://www.barrel365.com/",
@@ -1298,28 +1320,6 @@
       "category": "industry",
       "language": "en",
       "region": "international",
-      "imageChecked": true
-    },
-    {
-      "id": "bf9b12b54d0ec88efd69",
-      "title": "5年前に託した、100年目の一杯。富士急行の記念シングルモルトが約100本限定で発売 - finders.me",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40ZzF0cERDYkxVX3NUM2FqNW5rRFYxdHZoQ0djZHZHcldYc3JabzE4emk4QWNObGhOc0xwYzRHb2lCNzFiV0VfMVJ6U0lXQQ?oc=5",
-      "source": "finders.me",
-      "publishedAt": "2026-12-26T22:02:10Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
-      "imageChecked": true
-    },
-    {
-      "id": "4beec6b46eef5a591191",
-      "title": "富士山麓で5年熟成の一本 富士急100周年の限定ウイスキー（FINDERS） - Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ud1ZURG1ZT1VacVZENFNJb2I3bXFZX0MzZnAzTmNmRFlfSmg2MzdqalZ1WjZpNGlOLXVhOTlZYlFlSXVWaURnSXdhX3R2SVVsQlJjMTIybGctZC1uVEc2TFl0ZHh6dmx5NnQ0VHNQLUhobkVwR0poQ1pYaS1sYTQ?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-12-26T22:00:48Z",
-      "category": "limited",
-      "language": "ja",
-      "region": "domestic",
       "imageChecked": true
     }
   ]
